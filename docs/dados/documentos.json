@@ -1,6 +1,6 @@
 {
   "fonte": "https://www.saopaulofc.net/institucional/transparencia/",
-  "atualizado_em": "2026-12-07T17:47:45+00:00",
+  "atualizado_em": "2026-12-07T18:12:52+00:00",
   "documentos": [
     {
       "url": "https://cdn.saopaulofc.net/2026/01/nota-casares.pdf",
@@ -999,7 +999,7 @@
       "rotulo": "",
       "ano_referencia": null,
       "enviado_em": "2025-09",
-      "financeiro": false,
+      "financeiro": true,
       "primeiro_visto": "2026-12-07T17:47:45+00:00"
     },
     {

@@ -11,7 +11,7 @@ from comum import baixar
 URL_TRANSPARENCIA = "https://www.saopaulofc.net/institucional/transparencia/"
 
 _FINANCEIRO = re.compile(
-    r"balan[cç]|demonstra[cç]|financ|or[cç]ament|conselho fiscal|contas|auditor|d[ií]vida|receita",
+    r"balan[cç]|demonstra[cç]|financ|or[cç]ament|conselho fiscal|contas|auditor|d[ií]vida|receita|fidc|fundo|balancete",
     re.I,
 )
 _ANO = re.compile(r"\b(19[89]\d|20[0-4]\d)\b")

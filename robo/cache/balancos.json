@@ -1,121 +1,154 @@
 {
   "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2006,
-    "lido_em": "2026-12-07T17:51:27+00:00",
+    "lido_em": "2026-12-07T18:18:46+00:00",
     "valores": {
       "2006": {
+        "despesas_totais": -107855.0,
+        "resultado": 2486.0,
+        "receitas_financeiras": 692.0,
+        "despesas_financeiras": -4903.0,
         "negociacao_atletas": 21789.0,
         "tv_premiacoes": 27780.0,
         "patrocinio": 21297.0,
         "bilheteria": 18536.0,
         "licenciamento": 3857.0,
-        "despesas_financeiras": -4903.0,
-        "resultado": 2486.0,
         "ativo_total": 207111.0,
         "passivo_a_descoberto": 131227.0
       },
       "2005": {
+        "despesas_totais": -102725.0,
+        "resultado": 3942.0,
+        "receitas_financeiras": 518.0,
+        "despesas_financeiras": -2534.0,
         "negociacao_atletas": 26152.0,
         "tv_premiacoes": 25810.0,
         "patrocinio": 11106.0,
         "bilheteria": 13651.0,
         "licenciamento": 1412.0,
-        "despesas_financeiras": -2534.0,
-        "resultado": 3942.0,
         "ativo_total": 196802.0,
         "passivo_a_descoberto": 128075.0
       }
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2007,
-    "lido_em": "2026-12-07T17:51:27+00:00",
+    "lido_em": "2026-12-07T18:18:47+00:00",
     "valores": {
       "2007": {
         "receita_total": 176569.0,
+        "despesas_totais": -143099.0,
+        "resultado": 3848.0,
+        "receitas_financeiras": 1070.0,
+        "despesas_financeiras": -5890.0,
         "negociacao_atletas": 76106.0,
         "tv_premiacoes": 24855.0,
         "patrocinio": 19628.0,
         "socio_torcedor": 3534.0,
         "bilheteria": 12464.0,
         "licenciamento": 5174.0,
-        "despesas_financeiras": -5890.0,
-        "resultado": 3848.0,
         "ativo_total": 370964.0
       },
       "2006": {
         "receita_total": 122302.0,
+        "despesas_totais": -105711.0,
+        "resultado": 2486.0,
+        "receitas_financeiras": 692.0,
+        "despesas_financeiras": -4903.0,
         "negociacao_atletas": 21789.0,
         "tv_premiacoes": 27780.0,
         "patrocinio": 18249.0,
         "socio_torcedor": 3048.0,
         "bilheteria": 18536.0,
         "licenciamento": 3857.0,
-        "despesas_financeiras": -4903.0,
-        "resultado": 2486.0,
         "ativo_total": 207111.0
       }
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2008.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2008,
-    "lido_em": "2026-12-07T17:51:28+00:00",
+    "lido_em": "2026-12-07T18:18:47+00:00",
     "valores": {
       "2008": {},
       "2007": {}
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2009a.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2009,
-    "lido_em": "2026-12-07T17:51:28+00:00",
+    "lido_em": "2026-12-07T18:18:48+00:00",
     "valores": {
       "2009": {},
       "2008": {}
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2009,
-    "lido_em": "2026-12-07T17:51:28+00:00",
+    "lido_em": "2026-12-07T18:18:48+00:00",
     "valores": {
       "2009": {
         "receita_total": 172884.0,
+        "despesas_totais": -172458.0,
+        "resultado": 426.0,
+        "encargos_financeiros": -9644.0,
+        "receitas_financeiras": 1952.0,
+        "despesas_financeiras": -11596.0,
         "negociacao_atletas": 14431.0,
         "tv_premiacoes": 37074.0,
         "patrocinio": 31344.0,
         "socio_torcedor": 5314.0,
         "bilheteria": 21411.0,
         "licenciamento": 6943.0,
-        "despesas_financeiras": -11596.0,
-        "resultado": 426.0,
         "ativo_total": 372156.0,
         "divida_bancaria": 54935.0,
-        "tributos_parcelados": 44941.0
+        "divida_bancaria_cp": 50576.0,
+        "tributos_parcelados": 44941.0,
+        "fornecedores": 3543.0,
+        "obrig_trabalhistas": 9103.0,
+        "obrig_tributarias": 1458.0,
+        "imagem_pagar": 20773.0,
+        "provisao_contingencias": 2449.0,
+        "adiantamento_contratos": -848.0
       },
       "2008": {
         "receita_total": 157971.0,
+        "despesas_totais": -155727.0,
+        "resultado": 2244.0,
+        "encargos_financeiros": -5224.0,
+        "receitas_financeiras": 2604.0,
+        "despesas_financeiras": -7828.0,
         "negociacao_atletas": 30562.0,
         "tv_premiacoes": 27320.0,
         "patrocinio": 18283.0,
         "socio_torcedor": 3920.0,
         "bilheteria": 16760.0,
         "licenciamento": 6001.0,
-        "despesas_financeiras": -7828.0,
-        "resultado": 2244.0,
         "ativo_total": 373883.0,
         "divida_bancaria": 45609.0,
-        "tributos_parcelados": 44880.0
+        "tributos_parcelados": 44880.0,
+        "contas_receber": 18126.0,
+        "fornecedores": 509.0,
+        "obrig_trabalhistas": 9347.0,
+        "obrig_tributarias": -189.0,
+        "imagem_pagar": 27487.0,
+        "provisao_contingencias": 2478.0,
+        "adiantamento_contratos": 7226.0
       }
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2009c.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2009,
-    "lido_em": "2026-12-07T17:51:28+00:00",
+    "lido_em": "2026-12-07T18:18:48+00:00",
     "valores": {
       "2009": {
         "licenciamento": 239.0
@@ -123,12 +156,51 @@
       "2008": {
         "licenciamento": 330.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Bradesco S/A",
+          "vencimento": "mar-10",
+          "curto_prazo": 2091.0,
+          "longo_prazo": -2091.0,
+          "total": 0.0
+        },
+        {
+          "banco": "Banco Bradesco S/A",
+          "vencimento": "abr-11",
+          "curto_prazo": 7937.0,
+          "longo_prazo": -5297.0,
+          "total": 2640.0
+        },
+        {
+          "banco": "Banco Bradesco S/A",
+          "vencimento": "out-10",
+          "curto_prazo": 8451.0,
+          "longo_prazo": -8451.0,
+          "total": 0.0
+        },
+        {
+          "banco": "Banco Industrial e Comercial S/A",
+          "vencimento": "fev-11",
+          "curto_prazo": 3523.0,
+          "longo_prazo": -2994.0,
+          "total": 529.0
+        },
+        {
+          "banco": "Banco Industrial e Comercial S/A",
+          "vencimento": "ago-10",
+          "curto_prazo": 3249.0,
+          "longo_prazo": -3249.0,
+          "total": 0.0
+        }
+      ]
     }
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2010.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2010,
-    "lido_em": "2026-12-07T17:51:29+00:00",
+    "lido_em": "2026-12-07T18:18:49+00:00",
     "valores": {
       "2010": {
         "receita_total": 194708.0,
@@ -138,48 +210,97 @@
         "receita_total": 172884.0,
         "negociacao_atletas": 14431.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Bradesco S/A",
+          "vencimento": "mar-10",
+          "curto_prazo": 2091.0,
+          "longo_prazo": -2091.0,
+          "total": 0.0
+        },
+        {
+          "banco": "Banco Bradesco S/A",
+          "vencimento": "abr-11",
+          "curto_prazo": 7937.0,
+          "longo_prazo": -5297.0,
+          "total": 2640.0
+        },
+        {
+          "banco": "Banco Bradesco S/A",
+          "vencimento": "out-10",
+          "curto_prazo": 8451.0,
+          "longo_prazo": -8451.0,
+          "total": 0.0
+        },
+        {
+          "banco": "Banco Industrial e Comercial S/A",
+          "vencimento": "fev-11",
+          "curto_prazo": 3523.0,
+          "longo_prazo": -2994.0,
+          "total": 529.0
+        },
+        {
+          "banco": "Banco Industrial e Comercial S/A",
+          "vencimento": "ago-10",
+          "curto_prazo": 3249.0,
+          "longo_prazo": -3249.0,
+          "total": 0.0
+        }
+      ]
     }
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2011a.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2011,
-    "lido_em": "2026-12-07T17:51:29+00:00",
+    "lido_em": "2026-12-07T18:18:49+00:00",
     "valores": {
       "2011": {},
       "2010": {}
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2011,
-    "lido_em": "2026-12-07T17:51:29+00:00",
+    "lido_em": "2026-12-07T18:18:49+00:00",
     "valores": {
       "2011": {
+        "despesas_totais": -224411.0,
+        "resultado": 220.0,
+        "encargos_financeiros": -16725.0,
+        "receitas_financeiras": 1432.0,
+        "despesas_financeiras": -18157.0,
         "negociacao_atletas": 24970.0,
         "patrocinio": 30602.0,
         "socio_torcedor": 3267.0,
         "bilheteria": 18172.0,
         "licenciamento": 10845.0,
-        "despesas_financeiras": -18157.0,
-        "resultado": 220.0,
-        "ativo_total": 489296.0
+        "ativo_total": 489296.0,
+        "caixa": 15993.0
       },
       "2010": {
+        "despesas_totais": -194254.0,
+        "resultado": 454.0,
+        "encargos_financeiros": -11785.0,
+        "receitas_financeiras": 1007.0,
+        "despesas_financeiras": -12792.0,
         "negociacao_atletas": 29752.0,
         "patrocinio": 17884.0,
         "socio_torcedor": 5299.0,
         "bilheteria": 22260.0,
         "licenciamento": 8649.0,
-        "despesas_financeiras": -12792.0,
-        "resultado": 454.0,
-        "ativo_total": 395323.0
+        "ativo_total": 395323.0,
+        "caixa": 10073.0
       }
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2011c.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2011,
-    "lido_em": "2026-12-07T17:51:29+00:00",
+    "lido_em": "2026-12-07T18:18:50+00:00",
     "valores": {
       "2011": {
         "licenciamento": 1006.0
@@ -187,293 +308,878 @@
       "2010": {
         "licenciamento": 268.0
       }
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2012.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2012,
-    "lido_em": "2026-12-07T17:51:30+00:00",
+    "lido_em": "2026-12-07T18:18:50+00:00",
     "valores": {
       "2012": {
+        "despesas_totais": -282067.0,
+        "resultado": 826.0,
+        "encargos_financeiros": -22769.0,
+        "receitas_financeiras": 1204.0,
+        "despesas_financeiras": -23973.0,
         "negociacao_atletas": 46293.0,
         "tv_premiacoes": 112393.0,
         "patrocinio": 11131.0,
         "socio_torcedor": 3675.0,
         "bilheteria": 25361.0,
         "licenciamento": 12796.0,
-        "despesas_financeiras": -23973.0,
-        "resultado": 826.0,
         "ativo_total": 564694.0
       },
       "2011": {
+        "despesas_totais": -224411.0,
+        "resultado": 220.0,
+        "encargos_financeiros": -16725.0,
+        "receitas_financeiras": 1432.0,
+        "despesas_financeiras": -18157.0,
         "negociacao_atletas": 24970.0,
         "tv_premiacoes": 67134.0,
         "patrocinio": 30602.0,
         "socio_torcedor": 3267.0,
         "bilheteria": 18172.0,
         "licenciamento": 10845.0,
-        "despesas_financeiras": -18157.0,
-        "resultado": 220.0,
         "ativo_total": 489296.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco BMG S/A 21.51.44277",
+          "vencimento": "mai-15",
+          "curto_prazo": 12881.0,
+          "longo_prazo": 16325.0,
+          "total": 29206.0
+        },
+        {
+          "banco": "Banco BMG S/A 21.43.33840",
+          "vencimento": "jan-14",
+          "curto_prazo": 2202.0,
+          "longo_prazo": 182.0,
+          "total": 2384.0
+        },
+        {
+          "banco": "Banco BMG S/A 21.46.71196",
+          "vencimento": "mar-14",
+          "curto_prazo": 10343.0,
+          "longo_prazo": 2568.0,
+          "total": 12911.0
+        },
+        {
+          "banco": "Banco BMG S/A 22.60.24143",
+          "vencimento": "mar-14",
+          "curto_prazo": 6953.0,
+          "longo_prazo": 1722.0,
+          "total": 8675.0
+        },
+        {
+          "banco": "Banco Industrial e Comercial S/A 11.99.985",
+          "vencimento": "jan-13",
+          "curto_prazo": 20044.0,
+          "longo_prazo": 0.0,
+          "total": 20044.0
+        },
+        {
+          "banco": "Banco ABC Brasil S/A 23.42.212",
+          "vencimento": "fev-14",
+          "curto_prazo": 10208.0,
+          "longo_prazo": 1857.0,
+          "total": 12065.0
+        },
+        {
+          "banco": "Banco Tricury S/A 242",
+          "vencimento": "mar-14",
+          "curto_prazo": 3768.0,
+          "longo_prazo": 1276.0,
+          "total": 5044.0
+        },
+        {
+          "banco": "Banco Bradesco S/A 5.403.306",
+          "vencimento": "mar-13",
+          "curto_prazo": 2005.0,
+          "longo_prazo": 0.0,
+          "total": 2005.0
+        },
+        {
+          "banco": "Banco Bradesco S/A 5.847.429",
+          "vencimento": "abr-13",
+          "curto_prazo": 5022.0,
+          "longo_prazo": 0.0,
+          "total": 5022.0
+        },
+        {
+          "banco": "Banco Bradesco S/A 6.283.075",
+          "vencimento": "fev-13",
+          "curto_prazo": 6123.0,
+          "longo_prazo": 0.0,
+          "total": 6123.0
+        }
+      ]
     }
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2013,
-    "lido_em": "2026-12-07T17:51:33+00:00",
+    "lido_em": "2026-12-07T18:18:53+00:00",
     "valores": {
       "2013": {
         "receita_total": 362832.0,
+        "despesas_totais": -339308.0,
+        "resultado": 23524.0,
+        "encargos_financeiros": -16311.0,
+        "receitas_financeiras": 1880.0,
+        "despesas_financeiras": -18191.0,
         "negociacao_atletas": 147952.0,
         "tv_premiacoes": 72285.0,
         "patrocinio": 33013.0,
         "socio_torcedor": 7107.0,
         "bilheteria": 25418.0,
         "licenciamento": 15501.0,
-        "despesas_financeiras": -18191.0,
-        "resultado": 23524.0,
         "ativo_total": 560496.0
       },
       "2012": {
         "receita_total": 282893.0,
+        "despesas_totais": -282067.0,
+        "resultado": 826.0,
+        "encargos_financeiros": -22769.0,
+        "receitas_financeiras": 1204.0,
+        "despesas_financeiras": -23973.0,
         "negociacao_atletas": 46293.0,
         "tv_premiacoes": 112393.0,
         "patrocinio": 11131.0,
         "socio_torcedor": 3675.0,
         "bilheteria": 25361.0,
         "licenciamento": 12796.0,
-        "despesas_financeiras": -23973.0,
-        "resultado": 826.0,
         "ativo_total": 564694.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco BMG S/A 21.51.44277",
+          "vencimento": "mai-15",
+          "curto_prazo": 10673.0,
+          "longo_prazo": 7038.0,
+          "total": 17711.0
+        },
+        {
+          "banco": "Banco BMG S/A 21.43.33840",
+          "vencimento": "jan-14",
+          "curto_prazo": 198.0,
+          "longo_prazo": 0.0,
+          "total": 198.0
+        },
+        {
+          "banco": "Banco BMG S/A 22.60.24143",
+          "vencimento": "mar-14",
+          "curto_prazo": 1868.0,
+          "longo_prazo": 0.0,
+          "total": 1868.0
+        },
+        {
+          "banco": "Banco Tricury S/A 0000.158/13",
+          "vencimento": "mar-15",
+          "curto_prazo": 4803.0,
+          "longo_prazo": 1216.0,
+          "total": 6019.0
+        },
+        {
+          "banco": "Banco ABC Brasil S/A 2342212",
+          "vencimento": "fev-14",
+          "curto_prazo": 1877.0,
+          "longo_prazo": 0.0,
+          "total": 1877.0
+        },
+        {
+          "banco": "Banco de Crédito e Varejo S/A 533",
+          "vencimento": "dez-15",
+          "curto_prazo": 12148.0,
+          "longo_prazo": 847.0,
+          "total": 12995.0
+        }
+      ]
     }
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2014,
-    "lido_em": "2026-12-07T17:51:33+00:00",
+    "lido_em": "2026-12-07T18:18:53+00:00",
     "valores": {
       "2014": {
         "receita_total": 253381.0,
-        "negociacao_atletas": 40941.0,
-        "patrocinio": 22548.0,
-        "socio_torcedor": 7431.0,
-        "bilheteria": 20749.0,
-        "licenciamento": 16892.0,
-        "despesas_financeiras": -36206.0,
+        "despesas_totais": -353507.0,
         "resultado": -100126.0,
+        "encargos_financeiros": -34329.0,
+        "receitas_financeiras": 1877.0,
+        "despesas_financeiras": -36206.0,
         "ativo_total": 555825.0,
+        "caixa": 13212.0,
         "divida_bancaria": 150444.0,
-        "tributos_parcelados": 57653.0
+        "divida_bancaria_cp": 88190.0,
+        "tributos_parcelados": 57653.0,
+        "tvm": 11904.0,
+        "contas_receber": 2043.0,
+        "fornecedores": 8093.0,
+        "obrig_trabalhistas": 40031.0,
+        "obrig_tributarias": 14525.0,
+        "imagem_pagar": 168400.0,
+        "provisao_contingencias": 13292.0,
+        "adiantamento_contratos": 34925.0
       },
       "2013": {
         "receita_total": 362832.0,
-        "negociacao_atletas": 147952.0,
-        "patrocinio": 33013.0,
-        "socio_torcedor": 7107.0,
-        "bilheteria": 25418.0,
-        "licenciamento": 15501.0,
-        "despesas_financeiras": -18191.0,
+        "despesas_totais": -339308.0,
         "resultado": 23524.0,
+        "encargos_financeiros": -16311.0,
+        "receitas_financeiras": 1880.0,
+        "despesas_financeiras": -18191.0,
         "ativo_total": 560496.0,
+        "caixa": 15152.0,
         "divida_bancaria": 92831.0,
-        "tributos_parcelados": 58211.0
+        "tributos_parcelados": 58211.0,
+        "tvm": 13046.0,
+        "contas_receber": 8191.0,
+        "fornecedores": 1874.0,
+        "obrig_trabalhistas": 12247.0,
+        "obrig_tributarias": 315.0,
+        "imagem_pagar": 84366.0,
+        "provisao_contingencias": 11566.0,
+        "adiantamento_contratos": 27831.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco BMG S.A. 215144277",
+          "vencimento": "mai-15",
+          "curto_prazo": 7839.0,
+          "longo_prazo": 0.0,
+          "total": 7839.0
+        },
+        {
+          "banco": "Banco Tricury S.A. 000.000.158",
+          "vencimento": "mar-15",
+          "curto_prazo": 1206.0,
+          "longo_prazo": 0.0,
+          "total": 1206.0
+        },
+        {
+          "banco": "Banco Tricury S.A. 000.000.108",
+          "vencimento": "dez-15",
+          "curto_prazo": 5014.0,
+          "longo_prazo": 0.0,
+          "total": 5014.0
+        },
+        {
+          "banco": "Banco Industrial e Comercial S.A. 12707351",
+          "vencimento": "jun-17",
+          "curto_prazo": 1365.0,
+          "longo_prazo": 3687.0,
+          "total": 5052.0
+        },
+        {
+          "banco": "Banco de Crédito e Varejo S.A. 000.000.837",
+          "vencimento": "jan-16",
+          "curto_prazo": 8182.0,
+          "longo_prazo": 703.0,
+          "total": 8885.0
+        },
+        {
+          "banco": "Banco de Crédito e Varejo S.A. 000.000.169",
+          "vencimento": "jan-15",
+          "curto_prazo": 925.0,
+          "longo_prazo": 0.0,
+          "total": 925.0
+        },
+        {
+          "banco": "Banco de Crédito e Varejo S.A. 000.001.179",
+          "vencimento": "dez-17",
+          "curto_prazo": 304.0,
+          "longo_prazo": 18000.0,
+          "total": 18304.0
+        }
+      ]
     }
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2015,
-    "lido_em": "2026-12-07T17:51:33+00:00",
+    "lido_em": "2026-12-07T18:18:53+00:00",
     "valores": {
       "2015": {
         "receita_total": 330885.0,
+        "despesas_totais": -403400.0,
+        "resultado": -72515.0,
+        "encargos_financeiros": -44173.0,
+        "receitas_financeiras": 4061.0,
+        "despesas_financeiras": -48234.0,
         "negociacao_atletas": 108836.0,
         "tv_premiacoes": 84135.0,
         "patrocinio": 19901.0,
         "socio_torcedor": 11683.0,
         "bilheteria": 29486.0,
         "licenciamento": 16727.0,
-        "despesas_financeiras": -48234.0,
-        "resultado": -72515.0,
-        "ativo_total": 1047094.0
+        "ativo_total": 1047094.0,
+        "caixa": 11338.0
       },
       "2014": {
         "receita_total": 253381.0,
+        "despesas_totais": -353507.0,
+        "resultado": -100126.0,
+        "encargos_financeiros": -34329.0,
+        "receitas_financeiras": 1877.0,
+        "despesas_financeiras": -36206.0,
         "negociacao_atletas": 40941.0,
         "tv_premiacoes": 77900.0,
         "patrocinio": 22548.0,
         "socio_torcedor": 7431.0,
         "bilheteria": 20749.0,
         "licenciamento": 16892.0,
-        "despesas_financeiras": -36206.0,
-        "resultado": -100126.0,
-        "ativo_total": 1049558.0
+        "ativo_total": 1049558.0,
+        "caixa": 13212.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Itaú S.A. 0,94% C.D.I",
+          "vencimento": "mar-16",
+          "curto_prazo": 8040.0,
+          "longo_prazo": 0.0,
+          "total": 8040.0
+        }
+      ]
     }
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2016.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2016,
-    "lido_em": "2026-12-07T17:51:34+00:00",
+    "lido_em": "2026-12-07T18:18:54+00:00",
     "valores": {
       "2016": {
         "receita_total": 393373.0,
+        "despesas_totais": -392551.0,
+        "resultado": 822.0,
+        "encargos_financeiros": -36728.0,
+        "receitas_financeiras": 2638.0,
+        "despesas_financeiras": -39366.0,
         "negociacao_atletas": 111165.0,
         "tv_premiacoes": 128032.0,
         "patrocinio": 35297.0,
         "socio_torcedor": 13671.0,
         "bilheteria": 32962.0,
         "licenciamento": 13664.0,
-        "despesas_financeiras": -39366.0,
-        "resultado": 822.0,
-        "ativo_total": 1056340.0
+        "ativo_total": 1056340.0,
+        "caixa": 7618.0
       },
       "2015": {
         "receita_total": 330885.0,
+        "despesas_totais": -403400.0,
+        "resultado": -72515.0,
+        "encargos_financeiros": -44173.0,
+        "receitas_financeiras": 4061.0,
+        "despesas_financeiras": -48234.0,
         "negociacao_atletas": 108836.0,
         "tv_premiacoes": 84135.0,
         "patrocinio": 19901.0,
         "socio_torcedor": 11683.0,
         "bilheteria": 29486.0,
         "licenciamento": 16727.0,
-        "despesas_financeiras": -48234.0,
-        "resultado": -72515.0,
-        "ativo_total": 1047094.0
+        "ativo_total": 1047094.0,
+        "caixa": 11338.0
+      }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "mai-17",
+          "curto_prazo": 2887.0,
+          "longo_prazo": 0.0,
+          "total": 2887.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "mai-17",
+          "curto_prazo": 2335.0,
+          "longo_prazo": 0.0,
+          "total": 2335.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "fev-17",
+          "curto_prazo": 4033.0,
+          "longo_prazo": 0.0,
+          "total": 4033.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "jan-17",
+          "curto_prazo": 3048.0,
+          "longo_prazo": 0.0,
+          "total": 3048.0
+        },
+        {
+          "banco": "China Constr. Bank Bco Mult. S.A.",
+          "vencimento": "jun-17",
+          "curto_prazo": 1016.0,
+          "longo_prazo": 0.0,
+          "total": 1016.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "set-17",
+          "curto_prazo": 1908.0,
+          "longo_prazo": 0.0,
+          "total": 1908.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "out-19",
+          "curto_prazo": 2811.0,
+          "longo_prazo": 7340.0,
+          "total": 10151.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "jan-17",
+          "curto_prazo": 636.0,
+          "longo_prazo": 0.0,
+          "total": 636.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "dez-17",
+          "curto_prazo": 10995.0,
+          "longo_prazo": 0.0,
+          "total": 10995.0
+        }
+      ],
+      "contingencias_possiveis": {
+        "total": 179344.0,
+        "total_anterior": 28026.0
       }
     }
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2017.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2017,
-    "lido_em": "2026-12-07T17:51:34+00:00",
+    "lido_em": "2026-12-07T18:18:54+00:00",
     "valores": {
       "2017": {
         "receita_total": 468131.0,
+        "despesas_totais": -453016.0,
+        "resultado": 15115.0,
+        "encargos_financeiros": -21716.0,
         "negociacao_atletas": 188664.0,
         "tv_premiacoes": 125282.0,
         "patrocinio": 56629.0,
         "socio_torcedor": 10718.0,
         "bilheteria": 26961.0,
         "licenciamento": 12628.0,
-        "resultado": 15115.0,
-        "ativo_total": 1029541.0
+        "ativo_total": 1029541.0,
+        "caixa": 13808.0
       },
       "2016": {
         "receita_total": 379145.0,
+        "despesas_totais": -378323.0,
+        "resultado": 822.0,
+        "encargos_financeiros": -36728.0,
         "negociacao_atletas": 111165.0,
         "tv_premiacoes": 128032.0,
         "patrocinio": 35297.0,
         "socio_torcedor": 13671.0,
         "bilheteria": 32962.0,
         "licenciamento": 13664.0,
-        "resultado": 822.0,
-        "ativo_total": 1006321.0
+        "ativo_total": 1006321.0,
+        "caixa": 7618.0
+      }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "dez-18",
+          "curto_prazo": 1639.0,
+          "longo_prazo": 0.0,
+          "total": 1639.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "abr-18",
+          "curto_prazo": 8046.0,
+          "longo_prazo": 0.0,
+          "total": 8046.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "out-19",
+          "curto_prazo": 4070.0,
+          "longo_prazo": 3337.0,
+          "total": 7407.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "jan-19",
+          "curto_prazo": 9891.0,
+          "longo_prazo": 9891.0,
+          "total": 19782.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "dez-18",
+          "curto_prazo": 12337.0,
+          "longo_prazo": 0.0,
+          "total": 12337.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "out-21",
+          "curto_prazo": 5501.0,
+          "longo_prazo": 21802.0,
+          "total": 27303.0
+        }
+      ],
+      "contingencias_possiveis": {
+        "total": 360374.0,
+        "total_anterior": 179344.0
       }
     }
   },
   "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2018,
-    "lido_em": "2026-12-07T17:51:34+00:00",
+    "lido_em": "2026-12-07T18:18:54+00:00",
     "valores": {
       "2018": {
         "receita_total": 410087.0,
+        "despesas_totais": -402844.0,
+        "resultado": 7243.0,
+        "encargos_financeiros": -10557.0,
+        "receitas_financeiras": 6364.0,
+        "despesas_financeiras": -16921.0,
         "negociacao_atletas": 154779.0,
         "tv_premiacoes": 135097.0,
         "patrocinio": 23269.0,
         "socio_torcedor": 8610.0,
         "bilheteria": 30778.0,
         "licenciamento": 9483.0,
-        "despesas_financeiras": -16921.0,
-        "resultado": 7243.0,
-        "ativo_total": 915487.0
+        "ativo_total": 915487.0,
+        "caixa": 17840.0
       },
       "2017": {
         "receita_total": 468131.0,
+        "despesas_totais": -453016.0,
+        "resultado": 15115.0,
+        "encargos_financeiros": -21716.0,
+        "receitas_financeiras": 1813.0,
+        "despesas_financeiras": -23529.0,
         "negociacao_atletas": 188664.0,
         "tv_premiacoes": 125282.0,
         "patrocinio": 56629.0,
         "socio_torcedor": 10718.0,
         "bilheteria": 26961.0,
         "licenciamento": 12628.0,
-        "despesas_financeiras": -23529.0,
-        "resultado": 15115.0,
-        "ativo_total": 1029541.0
+        "ativo_total": 1029541.0,
+        "caixa": 13808.0
+      }
+    },
+    "notas": {}
+  },
+  "https://cdn.saopaulofc.net/2022/09/balanco2018b.pdf": {
+    "versao": 8,
+    "ano": 2018,
+    "lido_em": "2026-12-07T18:18:55+00:00",
+    "valores": {
+      "2018": {},
+      "2017": {}
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "mar-19",
+          "curto_prazo": 5056.0,
+          "longo_prazo": 0.0,
+          "total": 5056.0
+        }
+      ],
+      "contingencias_possiveis": {
+        "total": 492145.0,
+        "total_anterior": 360374.0
       }
     }
   },
-  "https://cdn.saopaulofc.net/2022/09/balanco2018b.pdf": {
-    "versao": 6,
-    "ano": 2018,
-    "lido_em": "2026-12-07T17:51:34+00:00",
-    "valores": {
-      "2018": {},
-      "2017": {}
-    }
-  },
   "https://cdn.saopaulofc.net/2022/09/balanco2018c.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2018,
-    "lido_em": "2026-12-07T17:51:34+00:00",
+    "lido_em": "2026-12-07T18:18:55+00:00",
     "valores": {
       "2018": {},
       "2017": {}
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/apresentacao-df.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2019,
-    "lido_em": "2026-12-07T17:51:35+00:00",
+    "lido_em": "2026-12-07T18:18:55+00:00",
     "valores": {
       "2019": {},
       "2018": {}
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2019,
-    "lido_em": "2026-12-07T17:51:37+00:00",
+    "lido_em": "2026-12-07T18:18:57+00:00",
     "valores": {
       "2019": {
         "receita_total": 398017.0,
+        "despesas_totais": -554166.0,
+        "resultado": -156149.0,
+        "encargos_financeiros": -33007.0,
+        "receitas_financeiras": 5414.0,
+        "despesas_financeiras": -38421.0,
+        "receita_futebol": 326106.0,
         "negociacao_atletas": 104880.0,
         "tv_premiacoes": 110418.0,
+        "premiacoes": 26645.0,
         "patrocinio": 21275.0,
         "socio_torcedor": 9505.0,
         "bilheteria": 38833.0,
         "licenciamento": 12939.0,
-        "despesas_financeiras": -38421.0,
-        "resultado": -156149.0,
+        "receita_social": 34211.0,
+        "receita_estadio": 21249.0,
+        "desp_futebol": -423685.0,
+        "fut_pessoal": -131871.0,
+        "fut_encargos": -14722.0,
+        "fut_beneficios": -3536.0,
+        "fut_premios": -2863.0,
+        "fut_imagem": -32641.0,
+        "fut_amortizacao": -71285.0,
+        "fut_intermediacoes": -7727.0,
+        "fut_jogos": -23051.0,
+        "desp_social": -43522.0,
+        "desp_estadio": -21140.0,
+        "desp_admin": -32812.0,
         "ativo_total": 926958.0,
+        "caixa": 43477.0,
         "divida_bancaria": 158548.0,
-        "tributos_parcelados": 63671.0
+        "divida_bancaria_cp": 127037.0,
+        "tributos_parcelados": 63671.0,
+        "contas_receber": 391122.0,
+        "fornecedores": 9463.0,
+        "obrig_trabalhistas": 35349.0,
+        "obrig_tributarias": 4432.0,
+        "imagem_pagar": 6675.0,
+        "provisao_contingencias": 55540.0,
+        "adiantamento_contratos": 77926.0
       },
       "2018": {
         "receita_total": 404807.0,
+        "despesas_totais": -397564.0,
+        "resultado": 7243.0,
+        "encargos_financeiros": -10557.0,
+        "receitas_financeiras": 6364.0,
+        "despesas_financeiras": -16921.0,
+        "receita_futebol": 364150.0,
         "negociacao_atletas": 149499.0,
         "tv_premiacoes": 135097.0,
+        "premiacoes": 5397.0,
         "patrocinio": 23269.0,
         "socio_torcedor": 8610.0,
         "bilheteria": 30778.0,
         "licenciamento": 9483.0,
-        "despesas_financeiras": -16921.0,
-        "resultado": 7243.0,
+        "receita_social": 34260.0,
+        "receita_estadio": 20844.0,
+        "desp_futebol": -304907.0,
+        "fut_pessoal": -101332.0,
+        "fut_encargos": -12673.0,
+        "fut_beneficios": -4242.0,
+        "fut_premios": -3162.0,
+        "fut_imagem": -31183.0,
+        "fut_amortizacao": -75720.0,
+        "fut_intermediacoes": -17284.0,
+        "fut_jogos": -16581.0,
+        "desp_social": -34453.0,
+        "desp_estadio": -17704.0,
+        "desp_admin": -29943.0,
         "ativo_total": 915487.0,
+        "caixa": 17840.0,
         "divida_bancaria": 82567.0,
-        "tributos_parcelados": 71470.0
+        "tributos_parcelados": 71470.0,
+        "contas_receber": 500665.0,
+        "fornecedores": 7920.0,
+        "obrig_trabalhistas": 19731.0,
+        "obrig_tributarias": 2422.0,
+        "imagem_pagar": 5268.0,
+        "provisao_contingencias": 37055.0,
+        "adiantamento_contratos": 90988.0
+      }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "set-20",
+          "curto_prazo": 5044.0,
+          "longo_prazo": 0.0,
+          "total": 5044.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "mar-20",
+          "curto_prazo": 5058.0,
+          "longo_prazo": 0.0,
+          "total": 5058.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "mai-20",
+          "curto_prazo": 10333.0,
+          "longo_prazo": 0.0,
+          "total": 10333.0
+        },
+        {
+          "banco": "Banco Safra S. A.",
+          "vencimento": "mar-20",
+          "curto_prazo": 2502.0,
+          "longo_prazo": 0.0,
+          "total": 2502.0
+        },
+        {
+          "banco": "Banco Safra S. A.",
+          "vencimento": "mar-20",
+          "curto_prazo": 2502.0,
+          "longo_prazo": 0.0,
+          "total": 2502.0
+        },
+        {
+          "banco": "Banco Safra S. A.",
+          "vencimento": "abr-20",
+          "curto_prazo": 3003.0,
+          "longo_prazo": 0.0,
+          "total": 3003.0
+        },
+        {
+          "banco": "Banco Safra S. A.",
+          "vencimento": "abr-20",
+          "curto_prazo": 339.0,
+          "longo_prazo": 0.0,
+          "total": 339.0
+        },
+        {
+          "banco": "Banco Safra S. A.",
+          "vencimento": "mar-20",
+          "curto_prazo": 1007.0,
+          "longo_prazo": 0.0,
+          "total": 1007.0
+        },
+        {
+          "banco": "Banco Safra S. A.",
+          "vencimento": "mar-20",
+          "curto_prazo": 2002.0,
+          "longo_prazo": 0.0,
+          "total": 2002.0
+        },
+        {
+          "banco": "Banco Paulista S/A",
+          "vencimento": "jun-20",
+          "curto_prazo": 2061.0,
+          "longo_prazo": 0.0,
+          "total": 2061.0
+        },
+        {
+          "banco": "Banco Paulista S/A",
+          "vencimento": "jan-20",
+          "curto_prazo": 5692.0,
+          "longo_prazo": 0.0,
+          "total": 5692.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "dez-20",
+          "curto_prazo": 1575.0,
+          "longo_prazo": 0.0,
+          "total": 1575.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "dez-20",
+          "curto_prazo": 1504.0,
+          "longo_prazo": 0.0,
+          "total": 1504.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "dez-20",
+          "curto_prazo": 5770.0,
+          "longo_prazo": 0.0,
+          "total": 5770.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "jan-20",
+          "curto_prazo": 5411.0,
+          "longo_prazo": 0.0,
+          "total": 5411.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "dez-20",
+          "curto_prazo": 6614.0,
+          "longo_prazo": 0.0,
+          "total": 6614.0
+        },
+        {
+          "banco": "Banco Inter S/A",
+          "vencimento": "dez-20",
+          "curto_prazo": 17900.0,
+          "longo_prazo": 0.0,
+          "total": 17900.0
+        },
+        {
+          "banco": "Banco BGM S/A",
+          "vencimento": "out-20",
+          "curto_prazo": 10584.0,
+          "longo_prazo": 0.0,
+          "total": 10584.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "dez-20",
+          "curto_prazo": 14880.0,
+          "longo_prazo": 0.0,
+          "total": 14880.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "out-21",
+          "curto_prazo": 7736.0,
+          "longo_prazo": 7558.0,
+          "total": 15294.0
+        }
+      ],
+      "contingencias_possiveis": {
+        "total": 407103.0,
+        "total_anterior": 492145.0
       }
     }
   },
   "https://cdn.saopaulofc.net/2022/09/relatorio-da-administracao_balanco2019.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2019,
-    "lido_em": "2026-12-07T17:51:37+00:00",
+    "lido_em": "2026-12-07T18:18:57+00:00",
     "valores": {
       "2019": {},
       "2018": {}
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/parecer-conselho-administracao.pdf": {
     "versao": 3,
@@ -503,48 +1209,379 @@
     }
   },
   "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2020,
-    "lido_em": "2026-12-07T17:51:39+00:00",
+    "lido_em": "2026-12-07T18:19:00+00:00",
     "valores": {
       "2020": {
         "receita_total": 358485.0,
+        "despesas_totais": -488090.0,
+        "resultado": -129605.0,
+        "encargos_financeiros": -72467.0,
+        "receitas_financeiras": 23094.0,
+        "despesas_financeiras": -95561.0,
+        "receita_futebol": 322912.0,
         "negociacao_atletas": 151316.0,
         "tv_premiacoes": 126521.0,
+        "premiacoes": 530.0,
         "patrocinio": 16176.0,
         "socio_torcedor": 7203.0,
         "bilheteria": 6538.0,
         "licenciamento": 13978.0,
-        "despesas_financeiras": -95561.0,
-        "resultado": -129605.0,
+        "receita_social": 25031.0,
+        "receita_estadio": 13743.0,
+        "desp_futebol": -332240.0,
+        "fut_pessoal": -133442.0,
+        "fut_encargos": -12714.0,
+        "fut_beneficios": -3414.0,
+        "fut_premios": -1747.0,
+        "fut_imagem": -33586.0,
+        "fut_amortizacao": -63392.0,
+        "fut_intermediacoes": -16809.0,
+        "fut_jogos": -10370.0,
+        "desp_social": -36390.0,
+        "desp_estadio": -16005.0,
+        "desp_admin": -30988.0,
         "ativo_total": 779157.0,
+        "caixa": 31720.0,
         "divida_bancaria": 153694.0,
-        "tributos_parcelados": 58592.0
+        "divida_bancaria_cp": 125886.0,
+        "tributos_parcelados": 58592.0,
+        "contas_receber": 323040.0,
+        "fornecedores": 11189.0,
+        "obrig_trabalhistas": 66434.0,
+        "obrig_tributarias": 7951.0,
+        "federativos_pagar": 66312.0,
+        "intermediacoes_pagar": 105719.0,
+        "acordos_pagar": 72151.0,
+        "provisao_contingencias": 45619.0,
+        "receitas_apropriar": 247901.0,
+        "adiantamento_contratos": 66637.0
       },
       "2019": {
         "receita_total": 398017.0,
+        "despesas_totais": -554166.0,
+        "resultado": -156149.0,
+        "encargos_financeiros": -33007.0,
+        "receitas_financeiras": 5414.0,
+        "despesas_financeiras": -38421.0,
+        "receita_futebol": 326106.0,
         "negociacao_atletas": 104880.0,
         "tv_premiacoes": 110418.0,
+        "premiacoes": 26645.0,
         "patrocinio": 21275.0,
         "socio_torcedor": 9505.0,
         "bilheteria": 38833.0,
         "licenciamento": 12939.0,
-        "despesas_financeiras": -38421.0,
-        "resultado": -156149.0,
+        "receita_social": 34211.0,
+        "receita_estadio": 21249.0,
+        "desp_futebol": -423685.0,
+        "fut_pessoal": -131871.0,
+        "fut_encargos": -14722.0,
+        "fut_beneficios": -3536.0,
+        "fut_premios": -2863.0,
+        "fut_imagem": -32641.0,
+        "fut_amortizacao": -71285.0,
+        "fut_intermediacoes": -7727.0,
+        "fut_jogos": -23051.0,
+        "desp_social": -43522.0,
+        "desp_estadio": -21140.0,
+        "desp_admin": -32812.0,
         "ativo_total": 926958.0,
+        "caixa": 43477.0,
         "divida_bancaria": 158548.0,
-        "tributos_parcelados": 63671.0
+        "tributos_parcelados": 63671.0,
+        "contas_receber": 391122.0,
+        "fornecedores": 9463.0,
+        "obrig_trabalhistas": 35349.0,
+        "obrig_tributarias": 4432.0,
+        "federativos_pagar": 97632.0,
+        "intermediacoes_pagar": 68073.0,
+        "acordos_pagar": 51143.0,
+        "provisao_contingencias": 55540.0,
+        "receitas_apropriar": 313294.0,
+        "adiantamento_contratos": 77926.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "abr-21",
+          "curto_prazo": 3642.0,
+          "longo_prazo": 0.0,
+          "total": 3642.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "mar-21",
+          "curto_prazo": 11033.0,
+          "longo_prazo": 0.0,
+          "total": 11033.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "abr-21",
+          "curto_prazo": 11020.0,
+          "longo_prazo": 0.0,
+          "total": 11020.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "dez-23",
+          "curto_prazo": 1222.0,
+          "longo_prazo": 5819.0,
+          "total": 7041.0
+        },
+        {
+          "banco": "Banco Inter S/A",
+          "vencimento": "dez-21",
+          "curto_prazo": 612.0,
+          "longo_prazo": 0.0,
+          "total": 612.0
+        },
+        {
+          "banco": "Banco BGM S/A",
+          "vencimento": "ago-21",
+          "curto_prazo": 5498.0,
+          "longo_prazo": 0.0,
+          "total": 5498.0
+        },
+        {
+          "banco": "Banco BGM S/A",
+          "vencimento": "dez-21",
+          "curto_prazo": 7619.0,
+          "longo_prazo": 0.0,
+          "total": 7619.0
+        },
+        {
+          "banco": "Banco BGM S/A",
+          "vencimento": "dez-21",
+          "curto_prazo": 7039.0,
+          "longo_prazo": 0.0,
+          "total": 7039.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "out-21",
+          "curto_prazo": 9886.0,
+          "longo_prazo": 0.0,
+          "total": 9886.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "mar-21",
+          "curto_prazo": 775.0,
+          "longo_prazo": 0.0,
+          "total": 775.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "jan-21",
+          "curto_prazo": 545.0,
+          "longo_prazo": 0.0,
+          "total": 545.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "dez-21",
+          "curto_prazo": 10019.0,
+          "longo_prazo": 0.0,
+          "total": 10019.0
+        },
+        {
+          "banco": "Leasing - Safra",
+          "vencimento": "fev-23",
+          "curto_prazo": 264.0,
+          "longo_prazo": 298.0,
+          "total": 562.0
+        }
+      ],
+      "contingencias_possiveis": {
+        "total": 129178.0,
+        "total_anterior": 407103.0
+      },
+      "credores": [
+        {
+          "nome": "Gilberto Geraldo de Moraes",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 1800.0
+        },
+        {
+          "nome": "Alex Dias de Almeida",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 412.0
+        },
+        {
+          "nome": "José Jadilson dos Santos da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 63.0
+        },
+        {
+          "nome": "Alex Sandro da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 570.0,
+          "valor_anterior": 947.0
+        },
+        {
+          "nome": "Edcarlos Conceição Santos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1111.0,
+          "valor_anterior": 1580.0
+        },
+        {
+          "nome": "José Luis Santos Visitação",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1139.0,
+          "valor_anterior": 1640.0
+        },
+        {
+          "nome": "Joilson Rodrigues Macedo",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 716.0,
+          "valor_anterior": 1071.0
+        },
+        {
+          "nome": "Renato Assis da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 794.0,
+          "valor_anterior": 1226.0
+        },
+        {
+          "nome": "Eder Luis de Oliveira",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 642.0,
+          "valor_anterior": 972.0
+        },
+        {
+          "nome": "Lenilson Batista de Jesus",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 881.0,
+          "valor_anterior": 1339.0
+        },
+        {
+          "nome": "Diego Tardelli",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 762.0,
+          "valor_anterior": 1111.0
+        },
+        {
+          "nome": "Marcos Arouca da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 522.0,
+          "valor_anterior": 776.0
+        },
+        {
+          "nome": "Juan Maldonado Jaimez Junior",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1705.0,
+          "valor_anterior": 2399.0
+        },
+        {
+          "nome": "Humberlito Borges Teixeira",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2039.0,
+          "valor_anterior": 2836.0
+        },
+        {
+          "nome": "Junior Cesar Eduardo Machado",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2260.0,
+          "valor_anterior": 3119.0
+        },
+        {
+          "nome": "Hugo Henrique Assis do Nascimento",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2128.0,
+          "valor_anterior": 2966.0
+        },
+        {
+          "nome": "Companhia de Eng. de Tráfego-CET",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 23642.0,
+          "valor_anterior": 25402.0
+        },
+        {
+          "nome": "Carlo Pereira Berto Junior",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1077.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "A. Cordeiro Sociedade Individual",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 3669.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Alkimin Advogados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2126.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Marshield Créditos e Participações",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 13838.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Brulotti e Ferrari - Soc de Advogados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 555.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Alexandre Rodrigues da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1086.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Everton Cardoso",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 400.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Jonathan Davi Gomes",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 104.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Anderson Vieira Martins",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1419.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Anderson Luis de Carvalho",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 413.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Jucilei da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 6898.0,
+          "valor_anterior": 0.0
+        }
+      ]
     }
   },
   "https://cdn.saopaulofc.net/2022/09/relatorio-da-administracao.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2020,
-    "lido_em": "2026-12-07T17:51:39+00:00",
+    "lido_em": "2026-12-07T18:19:01+00:00",
     "valores": {
       "2020": {},
       "2019": {}
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2022/09/parecer-conselho-administrativo.pdf": {
     "versao": 3,
@@ -574,38 +1611,803 @@
     }
   },
   "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2021,
-    "lido_em": "2026-12-07T17:51:40+00:00",
+    "lido_em": "2026-12-07T18:19:01+00:00",
     "valores": {
       "2021": {
         "receita_total": 465327.0,
+        "despesas_totais": -560041.0,
+        "resultado": -106470.0,
+        "encargos_financeiros": -55508.0,
+        "receitas_financeiras": 4492.0,
+        "despesas_financeiras": -60000.0,
+        "receita_futebol": 432847.0,
         "negociacao_atletas": 121138.0,
         "tv_premiacoes": 194814.0,
+        "premiacoes": 48235.0,
         "patrocinio": 33060.0,
         "socio_torcedor": 9517.0,
         "bilheteria": 8460.0,
         "licenciamento": 15984.0,
-        "despesas_financeiras": -60000.0,
-        "resultado": -106470.0,
+        "receita_social": 28814.0,
+        "receita_estadio": 13845.0,
+        "desp_futebol": -411958.0,
+        "fut_pessoal": -166918.0,
+        "fut_encargos": -18245.0,
+        "fut_beneficios": -3582.0,
+        "fut_premios": -4588.0,
+        "fut_imagem": -52305.0,
+        "fut_amortizacao": -62952.0,
+        "fut_intermediacoes": -10959.0,
+        "fut_jogos": -15393.0,
+        "desp_social": -42094.0,
+        "desp_estadio": -18192.0,
+        "desp_admin": -32289.0,
         "ativo_total": 949647.0,
+        "caixa": 39099.0,
         "divida_bancaria": 188967.0,
-        "tributos_parcelados": 142738.0
+        "divida_bancaria_cp": 66886.0,
+        "tributos_parcelados": 142738.0,
+        "contas_receber": 509526.0,
+        "fornecedores": 10947.0,
+        "obrig_trabalhistas": 68086.0,
+        "obrig_tributarias": 6886.0,
+        "imagem_pagar": 31072.0,
+        "federativos_pagar": 38274.0,
+        "intermediacoes_pagar": 101958.0,
+        "acordos_pagar": 99501.0,
+        "provisao_contingencias": 22098.0,
+        "receitas_apropriar": 421649.0,
+        "adiantamento_contratos": 69344.0
       },
       "2020": {
         "receita_total": 358485.0,
+        "despesas_totais": -488090.0,
+        "resultado": -129605.0,
+        "encargos_financeiros": -72467.0,
+        "receitas_financeiras": 23094.0,
+        "despesas_financeiras": -95561.0,
+        "receita_futebol": 322912.0,
         "negociacao_atletas": 151316.0,
         "tv_premiacoes": 126521.0,
+        "premiacoes": 530.0,
         "patrocinio": 16176.0,
         "socio_torcedor": 7203.0,
         "bilheteria": 6538.0,
         "licenciamento": 13978.0,
-        "despesas_financeiras": -95561.0,
-        "resultado": -129605.0,
+        "receita_social": 25031.0,
+        "receita_estadio": 13743.0,
+        "desp_futebol": -332240.0,
+        "fut_pessoal": -133442.0,
+        "fut_encargos": -12714.0,
+        "fut_beneficios": -3414.0,
+        "fut_premios": -1747.0,
+        "fut_imagem": -33586.0,
+        "fut_amortizacao": -63392.0,
+        "fut_intermediacoes": -16809.0,
+        "fut_jogos": -10370.0,
+        "desp_social": -36390.0,
+        "desp_estadio": -16005.0,
+        "desp_admin": -30988.0,
         "ativo_total": 779157.0,
+        "caixa": 31720.0,
         "divida_bancaria": 153694.0,
-        "tributos_parcelados": 58592.0
+        "tributos_parcelados": 58592.0,
+        "contas_receber": 323040.0,
+        "fornecedores": 11189.0,
+        "obrig_trabalhistas": 66434.0,
+        "obrig_tributarias": 7951.0,
+        "imagem_pagar": 20932.0,
+        "federativos_pagar": 66312.0,
+        "intermediacoes_pagar": 105719.0,
+        "acordos_pagar": 72151.0,
+        "provisao_contingencias": 45619.0,
+        "receitas_apropriar": 247901.0,
+        "adiantamento_contratos": 66637.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "fev-22",
+          "curto_prazo": 3005.0,
+          "longo_prazo": 0.0,
+          "total": 3005.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "fev-22",
+          "curto_prazo": 6026.0,
+          "longo_prazo": 0.0,
+          "total": 6026.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "fev-23",
+          "curto_prazo": 4515.0,
+          "longo_prazo": 5500.0,
+          "total": 10015.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "dez-23",
+          "curto_prazo": 4361.0,
+          "longo_prazo": 4286.0,
+          "total": 8647.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "fev-22",
+          "curto_prazo": 5034.0,
+          "longo_prazo": 0.0,
+          "total": 5034.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "dez-23",
+          "curto_prazo": 2257.0,
+          "longo_prazo": 1852.0,
+          "total": 4109.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "mar-25",
+          "curto_prazo": 18601.0,
+          "longo_prazo": 51565.0,
+          "total": 70166.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "dez-23",
+          "curto_prazo": 3609.0,
+          "longo_prazo": 4672.0,
+          "total": 8281.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "dez-23",
+          "curto_prazo": 2718.0,
+          "longo_prazo": 3100.0,
+          "total": 5818.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "ago-26",
+          "curto_prazo": 4055.0,
+          "longo_prazo": 47559.0,
+          "total": 51614.0
+        },
+        {
+          "banco": "Leasing - Safra",
+          "vencimento": "fev-23",
+          "curto_prazo": 263.0,
+          "longo_prazo": 32.0,
+          "total": 295.0
+        },
+        {
+          "banco": "FIDC",
+          "vencimento": "fev-23",
+          "curto_prazo": 12442.0,
+          "longo_prazo": 3515.0,
+          "total": 15957.0
+        }
+      ],
+      "credores": [
+        {
+          "nome": "Elche CF Emiliano Ariel Rigoni",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 22666.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Cruzeiro Esporte Clube Luís Manoel Orejuela García",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 6933.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Esporte Clube Vitória Santiago Trellez Vivero",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 2000.0,
+          "valor_anterior": 2000.0
+        },
+        {
+          "nome": "AS Roma Bruno da Silva Peres",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1479.0,
+          "valor_anterior": 3001.0
+        },
+        {
+          "nome": "Deportivo Maldonado Jonathan Calleri",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1405.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Jonas Alves Junior Paulo Henrique Pereira da Silva",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 422.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Club Rubio Nu Antonio Javier Galeano Ferreira",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 295.0,
+          "valor_anterior": 611.0
+        },
+        {
+          "nome": "União Agricola Barbarense FC Juan Santos da Silva",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 200.0,
+          "valor_anterior": 200.0
+        },
+        {
+          "nome": "Avaí Futebol Clube Denilson Pereira Junior",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 110.0,
+          "valor_anterior": 110.0
+        },
+        {
+          "nome": "FC Dynamo Kyiv Danilo das Neves Pinheiro",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 22510.0
+        },
+        {
+          "nome": "Gallos Blancos de Querétaro Tiago Luis Volpi",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 10505.0
+        },
+        {
+          "nome": "Club Atlhetico Paranaense Pablo Felipe Teixeira",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 9800.0
+        },
+        {
+          "nome": "Daniel Alves da Silva Daniel Alves da Silva",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 9329.0
+        },
+        {
+          "nome": "Juan Francisco Torres Belen Juan Francisco Torres Belen",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 4470.0
+        },
+        {
+          "nome": "Social Esportiva Vitória Petros Matheus dos Santos Araujo",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 615.0
+        },
+        {
+          "nome": "Ituano Futebol Clube Igor Vinicius de Souza",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 375.0
+        },
+        {
+          "nome": "Bertolucci Assessoria Propaganda Esp. Ltda. Thiago H. Mendes Ribeiro",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 578.0,
+          "valor_anterior": 525.0
+        },
+        {
+          "nome": "Bertolucci Assessoria Propaganda Esp. Ltda. Eder Gabriel Militão",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 21221.0,
+          "valor_anterior": 19286.0
+        },
+        {
+          "nome": "Bertolucci Assessoria Propaganda Esp. Ltda. Antony Matheus dos Santos",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 5116.0,
+          "valor_anterior": 4649.0
+        },
+        {
+          "nome": "Bertolucci Assessoria Propaganda Esp. Ltda. Helio Nunes de Castro",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 2652.0,
+          "valor_anterior": 268.0
+        },
+        {
+          "nome": "Bertolucci Assessoria Propaganda Esp. Ltda. Brenner Souza da Silva",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 4242.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Link Assessoria Esportiva Paulo Henrique Chagas de Lima",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 4518.0,
+          "valor_anterior": 4058.0
+        },
+        {
+          "nome": "Datasoccer Sports Marketing Ltda David Neres Campos",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 3052.0,
+          "valor_anterior": 2794.0
+        },
+        {
+          "nome": "Link Assessoria Esportiva Lucas David Pratto",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 3764.0,
+          "valor_anterior": 3381.0
+        },
+        {
+          "nome": "DIS Esporte e Organização de Eventos Ltda. Paulo Henrique Chagas de Lima",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 2425.0,
+          "valor_anterior": 2425.0
+        },
+        {
+          "nome": "Elenko Sports Ltda. Petros Matheus dos Santos Araújo",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 1838.0,
+          "valor_anterior": 1216.0
+        },
+        {
+          "nome": "Nilson Simplício Assessoria Esportiva Ltda. Auro Álvaro/Gustavo Maia/Lucas Silva",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 1375.0,
+          "valor_anterior": 2357.0
+        },
+        {
+          "nome": "C.A. Taboão da Serra Gabriel Novaes Fernandes",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 1200.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "JD Sports Management A.E. Ltda. Christian Alberto Cueva Bravo",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 1057.0,
+          "valor_anterior": 1278.0
+        },
+        {
+          "nome": "Esporte Clube Juventude Paulo Henrique Pereira da Silva",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 1024.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Nato e Zola Sports A. Int. Ltda Paulo Henrique Pereira da Silva",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 844.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "D&D Assessoria Esportiva Ltda Auro Álvaro/Gustavo Maia/Lucas Silva",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 344.0,
+          "valor_anterior": 588.0
+        },
+        {
+          "nome": "Leão Borges Participações Ltda. Thiago Henrique Mendes Ribeiro",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 236.0,
+          "valor_anterior": 1273.0
+        },
+        {
+          "nome": "Nilton de Jesus Moreira Lucas Fernandes da Silva",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 229.0,
+          "valor_anterior": 391.0
+        },
+        {
+          "nome": "Tigres de LA UANL Christian Alberto Cueva Bravo",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 6216.0
+        },
+        {
+          "nome": "Antony Matheus dos Santos Antony Matheus dos Santos",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 4950.0
+        },
+        {
+          "nome": "Unick Football Cons. Mkt Esp. Ltda. Rodrigo Caio Coquete Russo",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1118.0
+        },
+        {
+          "nome": "Grêmio Foot-Ball Porto Alegrense Miguel de Alcantara",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 559.0
+        },
+        {
+          "nome": "Brazil Soccer Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 3061.0,
+          "valor_anterior": 6097.0
+        },
+        {
+          "nome": "B&C Consultoria e Assessoria Esportiva Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 790.0,
+          "valor_anterior": 790.0
+        },
+        {
+          "nome": "Escansette Sports Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 163.0,
+          "valor_anterior": 188.0
+        },
+        {
+          "nome": "Fábio Mello Sports Cons. Gestão Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 620.0,
+          "valor_anterior": 943.0
+        },
+        {
+          "nome": "Kirin Soccer SS Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 9442.0,
+          "valor_anterior": 7666.0
+        },
+        {
+          "nome": "Talents Sports Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1117.0,
+          "valor_anterior": 905.0
+        },
+        {
+          "nome": "Teo Sports Assessoria e Consultoria Esportiva Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 800.0,
+          "valor_anterior": 800.0
+        },
+        {
+          "nome": "Unick Football Cons. Mkt Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 4111.0,
+          "valor_anterior": 4836.0
+        },
+        {
+          "nome": "Flash Forward Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 5447.0,
+          "valor_anterior": 6027.0
+        },
+        {
+          "nome": "Link Assessoria Esportiva e Propaganda Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 4498.0,
+          "valor_anterior": 4040.0
+        },
+        {
+          "nome": "AP Gestão de Marketing Esportivo Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 348.0,
+          "valor_anterior": 348.0
+        },
+        {
+          "nome": "Carolina De Biasi Leonel Agenciamento de Profissionais",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1622.0,
+          "valor_anterior": 1622.0
+        },
+        {
+          "nome": "Autoria Sports Assessoria Marketing",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 279.0,
+          "valor_anterior": 534.0
+        },
+        {
+          "nome": "GO Assessoria Empresarial Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 338.0,
+          "valor_anterior": 468.0
+        },
+        {
+          "nome": "Elenko Sports Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1140.0,
+          "valor_anterior": 1245.0
+        },
+        {
+          "nome": "GR2 Gestão Marketing Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 566.0,
+          "valor_anterior": 858.0
+        },
+        {
+          "nome": "JLSS Consultoria Empr. Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 100.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "M23 Inter. Agenciamento Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 785.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Prattes Plan. Gestão Emp. Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1944.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Gol Brasil Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1062.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Freitas & Telles Soc. Advogados",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 368.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Sommar Consultoria e Gestão Esportiva",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 176.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "R13 Fussball Agenciamento Esp. Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 294.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "CS Sports Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 336.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Imagesport S/A",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 2196.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "OTB LAB Consultoria Esportiva Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 540.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Teixeira & Bilmaia Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 650.0,
+          "valor_anterior": 983.0
+        },
+        {
+          "nome": "Datasoccer Sports Marketing Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 494.0,
+          "valor_anterior": 452.0
+        },
+        {
+          "nome": "Alex Sandro da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 193.0,
+          "valor_anterior": 570.0
+        },
+        {
+          "nome": "Carlo Pereira Berto Junior",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 432.0,
+          "valor_anterior": 1077.0
+        },
+        {
+          "nome": "Edcarlos Conceição Santos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 477.0,
+          "valor_anterior": 1111.0
+        },
+        {
+          "nome": "José Luis Santos Visitação",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 473.0,
+          "valor_anterior": 1139.0
+        },
+        {
+          "nome": "Joilson Rodrigues Macedo",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 243.0,
+          "valor_anterior": 716.0
+        },
+        {
+          "nome": "Renato Assis da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 218.0,
+          "valor_anterior": 794.0
+        },
+        {
+          "nome": "Eder Luis de Oliveira",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 203.0,
+          "valor_anterior": 642.0
+        },
+        {
+          "nome": "Lenilson Batista de Jesus",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 271.0,
+          "valor_anterior": 881.0
+        },
+        {
+          "nome": "Diego Tardelli",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 295.0,
+          "valor_anterior": 762.0
+        },
+        {
+          "nome": "Marcos Arouca da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 183.0,
+          "valor_anterior": 522.0
+        },
+        {
+          "nome": "Juan Maldonado Jaimez Junior",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 858.0,
+          "valor_anterior": 1705.0
+        },
+        {
+          "nome": "Humberlito Borges Teixeira",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1016.0,
+          "valor_anterior": 2039.0
+        },
+        {
+          "nome": "Junior Cesar Eduardo Machado",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1131.0,
+          "valor_anterior": 2260.0
+        },
+        {
+          "nome": "Hugo Henrique Assis do Nascimento",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1034.0,
+          "valor_anterior": 2128.0
+        },
+        {
+          "nome": "Anderson Vieira Martins",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 448.0,
+          "valor_anterior": 1419.0
+        },
+        {
+          "nome": "Anderson Luis de Carvalho",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 103.0,
+          "valor_anterior": 413.0
+        },
+        {
+          "nome": "A. Cordeiro Sociedade Individual",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2727.0,
+          "valor_anterior": 3669.0
+        },
+        {
+          "nome": "Alkimin Advogados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1580.0,
+          "valor_anterior": 2126.0
+        },
+        {
+          "nome": "Alexandre Rodrigues da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 272.0,
+          "valor_anterior": 1086.0
+        },
+        {
+          "nome": "Everton Cardoso",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 100.0,
+          "valor_anterior": 400.0
+        },
+        {
+          "nome": "Companhia de Eng. de Tráfego-CET",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 23551.0,
+          "valor_anterior": 23642.0
+        },
+        {
+          "nome": "Marshield Créditos e Participações",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 10295.0,
+          "valor_anterior": 13838.0
+        },
+        {
+          "nome": "Jucilei da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 4711.0,
+          "valor_anterior": 6898.0
+        },
+        {
+          "nome": "Jonathan Davi Gomes",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 104.0
+        },
+        {
+          "nome": "Brulotti e Ferrari - Soc de Advogados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 555.0
+        },
+        {
+          "nome": "Anderson Hernanes de Carvalho",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2940.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "HOJ Empreend. Esportivos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1423.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Everton Felipe de Oliveira Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1360.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Carlos Eugênio Junior Tavares",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 626.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "João Robin Rojas Mendoza",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 633.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Daniel Alves da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 22846.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Alexandre Luis Reame",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 898.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Richarlyson Barbosa Felisbino",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 9760.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Roger Carvalho",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 60.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "João Bosco de Freitas",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 275.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Federação das Associações de Atletas Prof.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1000.0,
+          "valor_anterior": 0.0
+        }
+      ]
     }
   },
   "https://cdn.saopaulofc.net/2024/02/5-3_parecer_cof_2021.pdf": {
@@ -627,177 +2429,3160 @@
     }
   },
   "https://cdn.saopaulofc.net/2024/02/balanco-2022_demonstracoes-financeiras-e-relatorio-dos-auditores.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2022,
-    "lido_em": "2026-12-07T17:51:42+00:00",
+    "lido_em": "2026-12-07T18:19:04+00:00",
     "valores": {
       "2022": {
         "receita_total": 650841.0,
+        "despesas_totais": -622961.0,
+        "resultado": 37493.0,
+        "encargos_financeiros": -52217.0,
+        "receitas_financeiras": 9368.0,
+        "despesas_financeiras": -61585.0,
+        "receita_futebol": 588236.0,
         "negociacao_atletas": 228694.0,
         "tv_premiacoes": 176006.0,
+        "premiacoes": 29066.0,
         "patrocinio": 54143.0,
         "socio_torcedor": 18095.0,
         "bilheteria": 64402.0,
         "licenciamento": 16110.0,
-        "despesas_financeiras": -61585.0,
-        "resultado": 37493.0,
+        "receita_social": 46310.0,
+        "receita_estadio": 24463.0,
+        "desp_futebol": -457883.0,
+        "fut_pessoal": -146779.0,
+        "fut_encargos": -18815.0,
+        "fut_beneficios": -4403.0,
+        "fut_premios": -10349.0,
+        "fut_imagem": -51415.0,
+        "fut_amortizacao": -97636.0,
+        "fut_intermediacoes": -7227.0,
+        "fut_jogos": -44531.0,
+        "desp_social": -56171.0,
+        "desp_estadio": -20432.0,
         "ativo_total": 882560.0
       },
       "2021": {
         "receita_total": 465327.0,
+        "despesas_totais": -560041.0,
+        "resultado": -106470.0,
+        "encargos_financeiros": -55508.0,
+        "receitas_financeiras": 4492.0,
+        "despesas_financeiras": -60000.0,
+        "receita_futebol": 432847.0,
         "negociacao_atletas": 121138.0,
         "tv_premiacoes": 194814.0,
+        "premiacoes": 48235.0,
         "patrocinio": 33060.0,
         "socio_torcedor": 9517.0,
         "bilheteria": 8460.0,
         "licenciamento": 15984.0,
-        "despesas_financeiras": -60000.0,
-        "resultado": -106470.0,
-        "ativo_total": 949647.0
+        "receita_social": 28814.0,
+        "receita_estadio": 13845.0,
+        "desp_futebol": -411958.0,
+        "fut_pessoal": -166918.0,
+        "fut_encargos": -18245.0,
+        "fut_beneficios": -3582.0,
+        "fut_premios": -4588.0,
+        "fut_imagem": -52305.0,
+        "fut_amortizacao": -62952.0,
+        "fut_intermediacoes": -10959.0,
+        "fut_jogos": -15393.0,
+        "desp_social": -42094.0,
+        "desp_estadio": -18192.0,
+        "ativo_total": 949647.0,
+        "caixa": 11021.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "fev-23",
+          "curto_prazo": 5507.0,
+          "longo_prazo": 0.0,
+          "total": 5507.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "fev-24",
+          "curto_prazo": 1830.0,
+          "longo_prazo": 8200.0,
+          "total": 10030.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "fev-23",
+          "curto_prazo": 9189.0,
+          "longo_prazo": 0.0,
+          "total": 9189.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "fev-23",
+          "curto_prazo": 3577.0,
+          "longo_prazo": 0.0,
+          "total": 3577.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "dez-23",
+          "curto_prazo": 4333.0,
+          "longo_prazo": 0.0,
+          "total": 4333.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "dez-23",
+          "curto_prazo": 1873.0,
+          "longo_prazo": 0.0,
+          "total": 1873.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "set-23",
+          "curto_prazo": 3035.0,
+          "longo_prazo": 0.0,
+          "total": 3035.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "jun-25",
+          "curto_prazo": 2743.0,
+          "longo_prazo": 4000.0,
+          "total": 6743.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "fev-24",
+          "curto_prazo": 4308.0,
+          "longo_prazo": 833.0,
+          "total": 5141.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "mar-25",
+          "curto_prazo": 22884.0,
+          "longo_prazo": 29452.0,
+          "total": 52336.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "dez-23",
+          "curto_prazo": 4743.0,
+          "longo_prazo": 0.0,
+          "total": 4743.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "dez-23",
+          "curto_prazo": 3105.0,
+          "longo_prazo": 0.0,
+          "total": 3105.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "mai-25",
+          "curto_prazo": 4567.0,
+          "longo_prazo": 6293.0,
+          "total": 10860.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "ago-26",
+          "curto_prazo": 12688.0,
+          "longo_prazo": 36519.0,
+          "total": 49207.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "dez-23",
+          "curto_prazo": 11303.0,
+          "longo_prazo": 0.0,
+          "total": 11303.0
+        },
+        {
+          "banco": "Banco BTG Pactual S/A",
+          "vencimento": "mai-23",
+          "curto_prazo": 20000.0,
+          "longo_prazo": 0.0,
+          "total": 20000.0
+        },
+        {
+          "banco": "Leasing - Safra",
+          "vencimento": "fev-23",
+          "curto_prazo": 40.0,
+          "longo_prazo": 0.0,
+          "total": 40.0
+        },
+        {
+          "banco": "FIDC",
+          "vencimento": "fev-23",
+          "curto_prazo": 3515.0,
+          "longo_prazo": 0.0,
+          "total": 3515.0
+        }
+      ],
+      "contingencias_possiveis": {
+        "total": 129453.0,
+        "total_anterior": 144371.0
+      },
+      "credores": [
+        {
+          "nome": "Elche CF Emiliano Ariel Rigoni",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 12597.0,
+          "valor_anterior": 22666.0
+        },
+        {
+          "nome": "Deportivo Maldonado Jonathan Calleri",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 19196.0,
+          "valor_anterior": 1405.0
+        },
+        {
+          "nome": "Jonas Alves Junior Paulo Henrique Pereira da Silva",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 167.0,
+          "valor_anterior": 422.0
+        },
+        {
+          "nome": "Cruzeiro Esporte Clube Luis Manoel Orejuela Garcia",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 6933.0
+        },
+        {
+          "nome": "AS Roma Bruno da Silva Peres",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1479.0
+        },
+        {
+          "nome": "Club Rubio Nu Antonio Javier Galeano Ferreira",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 295.0
+        },
+        {
+          "nome": "União Agricola Barbarense FC Juan Santos da Silva",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 200.0
+        },
+        {
+          "nome": "Sport Club Internacional Patrick Bezerra do Nascimento",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1650.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Fortaleza Esporte Clube Felipe Alves Raymundo",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 778.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Montevideo City Torque Nahuel Adolfo Ferraresi",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1637.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Atlético Clube Goianiense Wellington Soares da Silva",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 4500.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Atlético Monte Azul Patrick Bezerra do Nascimento",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1650.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Clube Atlético Mineiro Rafael Pires Monteiro",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 4750.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "A. Cordeiro Sociedade Individual",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1204.0,
+          "valor_anterior": 2727.0
+        },
+        {
+          "nome": "Alckmin Advogados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 697.0,
+          "valor_anterior": 1580.0
+        },
+        {
+          "nome": "Companhia de Eng. de Tráfego-CET",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 24303.0,
+          "valor_anterior": 23551.0
+        },
+        {
+          "nome": "Marshield Créditos e Participações/Tozzini",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 4566.0,
+          "valor_anterior": 10295.0
+        },
+        {
+          "nome": "Jucilei da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2692.0,
+          "valor_anterior": 4711.0
+        },
+        {
+          "nome": "Anderson Hernanes de Carvalho",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1470.0,
+          "valor_anterior": 2940.0
+        },
+        {
+          "nome": "HOJ Empreend. Esportivos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 830.0,
+          "valor_anterior": 1423.0
+        },
+        {
+          "nome": "Everton Felipe de Oliveira Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 340.0,
+          "valor_anterior": 1360.0
+        },
+        {
+          "nome": "Carlos Eugênio Junior Tavares",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 446.0,
+          "valor_anterior": 626.0
+        },
+        {
+          "nome": "Daniel Alves da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 20412.0,
+          "valor_anterior": 22846.0
+        },
+        {
+          "nome": "Alexandre Luis Reame",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 495.0,
+          "valor_anterior": 898.0
+        },
+        {
+          "nome": "Richarlyson Barbosa Felisbino",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 7208.0,
+          "valor_anterior": 9760.0
+        },
+        {
+          "nome": "Federação das Associações de Atletas Prof.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 5234.0,
+          "valor_anterior": 1000.0
+        },
+        {
+          "nome": "Laporta Costa Advogados Associados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1740.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "MAB Intermdiações Participações",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1148.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Volpi 01 Marketing Ltda.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2450.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Bruno Alves Atividades",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 681.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Danilo das Neves Pinheiro ME",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 180.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Eder Citadin Martins",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 3554.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Danilo das Neves Pinheiro",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 920.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Juan Francisco Torres Belen",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 5139.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Vitor Frezarin Bueno",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1913.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Lautaro Nahuel Bustos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 694.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Adriana Cury Marduy Severini Soc.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1622.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Pablo Felipe Teixeira",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1074.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Saade Malaquias Advogados Associados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1622.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Marcos Vinicius S.R. Calazans",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 105.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Alex Sandro da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 193.0
+        },
+        {
+          "nome": "Carlos Pereira Berto Junior",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 432.0
+        },
+        {
+          "nome": "Edcarlos Conceição Santos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 477.0
+        },
+        {
+          "nome": "José Luis Santos Visitação",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 473.0
+        },
+        {
+          "nome": "Joilson Rodrigues Macedo",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 243.0
+        },
+        {
+          "nome": "Renato Assis da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 218.0
+        },
+        {
+          "nome": "Eder Luis de Oliveira",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 203.0
+        },
+        {
+          "nome": "Lenilson Batista de Jesus",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 271.0
+        },
+        {
+          "nome": "Diego Tardelli",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 295.0
+        },
+        {
+          "nome": "Marcos Arouca da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 183.0
+        },
+        {
+          "nome": "Juan Maldonado Jaimez Junior",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 858.0
+        },
+        {
+          "nome": "Humberlito Borges Teixeira",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 1016.0
+        },
+        {
+          "nome": "Junior Cesar Eduardo Machado",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 1131.0
+        },
+        {
+          "nome": "Hugo Henrique Assis do Nascimento",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 1034.0
+        },
+        {
+          "nome": "Anderson Vieira Martins",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 448.0
+        },
+        {
+          "nome": "Anderson Luis de Carvalho",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 103.0
+        },
+        {
+          "nome": "Alexandre Rodrigues da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 272.0
+        },
+        {
+          "nome": "Everton Cardoso",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 100.0
+        },
+        {
+          "nome": "Roger Carvalho",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 60.0
+        },
+        {
+          "nome": "João Bosco de Freitas",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 275.0
+        },
+        {
+          "nome": "João Robin Rojas Mendoza",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 633.0
+        }
+      ]
     }
   },
   "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2023,
-    "lido_em": "2026-12-07T17:51:44+00:00",
+    "lido_em": "2026-12-07T18:19:08+00:00",
     "valores": {
       "2023": {
         "receita_total": 668963.0,
+        "despesas_totais": -731221.0,
+        "resultado": -62258.0,
+        "encargos_financeiros": -77544.0,
+        "receitas_financeiras": 11860.0,
+        "despesas_financeiras": -89404.0,
+        "receita_futebol": 579296.0,
         "negociacao_atletas": 120724.0,
         "tv_premiacoes": 259441.0,
         "patrocinio": 46089.0,
         "socio_torcedor": 20523.0,
         "bilheteria": 110230.0,
         "licenciamento": 18519.0,
-        "despesas_financeiras": -89404.0,
-        "resultado": -62258.0,
+        "receita_social": 56711.0,
+        "receita_estadio": 43395.0,
+        "desp_futebol": -519876.0,
+        "fut_pessoal": -160671.0,
+        "fut_encargos": -20703.0,
+        "fut_beneficios": -6012.0,
+        "fut_premios": -53035.0,
+        "fut_imagem": -78832.0,
+        "fut_amortizacao": -51547.0,
+        "fut_intermediacoes": -11440.0,
+        "fut_jogos": -56624.0,
+        "desp_social": -66076.0,
+        "desp_estadio": -22902.0,
+        "desp_admin": -44823.0,
         "ativo_total": 1009099.0,
+        "caixa": 3346.0,
         "divida_bancaria": 217528.0,
-        "tributos_parcelados": 186472.0
+        "divida_bancaria_cp": 143405.0,
+        "tributos_parcelados": 186472.0,
+        "contas_receber": 606085.0,
+        "fornecedores": 25098.0,
+        "obrig_trabalhistas": 30325.0,
+        "obrig_tributarias": 6525.0,
+        "imagem_pagar": 49653.0,
+        "federativos_pagar": 57829.0,
+        "intermediacoes_pagar": 132099.0,
+        "acordos_pagar": 71527.0,
+        "provisao_contingencias": 14327.0,
+        "receitas_apropriar": 432301.0,
+        "adiantamento_contratos": 73963.0
       },
       "2022": {
         "receita_total": 650841.0,
+        "despesas_totais": -622961.0,
+        "resultado": 37493.0,
+        "encargos_financeiros": -52217.0,
+        "receitas_financeiras": 9368.0,
+        "despesas_financeiras": -61585.0,
+        "receita_futebol": 588236.0,
         "negociacao_atletas": 228694.0,
         "tv_premiacoes": 205072.0,
         "patrocinio": 54143.0,
         "socio_torcedor": 18095.0,
         "bilheteria": 64402.0,
         "licenciamento": 16110.0,
-        "despesas_financeiras": -61585.0,
-        "resultado": 37493.0,
+        "receita_social": 46310.0,
+        "receita_estadio": 24463.0,
+        "desp_futebol": -457883.0,
+        "fut_pessoal": -146779.0,
+        "fut_encargos": -18815.0,
+        "fut_beneficios": -4403.0,
+        "fut_premios": -10349.0,
+        "fut_imagem": -51415.0,
+        "fut_amortizacao": -97636.0,
+        "fut_intermediacoes": -7227.0,
+        "fut_jogos": -44531.0,
+        "desp_social": -56171.0,
+        "desp_estadio": -20432.0,
+        "desp_admin": -36258.0,
         "ativo_total": 882560.0,
+        "caixa": 26026.0,
         "divida_bancaria": 204537.0,
-        "tributos_parcelados": 180698.0
+        "tributos_parcelados": 180698.0,
+        "contas_receber": 489648.0,
+        "fornecedores": 11386.0,
+        "obrig_trabalhistas": 33207.0,
+        "obrig_tributarias": 4856.0,
+        "imagem_pagar": 11394.0,
+        "federativos_pagar": 51725.0,
+        "intermediacoes_pagar": 109207.0,
+        "acordos_pagar": 97775.0,
+        "provisao_contingencias": 13637.0,
+        "receitas_apropriar": 297541.0,
+        "adiantamento_contratos": 85356.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "abr-24",
+          "curto_prazo": 4437.0,
+          "longo_prazo": 0.0,
+          "total": 4437.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "fev-24",
+          "curto_prazo": 8213.0,
+          "longo_prazo": 0.0,
+          "total": 8213.0
+        },
+        {
+          "banco": "Banco Tricury S.A.",
+          "vencimento": "mai-24",
+          "curto_prazo": 22158.0,
+          "longo_prazo": 0.0,
+          "total": 22158.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "dez-25",
+          "curto_prazo": 10462.0,
+          "longo_prazo": 10000.0,
+          "total": 20462.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "jan-24",
+          "curto_prazo": 5116.0,
+          "longo_prazo": 0.0,
+          "total": 5116.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "mar-25",
+          "curto_prazo": 22487.0,
+          "longo_prazo": 7371.0,
+          "total": 29858.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "jun-24",
+          "curto_prazo": 5115.0,
+          "longo_prazo": 0.0,
+          "total": 5115.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "dez-24",
+          "curto_prazo": 14123.0,
+          "longo_prazo": 0.0,
+          "total": 14123.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "ago-26",
+          "curto_prazo": 14316.0,
+          "longo_prazo": 23780.0,
+          "total": 38096.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "jul-26",
+          "curto_prazo": 8480.0,
+          "longo_prazo": 17806.0,
+          "total": 26286.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "dez-24",
+          "curto_prazo": 14231.0,
+          "longo_prazo": 0.0,
+          "total": 14231.0
+        },
+        {
+          "banco": "Banco BTG Pactual S/A",
+          "vencimento": "jan-26",
+          "curto_prazo": 14267.0,
+          "longo_prazo": 15166.0,
+          "total": 29433.0
+        }
+      ],
+      "contingencias_possiveis": {
+        "total": 118728.0,
+        "total_anterior": 129453.0
+      },
+      "credores": [
+        {
+          "nome": "Elche CF Emiliano Ariel Rigoni",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 3778.0,
+          "valor_anterior": 12597.0
+        },
+        {
+          "nome": "Deportivo Maldonado Jonathan Calleri",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 11391.0,
+          "valor_anterior": 19196.0
+        },
+        {
+          "nome": "Jonas Alves Junior Paulo Henrique Pereira da Silva",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 167.0,
+          "valor_anterior": 167.0
+        },
+        {
+          "nome": "Gabriel Neves Perdomo Gabriel Neves Perdomo",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 9064.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Major League Soccer Alan Javier Franco",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 9412.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Sport Club Internacional Patrick Bezerra do Nascimento",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 550.0,
+          "valor_anterior": 1650.0
+        },
+        {
+          "nome": "Fortaleza Esporte Clube Felipe Alves Raymundo",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 778.0,
+          "valor_anterior": 778.0
+        },
+        {
+          "nome": "Montevideo City Torque Nahuel Adolfo Ferraresi",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 472.0,
+          "valor_anterior": 1637.0
+        },
+        {
+          "nome": "Atlético Clube Goianiense Wellington Soares da Silva",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1000.0,
+          "valor_anterior": 4500.0
+        },
+        {
+          "nome": "Atlético Monte Azul Patrick Bezerra do Nascimento",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1100.0,
+          "valor_anterior": 1650.0
+        },
+        {
+          "nome": "Clube Atlético Mineiro Rafael Pires Monteiro",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 2120.0,
+          "valor_anterior": 4750.0
+        },
+        {
+          "nome": "Club Atlético Banfield Giuliano Galoppo",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 2278.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Jhegson Sebastian Mendez Jhegson Sebastian Mendez",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 5696.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Club Cerro Porteño Damián Josué Bobadilla Benítez",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 5695.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Bertolucci Assessoria Propaganda Esp. Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 25671.0,
+          "valor_anterior": 34580.0
+        },
+        {
+          "nome": "Link Assessoria Esportiva",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 9458.0,
+          "valor_anterior": 10821.0
+        },
+        {
+          "nome": "Datasoccer Sports Marketing Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 819.0,
+          "valor_anterior": 2940.0
+        },
+        {
+          "nome": "DIS Esporte e Organização de Eventos Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 2425.0,
+          "valor_anterior": 2425.0
+        },
+        {
+          "nome": "Esporte Clube Juventude",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 117.0,
+          "valor_anterior": 513.0
+        },
+        {
+          "nome": "Nato e Zola Sports A. Int. Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 345.0,
+          "valor_anterior": 345.0
+        },
+        {
+          "nome": "FFP Agency Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 8967.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "EC XV de Novembro de Piracicaba",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 16141.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Lucas Lopes Beraldo",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 13451.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "América Futebol Clube",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 410.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Nilson Simplício Assessoria Esportiva Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 196.0
+        },
+        {
+          "nome": "C.A. Taboão da Serra",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 500.0
+        },
+        {
+          "nome": "JD Sports Management A. E. Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 352.0
+        },
+        {
+          "nome": "D&D Assessoria Esportiva Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 49.0
+        },
+        {
+          "nome": "Nilton de Jesus Moreira",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 33.0
+        },
+        {
+          "nome": "Brazil Soccer Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 318.0,
+          "valor_anterior": 552.0
+        },
+        {
+          "nome": "B&C Consultoria e Assessoria Esportiva Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 6333.0,
+          "valor_anterior": 6439.0
+        },
+        {
+          "nome": "Kirin Soccer SS Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 7465.0
+        },
+        {
+          "nome": "Talents Sports Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 2806.0,
+          "valor_anterior": 2990.0
+        },
+        {
+          "nome": "Teo Sports Assessoria e Consultoria Esportiva Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 800.0
+        },
+        {
+          "nome": "Unick Football Cons. Mkt Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 351.0,
+          "valor_anterior": 1038.0
+        },
+        {
+          "nome": "Flash Forward Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 3288.0,
+          "valor_anterior": 4367.0
+        },
+        {
+          "nome": "Link Assessoria Esportiva e Propaganda Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 4655.0,
+          "valor_anterior": 5876.0
+        },
+        {
+          "nome": "GO Assessoria Empresarial Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 284.0
+        },
+        {
+          "nome": "Bertolucci Assessoria Propaganda Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 4014.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Ecimer Sports M. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1649.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Juan Manuel Gonzalez",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 761.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Elenko Sports Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1681.0,
+          "valor_anterior": 1644.0
+        },
+        {
+          "nome": "M23 Inter. Agenciamento Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 42.0,
+          "valor_anterior": 210.0
+        },
+        {
+          "nome": "Prattes Plan. Gestão Emp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1928.0,
+          "valor_anterior": 1944.0
+        },
+        {
+          "nome": "Freitas & Telles Soc. Advogados",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 123.0,
+          "valor_anterior": 245.0
+        },
+        {
+          "nome": "Sommar Consultoria e Gestão Esportiva",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 59.0,
+          "valor_anterior": 105.0
+        },
+        {
+          "nome": "R13 Fussball Agenciamento Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 567.0,
+          "valor_anterior": 294.0
+        },
+        {
+          "nome": "CS Sports Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 893.0,
+          "valor_anterior": 182.0
+        },
+        {
+          "nome": "Think Ball & Sports Consulting Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1001.0,
+          "valor_anterior": 436.0
+        },
+        {
+          "nome": "ADM Esporte Futebol",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 194.0,
+          "valor_anterior": 111.0
+        },
+        {
+          "nome": "BAMA Football Group",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1404.0,
+          "valor_anterior": 1648.0
+        },
+        {
+          "nome": "Choose Sport Serv. Adm.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 15.0
+        },
+        {
+          "nome": "FGF Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 50.0,
+          "valor_anterior": 105.0
+        },
+        {
+          "nome": "KAH Esportes Entretenimento",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 85.0,
+          "valor_anterior": 209.0
+        },
+        {
+          "nome": "Soccer Player Agenciamento",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1020.0,
+          "valor_anterior": 1044.0
+        },
+        {
+          "nome": "Seven Dreams Soccer",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1367.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Gestefute Internacional",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 4722.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "F R C Empreendimentos Esportivos",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 553.0
+        },
+        {
+          "nome": "Luis Augusto Carvalho Consultoria",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1459.0,
+          "valor_anterior": 22.0
+        },
+        {
+          "nome": "Jose Alberto Chamorro Parralles",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 2847.0,
+          "valor_anterior": 2196.0
+        },
+        {
+          "nome": "CIFRA Football Management",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 141.0,
+          "valor_anterior": 380.0
+        },
+        {
+          "nome": "FFP Agency Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1273.0,
+          "valor_anterior": 150.0
+        },
+        {
+          "nome": "HSB Internacional Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 827.0,
+          "valor_anterior": 1461.0
+        },
+        {
+          "nome": "MB Serviços Digitais",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 49.0,
+          "valor_anterior": 81.0
+        },
+        {
+          "nome": "Luis Geraldo Arias",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1004.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "THE Agency Brasil Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 240.0
+        },
+        {
+          "nome": "Baredes Assessoria Esportiva",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 2421.0,
+          "valor_anterior": 2609.0
+        },
+        {
+          "nome": "MMS Agenciamento Esportivo Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1404.0
+        },
+        {
+          "nome": "Fábio Mello Sports Cons. Gestão Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 986.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Datasoccer Sports Marketing Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 133.0,
+          "valor_anterior": 368.0
+        },
+        {
+          "nome": "A. Cordeiro Sociedade Individual",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 1204.0
+        },
+        {
+          "nome": "Alckmin Advogados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 697.0
+        },
+        {
+          "nome": "Companhia de Eng. de Tráfego - CET",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 25261.0,
+          "valor_anterior": 24303.0
+        },
+        {
+          "nome": "Marshield Créditos e Participações/Tozzini",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 4566.0
+        },
+        {
+          "nome": "Jucilei da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 673.0,
+          "valor_anterior": 2692.0
+        },
+        {
+          "nome": "Anderson Hernanes de Carvalho",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 1470.0
+        },
+        {
+          "nome": "HOJ Empreend. Esportivos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 355.0,
+          "valor_anterior": 830.0
+        },
+        {
+          "nome": "Everton Felipe de Oliveira Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 340.0
+        },
+        {
+          "nome": "Carlos Eugênio Junior Tavares",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 446.0
+        },
+        {
+          "nome": "Daniel Alves da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 10150.0,
+          "valor_anterior": 20412.0
+        },
+        {
+          "nome": "Dinorah Santa Ana Bastos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 4350.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Alexandre Luis Reame",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 495.0
+        },
+        {
+          "nome": "Richarlyson Barbosa Felisbino",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 5308.0,
+          "valor_anterior": 7208.0
+        },
+        {
+          "nome": "Federação das Associações de Atletas Prof.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1077.0,
+          "valor_anterior": 5234.0
+        },
+        {
+          "nome": "Laporta Costa Advogados Associados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1020.0,
+          "valor_anterior": 1740.0
+        },
+        {
+          "nome": "MAB Intermdiações Participações",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 642.0,
+          "valor_anterior": 1148.0
+        },
+        {
+          "nome": "Volpi 01 Marketing Ltda.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1119.0,
+          "valor_anterior": 2450.0
+        },
+        {
+          "nome": "Bruno Alves Atividades",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 681.0
+        },
+        {
+          "nome": "Danilo das Neves Pinheiro ME",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 180.0
+        },
+        {
+          "nome": "Eder Citadin Martins",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2073.0,
+          "valor_anterior": 3554.0
+        },
+        {
+          "nome": "Danilo das Neves Pinheiro",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 920.0
+        },
+        {
+          "nome": "Juan Francisco Torres Belen",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 5139.0
+        },
+        {
+          "nome": "Vitor Frezarin Bueno",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 675.0,
+          "valor_anterior": 1913.0
+        },
+        {
+          "nome": "Lautaro Nahuel Bustos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 694.0
+        },
+        {
+          "nome": "Adriana Cury Marduy Severini Soc.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 787.0,
+          "valor_anterior": 1622.0
+        },
+        {
+          "nome": "Pablo Felipe Teixeira",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 1074.0
+        },
+        {
+          "nome": "Saade Malaquias Advogados Associados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 787.0,
+          "valor_anterior": 1622.0
+        },
+        {
+          "nome": "Marcos Vinicius S.R. Calazans",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 105.0
+        },
+        {
+          "nome": "Rogério Ceni",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 901.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Ceni Sports Marketing",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 3232.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Dorival Silvestre Junior",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 3146.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "M21 Esportes Ltda.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 3700.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Ripper Advogados Associados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1920.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Tannuri Ribeiro",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 88.0,
+          "valor_anterior": 0.0
+        }
+      ]
     }
   },
   "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2024,
-    "lido_em": "2026-12-07T17:51:48+00:00",
+    "lido_em": "2026-12-07T18:19:13+00:00",
     "valores": {
       "2024": {
         "receita_total": 722072.0,
+        "despesas_totais": -908116.0,
+        "resultado": -287640.0,
+        "receitas_financeiras": 3285.0,
+        "despesas_financeiras": -96671.0,
+        "receita_futebol": 582945.0,
         "negociacao_atletas": 93370.0,
         "tv_premiacoes": 239421.0,
         "patrocinio": 72269.0,
         "socio_torcedor": 51652.0,
         "bilheteria": 96098.0,
         "licenciamento": 26823.0,
-        "despesas_financeiras": -96671.0,
+        "receita_social": 72950.0,
+        "receita_estadio": 73508.0,
+        "desp_futebol": -655704.0,
+        "fut_pessoal": -204087.0,
+        "fut_encargos": -25052.0,
+        "fut_beneficios": -7749.0,
+        "fut_premios": -28829.0,
+        "fut_imagem": -109859.0,
+        "fut_amortizacao": -83123.0,
+        "fut_intermediacoes": -4025.0,
+        "fut_jogos": -70936.0,
+        "desp_social": -74657.0,
+        "desp_admin": -54029.0,
         "ativo_total": 1279503.0,
         "passivo_a_descoberto": -595787.0,
+        "caixa": 23728.0,
         "divida_bancaria": 259260.0,
-        "tributos_parcelados": 249798.0
+        "divida_bancaria_cp": 126229.0,
+        "tributos_parcelados": 249798.0,
+        "contas_receber": 763816.0,
+        "fornecedores": 24367.0,
+        "obrig_trabalhistas": 34016.0,
+        "obrig_tributarias": 9607.0,
+        "federativos_pagar": 91048.0,
+        "intermediacoes_pagar": 73831.0,
+        "acordos_pagar": 55807.0,
+        "provisao_contingencias": 16650.0,
+        "receitas_apropriar": 863188.0,
+        "adiantamento_contratos": 137749.0
       },
       "2023": {
         "receita_total": 668963.0,
+        "receitas_financeiras": 11860.0,
+        "despesas_financeiras": -89404.0,
         "negociacao_atletas": 120724.0,
         "tv_premiacoes": 259441.0,
         "patrocinio": 46089.0,
         "socio_torcedor": 20523.0,
         "bilheteria": 110230.0,
         "licenciamento": 18519.0,
-        "despesas_financeiras": -89404.0,
+        "fut_pessoal": -160671.0,
+        "fut_encargos": -20703.0,
+        "fut_beneficios": -6012.0,
+        "fut_premios": -53035.0,
+        "fut_imagem": -78832.0,
+        "fut_amortizacao": -51547.0,
+        "fut_intermediacoes": -11440.0,
+        "fut_jogos": -56624.0,
         "ativo_total": 1009099.0,
         "passivo_a_descoberto": -297026.0,
-        "tributos_parcelados": 186472.0
+        "tributos_parcelados": 186472.0,
+        "contas_receber": 606085.0,
+        "obrig_trabalhistas": 30325.0,
+        "obrig_tributarias": 6525.0,
+        "federativos_pagar": 57829.0,
+        "intermediacoes_pagar": 132099.0,
+        "acordos_pagar": 71527.0,
+        "provisao_contingencias": 14327.0,
+        "receitas_apropriar": 432301.0,
+        "adiantamento_contratos": 73963.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "mar-25",
+          "curto_prazo": null,
+          "longo_prazo": null,
+          "total": 4998.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "abr-25",
+          "curto_prazo": null,
+          "longo_prazo": null,
+          "total": 1124.0
+        }
+      ],
+      "contingencias_possiveis": {
+        "total": 326474.0,
+        "total_anterior": 118728.0,
+        "natureza": {
+          "civel": {
+            "valor": 85749.0,
+            "valor_anterior": 59390.0
+          },
+          "trabalhista": {
+            "valor": 41766.0,
+            "valor_anterior": 37179.0
+          },
+          "tributaria": {
+            "valor": 27661.0,
+            "valor_anterior": 22159.0
+          }
+        }
+      },
+      "credores": [
+        {
+          "nome": "Elche CF",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1325.0,
+          "valor_anterior": null
+        },
+        {
+          "nome": "Deportivo Maldonado",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 7253.0,
+          "valor_anterior": 11391.0
+        },
+        {
+          "nome": "Jonas Alves Junior",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 167.0,
+          "valor_anterior": 167.0
+        },
+        {
+          "nome": "Gabriel Neves Perdomo",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 7478.0,
+          "valor_anterior": 9064.0
+        },
+        {
+          "nome": "Major League Soccer",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 8704.0,
+          "valor_anterior": 9412.0
+        },
+        {
+          "nome": "Sport Club Internacional",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 550.0
+        },
+        {
+          "nome": "Fortaleza Esporte Clube",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 778.0
+        },
+        {
+          "nome": "Montevideo City Torque",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 20801.0,
+          "valor_anterior": 472.0
+        },
+        {
+          "nome": "Atlético Clube Goianiense",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1000.0
+        },
+        {
+          "nome": "Atlético Monte Azul",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1100.0
+        },
+        {
+          "nome": "Clube Atlético Mineiro",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 2120.0,
+          "valor_anterior": 2120.0
+        },
+        {
+          "nome": "Club Atlético Banfield",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 2278.0
+        },
+        {
+          "nome": "Jheson Sebastian Mendez",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 7253.0,
+          "valor_anterior": 5696.0
+        },
+        {
+          "nome": "Club Cerro Porteno",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 5802.0,
+          "valor_anterior": 5695.0
+        },
+        {
+          "nome": "Aldemir dos Santos Ferreira",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 6500.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Boa Vista Sport Club",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 540.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Clube Atletico Belgramo",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1813.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Desportivo Brasil",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 100.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Fluminense Football Club",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 8414.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Grêmio de Foot-ball Porto alegrense",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 8015.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Futebol Clube SKA Brasil",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 333.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "New Castle FC",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 965.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Bertolucci Assessoria Propaganda Esp. Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 4719.0,
+          "valor_anterior": null
+        },
+        {
+          "nome": "Link Assessoria Esportiva",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 5379.0,
+          "valor_anterior": 9458.0
+        },
+        {
+          "nome": "Datasoccer Sports Marketing Ltda",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 819.0
+        },
+        {
+          "nome": "DIS Esporte e Organização de Eventos Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 2425.0,
+          "valor_anterior": 2425.0
+        },
+        {
+          "nome": "Esporte Clube Juventude",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 117.0
+        },
+        {
+          "nome": "Nato e Zola Sports A. Int. Ltda",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 345.0,
+          "valor_anterior": 345.0
+        },
+        {
+          "nome": "FFP Agency Ltda",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 8967.0
+        },
+        {
+          "nome": "EC XV de Novembro de Piracicaba",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 11554.0,
+          "valor_anterior": 16141.0
+        },
+        {
+          "nome": "Lucas Lopes Beraldo",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 13451.0
+        },
+        {
+          "nome": "Grêmio Despotivo Prudente",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 3976.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "ADM do Futebol",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 1893.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "América Futebol Clube",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 410.0
+        },
+        {
+          "nome": "Brazil Soccer Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 105.0,
+          "valor_anterior": 318.0
+        },
+        {
+          "nome": "B&C Consultoria e Assessoria Esportiva Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1232.0,
+          "valor_anterior": 6333.0
+        },
+        {
+          "nome": "Talents Sports Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 3141.0,
+          "valor_anterior": 2806.0
+        },
+        {
+          "nome": "Unick Football Cons. Mkt Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 111.0,
+          "valor_anterior": 351.0
+        },
+        {
+          "nome": "Flash Forward Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 2192.0,
+          "valor_anterior": 3288.0
+        },
+        {
+          "nome": "Link Assessoria Esportiva e Propaganda Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 738.0,
+          "valor_anterior": 4655.0
+        },
+        {
+          "nome": "Bertolucci Assessoria Propaganda Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 5321.0,
+          "valor_anterior": 4014.0
+        },
+        {
+          "nome": "Ecimer Sports M. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 3698.0,
+          "valor_anterior": 1649.0
+        },
+        {
+          "nome": "Juan Manuel Gonzalez",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 567.0,
+          "valor_anterior": 761.0
+        },
+        {
+          "nome": "Elenko Sports Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 242.0,
+          "valor_anterior": 1681.0
+        },
+        {
+          "nome": "M23 Inter. Agenciamento Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 42.0
+        },
+        {
+          "nome": "Prattes Plan. Gestão Emp. Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1928.0
+        },
+        {
+          "nome": "Freitas & Telles Soc. Advogados",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 123.0
+        },
+        {
+          "nome": "Sommar Consultoria e Gestão Esportiva",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 86.0,
+          "valor_anterior": 59.0
+        },
+        {
+          "nome": "R13 Fussball Agenciamento Esp. Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 359.0,
+          "valor_anterior": 567.0
+        },
+        {
+          "nome": "CS Sports Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 524.0,
+          "valor_anterior": 893.0
+        },
+        {
+          "nome": "Play The Mindfute Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 382.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Roc Nation Sports Brazil Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 714.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Stadio Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 462.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Think Ball & Sports Consulting Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1001.0
+        },
+        {
+          "nome": "ADM Esporte Futebol",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 194.0
+        },
+        {
+          "nome": "BAMA Football Group",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1784.0,
+          "valor_anterior": 1404.0
+        },
+        {
+          "nome": "FGF Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 8.0,
+          "valor_anterior": 50.0
+        },
+        {
+          "nome": "KAH Esportes Entretenimento",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 26.0,
+          "valor_anterior": 85.0
+        },
+        {
+          "nome": "Soccer Player Agenciamento",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1020.0
+        },
+        {
+          "nome": "Seven Dreams Soccer",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1741.0,
+          "valor_anterior": 1367.0
+        },
+        {
+          "nome": "Gestifute Internacional",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 5017.0,
+          "valor_anterior": 4722.0
+        },
+        {
+          "nome": "Maximiniano Martinez Nino",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1210.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Luis Augusto Carvalho Consultoria",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1455.0,
+          "valor_anterior": 1459.0
+        },
+        {
+          "nome": "Jose Alberto Chamorro Parralles",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1190.0,
+          "valor_anterior": 2847.0
+        },
+        {
+          "nome": "Gabriel Marcelo Frederico",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 396.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "CIFRA Football Management",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 141.0
+        },
+        {
+          "nome": "FFP Agency Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1232.0,
+          "valor_anterior": 1273.0
+        },
+        {
+          "nome": "HSB Internacional Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 118.0,
+          "valor_anterior": 827.0
+        },
+        {
+          "nome": "MB Serviços Digitais",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 28.0,
+          "valor_anterior": 49.0
+        },
+        {
+          "nome": "Luis Geraldo Arias",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 921.0,
+          "valor_anterior": 1004.0
+        },
+        {
+          "nome": "Baredes Assessoria Esportiva",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 3083.0,
+          "valor_anterior": 2421.0
+        },
+        {
+          "nome": "PLG Group Limited",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 732.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Cavalcanti Assessoria Esportiva",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 234.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Fábio Mello Sports Cons. Gestão Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 736.0,
+          "valor_anterior": 986.0
+        },
+        {
+          "nome": "Datasoccer Sports Marketing Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 88.0,
+          "valor_anterior": 133.0
+        },
+        {
+          "nome": "Companhia de Eng. de Tráfego-CET",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 25444.0,
+          "valor_anterior": 25261.0
+        },
+        {
+          "nome": "Jucilei da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 673.0
+        },
+        {
+          "nome": "HOJ Empreend. Esportivos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 119.0,
+          "valor_anterior": 355.0
+        },
+        {
+          "nome": "Daniel Alves da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 6767.0,
+          "valor_anterior": 10150.0
+        },
+        {
+          "nome": "Dinorah Santa Ana Bastos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2900.0,
+          "valor_anterior": 4350.0
+        },
+        {
+          "nome": "DC 27 Agênciamento Esportivo",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1405.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Richarlyson Barbosa Felisbino",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2538.0,
+          "valor_anterior": 5308.0
+        },
+        {
+          "nome": "Federação das Associações de Atletas Prof.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 431.0,
+          "valor_anterior": 1077.0
+        },
+        {
+          "nome": "Laporta Costa Advogados Associados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 300.0,
+          "valor_anterior": 1020.0
+        },
+        {
+          "nome": "MAB Intermdiações Participações",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 275.0,
+          "valor_anterior": 642.0
+        },
+        {
+          "nome": "Volpi 01 Marketing Ltda",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 1119.0
+        },
+        {
+          "nome": "Eder Citadin Martins",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 296.0,
+          "valor_anterior": 2073.0
+        },
+        {
+          "nome": "Miami Gestão Empresarial",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2009.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Vitor Frezarin Bueno",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 675.0
+        },
+        {
+          "nome": "Adriana Cury Marduy Severini Soc.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 157.0,
+          "valor_anterior": 787.0
+        },
+        {
+          "nome": "Saade Malaquias Advogados Associados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 157.0,
+          "valor_anterior": 787.0
+        },
+        {
+          "nome": "Rogério Ceni",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 300.0,
+          "valor_anterior": 901.0
+        },
+        {
+          "nome": "Ceni Sports Marketing",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1191.0,
+          "valor_anterior": 3232.0
+        },
+        {
+          "nome": "Dorival Silvestre Junior",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2288.0,
+          "valor_anterior": 3146.0
+        },
+        {
+          "nome": "DSJ Administradora de Bens",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2443.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "M21 Esportes Ltda",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1233.0,
+          "valor_anterior": 3700.0
+        },
+        {
+          "nome": "Ripper Advogados Associados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1953.0,
+          "valor_anterior": 1920.0
+        },
+        {
+          "nome": "Tannuri Ribeiro",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 751.0,
+          "valor_anterior": 88.0
+        }
+      ]
     }
   },
   "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2025,
-    "lido_em": "2026-12-07T17:51:51+00:00",
+    "lido_em": "2026-12-07T18:19:15+00:00",
     "valores": {
       "2025": {
         "receita_total": 1073921.0,
+        "despesas_totais": -1016940.0,
+        "resultado": 56981.0,
+        "encargos_financeiros": -125205.0,
+        "receitas_financeiras": 14731.0,
+        "despesas_financeiras": -116041.0,
+        "cotas_fundos": -23895.0,
+        "receita_futebol": 835948.0,
         "negociacao_atletas": 283756.0,
         "tv_premiacoes": 245095.0,
         "patrocinio": 121386.0,
         "socio_torcedor": 56243.0,
         "bilheteria": 64176.0,
         "licenciamento": 32743.0,
-        "despesas_financeiras": -116041.0,
-        "resultado": 56981.0,
+        "receita_social": 74071.0,
+        "receita_estadio": 118942.0,
+        "desp_futebol": -728961.0,
+        "fut_pessoal": -225701.0,
+        "fut_encargos": -28942.0,
+        "fut_beneficios": -9297.0,
+        "fut_premios": -8649.0,
+        "fut_imagem": -102509.0,
+        "fut_amortizacao": -97549.0,
+        "fut_intermediacoes": -31350.0,
+        "fut_jogos": -59190.0,
+        "desp_social": -77008.0,
+        "desp_estadio": -29334.0,
+        "desp_admin": -56432.0,
+        "folha_total": 340986.0,
         "ativo_total": 1918519.0,
         "passivo_a_descoberto": -536217.0,
+        "caixa": 23958.0,
         "divida_bancaria": 277671.0,
-        "tributos_parcelados": 222863.0
+        "divida_bancaria_cp": 195932.0,
+        "tributos_parcelados": 222863.0,
+        "tvm": 86594.0,
+        "contas_receber": 1431051.0,
+        "fornecedores": 19318.0,
+        "obrig_trabalhistas": 49183.0,
+        "obrig_tributarias": 11948.0,
+        "imagem_pagar": 69112.0,
+        "federativos_pagar": 59630.0,
+        "intermediacoes_pagar": 103732.0,
+        "acordos_pagar": 80349.0,
+        "provisao_contingencias": 22975.0,
+        "receitas_apropriar": 1387301.0,
+        "adiantamento_contratos": 150654.0
       },
       "2024": {
         "receita_total": 727572.0,
+        "despesas_totais": -1015212.0,
+        "resultado": -287640.0,
+        "encargos_financeiros": -102295.0,
+        "receitas_financeiras": 3285.0,
+        "despesas_financeiras": -96671.0,
+        "cotas_fundos": -8909.0,
+        "receita_futebol": 588445.0,
         "negociacao_atletas": 93370.0,
         "tv_premiacoes": 239421.0,
         "patrocinio": 72269.0,
         "socio_torcedor": 51652.0,
         "bilheteria": 96098.0,
         "licenciamento": 26823.0,
-        "despesas_financeiras": -96671.0,
-        "resultado": -287640.0,
+        "receita_social": 72950.0,
+        "receita_estadio": 73508.0,
+        "desp_futebol": -753891.0,
+        "fut_pessoal": -204087.0,
+        "fut_encargos": -25052.0,
+        "fut_beneficios": -7749.0,
+        "fut_premios": -28829.0,
+        "fut_imagem": -109859.0,
+        "fut_amortizacao": -83123.0,
+        "fut_intermediacoes": -4025.0,
+        "fut_jogos": -70936.0,
+        "desp_social": -74657.0,
+        "desp_estadio": -30340.0,
+        "desp_admin": -54029.0,
+        "folha_total": 332478.0,
         "ativo_total": 1279503.0,
         "passivo_a_descoberto": -595787.0,
+        "caixa": 23728.0,
         "divida_bancaria": 259260.0,
-        "tributos_parcelados": 249798.0
+        "tributos_parcelados": 249798.0,
+        "tvm": 81601.0,
+        "contas_receber": 763816.0,
+        "fornecedores": 24367.0,
+        "obrig_trabalhistas": 34016.0,
+        "obrig_tributarias": 9607.0,
+        "imagem_pagar": 59969.0,
+        "federativos_pagar": 91048.0,
+        "intermediacoes_pagar": 73831.0,
+        "acordos_pagar": 55807.0,
+        "provisao_contingencias": 16650.0,
+        "receitas_apropriar": 863188.0,
+        "adiantamento_contratos": 137749.0
       }
-    }
+    },
+    "notas": {}
   },
   "https://cdn.saopaulofc.net/2026/04/420-2026-7-spfc-df-31-12-2025-rai-pdf-ass-1-1_completo.pdf": {
-    "versao": 6,
+    "versao": 8,
     "ano": 2025,
-    "lido_em": "2026-12-07T17:51:53+00:00",
+    "lido_em": "2026-12-07T18:19:18+00:00",
     "valores": {
       "2025": {
         "receita_total": 1073921.0,
+        "despesas_totais": -1016940.0,
+        "resultado": 56981.0,
+        "encargos_financeiros": -125205.0,
+        "receitas_financeiras": 14731.0,
+        "despesas_financeiras": -116041.0,
+        "cotas_fundos": -23895.0,
+        "receita_futebol": 835948.0,
         "negociacao_atletas": 283756.0,
         "tv_premiacoes": 245095.0,
         "patrocinio": 121386.0,
         "socio_torcedor": 56243.0,
         "bilheteria": 64176.0,
         "licenciamento": 32743.0,
-        "despesas_financeiras": -116041.0,
-        "resultado": 56981.0,
+        "receita_social": 74071.0,
+        "receita_estadio": 118942.0,
+        "desp_futebol": -728961.0,
+        "fut_pessoal": -225701.0,
+        "fut_encargos": -28942.0,
+        "fut_beneficios": -9297.0,
+        "fut_premios": -8649.0,
+        "fut_imagem": -102509.0,
+        "fut_amortizacao": -97549.0,
+        "fut_intermediacoes": -31350.0,
+        "fut_jogos": -59190.0,
+        "desp_social": -77008.0,
+        "desp_estadio": -29334.0,
+        "desp_admin": -56432.0,
+        "folha_total": 340986.0,
         "ativo_total": 1918519.0,
         "passivo_a_descoberto": -536217.0,
+        "caixa": 23958.0,
         "divida_bancaria": 277671.0,
-        "tributos_parcelados": 222863.0
+        "divida_bancaria_cp": 195932.0,
+        "tributos_parcelados": 222863.0,
+        "tvm": 86594.0,
+        "contas_receber": 1431051.0,
+        "fornecedores": 19318.0,
+        "obrig_trabalhistas": 49183.0,
+        "obrig_tributarias": 11948.0,
+        "imagem_pagar": 69112.0,
+        "federativos_pagar": 59630.0,
+        "intermediacoes_pagar": 103732.0,
+        "acordos_pagar": 80349.0,
+        "provisao_contingencias": 22975.0,
+        "receitas_apropriar": 1387301.0,
+        "adiantamento_contratos": 150654.0
       },
       "2024": {
         "receita_total": 727572.0,
+        "despesas_totais": -1015212.0,
+        "resultado": -287640.0,
+        "encargos_financeiros": -102295.0,
+        "receitas_financeiras": 3285.0,
+        "despesas_financeiras": -96671.0,
+        "cotas_fundos": -8909.0,
+        "receita_futebol": 588445.0,
         "negociacao_atletas": 93370.0,
         "tv_premiacoes": 239421.0,
         "patrocinio": 72269.0,
         "socio_torcedor": 51652.0,
         "bilheteria": 96098.0,
         "licenciamento": 26823.0,
-        "despesas_financeiras": -96671.0,
-        "resultado": -287640.0,
+        "receita_social": 72950.0,
+        "receita_estadio": 73508.0,
+        "desp_futebol": -753891.0,
+        "fut_pessoal": -204087.0,
+        "fut_encargos": -25052.0,
+        "fut_beneficios": -7749.0,
+        "fut_premios": -28829.0,
+        "fut_imagem": -109859.0,
+        "fut_amortizacao": -83123.0,
+        "fut_intermediacoes": -4025.0,
+        "fut_jogos": -70936.0,
+        "desp_social": -74657.0,
+        "desp_estadio": -30340.0,
+        "desp_admin": -54029.0,
+        "folha_total": 332478.0,
         "ativo_total": 1279503.0,
         "passivo_a_descoberto": -595787.0,
+        "caixa": 23728.0,
         "divida_bancaria": 259260.0,
-        "tributos_parcelados": 249798.0
+        "tributos_parcelados": 249798.0,
+        "tvm": 81601.0,
+        "contas_receber": 763816.0,
+        "fornecedores": 24367.0,
+        "obrig_trabalhistas": 34016.0,
+        "obrig_tributarias": 9607.0,
+        "imagem_pagar": 59969.0,
+        "federativos_pagar": 91048.0,
+        "intermediacoes_pagar": 73831.0,
+        "acordos_pagar": 55807.0,
+        "provisao_contingencias": 16650.0,
+        "receitas_apropriar": 863188.0,
+        "adiantamento_contratos": 137749.0
       }
+    },
+    "notas": {
+      "bancos": [
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "jun-26",
+          "curto_prazo": 4995.0,
+          "longo_prazo": 0.0,
+          "total": 4995.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "ago-29",
+          "curto_prazo": 3851.0,
+          "longo_prazo": 15918.0,
+          "total": 19769.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "ago-29",
+          "curto_prazo": 5140.0,
+          "longo_prazo": 21078.0,
+          "total": 26218.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "ago-29",
+          "curto_prazo": 8281.0,
+          "longo_prazo": 35338.0,
+          "total": 43619.0
+        },
+        {
+          "banco": "Banco Bradesco S.A.",
+          "vencimento": "dez-26",
+          "curto_prazo": 20953.0,
+          "longo_prazo": 0.0,
+          "total": 20953.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "jun-26",
+          "curto_prazo": 14489.0,
+          "longo_prazo": 0.0,
+          "total": 14489.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "mai-26",
+          "curto_prazo": 25101.0,
+          "longo_prazo": 0.0,
+          "total": 25101.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "mai-27",
+          "curto_prazo": 27987.0,
+          "longo_prazo": 3578.0,
+          "total": 31565.0
+        },
+        {
+          "banco": "Banco Daycoval S/A",
+          "vencimento": "dez-26",
+          "curto_prazo": 77859.0,
+          "longo_prazo": 0.0,
+          "total": 77859.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "abr-27",
+          "curto_prazo": 6596.0,
+          "longo_prazo": 5605.0,
+          "total": 12201.0
+        },
+        {
+          "banco": "Banco Rendimento S.A.",
+          "vencimento": "abr-27",
+          "curto_prazo": 680.0,
+          "longo_prazo": 222.0,
+          "total": 902.0
+        }
+      ],
+      "taxa_media_am": 1.679,
+      "taxa_media_aa": 22.1154,
+      "contingencias_possiveis": {
+        "total": 238714.0,
+        "total_anterior": 326474.0,
+        "natureza": {
+          "civel": {
+            "valor": 17807.0,
+            "valor_anterior": 85749.0
+          },
+          "trabalhista": {
+            "valor": 26049.0,
+            "valor_anterior": 41766.0
+          },
+          "tributaria": {
+            "valor": 14550.0,
+            "valor_anterior": 27661.0
+          },
+          "solidaria": {
+            "valor": 180308.0,
+            "valor_anterior": 171298.0
+          }
+        }
+      },
+      "credores": [
+        {
+          "nome": "Elche CF",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1142.0,
+          "valor_anterior": 1325.0
+        },
+        {
+          "nome": "Deportivo Maldonado",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 7253.0
+        },
+        {
+          "nome": "Jonas Alves Junior",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 167.0,
+          "valor_anterior": 167.0
+        },
+        {
+          "nome": "Gabriel Neves Perdomo",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 5289.0,
+          "valor_anterior": 7478.0
+        },
+        {
+          "nome": "Major League Soccer",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 8704.0
+        },
+        {
+          "nome": "Montevideo City Torque",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 7968.0,
+          "valor_anterior": 20801.0
+        },
+        {
+          "nome": "Clube Futebol com Vida",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 900.0,
+          "valor_anterior": null
+        },
+        {
+          "nome": "Clube Atlético Mineiro",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 2120.0,
+          "valor_anterior": 2120.0
+        },
+        {
+          "nome": "Red Bull Bragantino",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1000.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Jheson Sebastian Mendez (Seth Sports)",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 6877.0,
+          "valor_anterior": 7253.0
+        },
+        {
+          "nome": "Club Cerro Porteno",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 5802.0
+        },
+        {
+          "nome": "Cuiabá Esporte Clube",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1300.0,
+          "valor_anterior": null
+        },
+        {
+          "nome": "Aldemir dos Santos Ferreira",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 6500.0,
+          "valor_anterior": 6500.0
+        },
+        {
+          "nome": "Boa Vista Sport Club",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 540.0
+        },
+        {
+          "nome": "Ceará Sporting Club",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 600.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "CA River Plate",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 13288.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Clube Atletico Belgramo",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1813.0
+        },
+        {
+          "nome": "Desportivo Brasil",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1200.0,
+          "valor_anterior": 100.0
+        },
+        {
+          "nome": "Fluminense Football Club",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 4678.0,
+          "valor_anterior": 8414.0
+        },
+        {
+          "nome": "Grêmio de Foot-ball Porto alegrense",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1899.0,
+          "valor_anterior": 8015.0
+        },
+        {
+          "nome": "Futebol Clube SKA Brasil",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 333.0
+        },
+        {
+          "nome": "Vasco da Gama",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 1500.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "New Castle FC",
+          "categoria": "Clubes (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 965.0
+        },
+        {
+          "nome": "Bertolucci Assessoria Propaganda Esp. Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 11495.0,
+          "valor_anterior": 4719.0
+        },
+        {
+          "nome": "Link Assessoria Esportiva",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 3044.0,
+          "valor_anterior": 5379.0
+        },
+        {
+          "nome": "DIS Esporte e Organização de Eventos Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 2425.0,
+          "valor_anterior": 2425.0
+        },
+        {
+          "nome": "Nato e Zola Sports A. Int. Ltda",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 401.0,
+          "valor_anterior": 345.0
+        },
+        {
+          "nome": "EC XV de Novembro de Piracicaba",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 11554.0
+        },
+        {
+          "nome": "Grêmio Despotivo Prudente",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 717.0,
+          "valor_anterior": 3976.0
+        },
+        {
+          "nome": "Angelo Henrique Candido Siqueira",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 2911.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Henrique Fabiano do Carmo",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 1609.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Matheus Alves Nascimento",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 3751.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Rodrigo Nestor Bertalia",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 3333.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Atlético Clube Goianiense",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 900.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Boa Vista Sport Club",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 9342.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Ali Barat",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 3072.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Border Intermediação",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 41.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Unione Cálcio Agênciamento",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 4894.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Stadio Sports",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 1155.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Talents Sports Ltda.",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 3458.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "ADM do Futebol",
+          "categoria": "Empresários e terceiros (venda de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1893.0
+        },
+        {
+          "nome": "Brazil Soccer Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 105.0
+        },
+        {
+          "nome": "Augustin Maria Larguia",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1222.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Juan José Antico",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 337.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "LG Esportes Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 660.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Madeira Assessoria Esportiva",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 200.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Magrelia S/A",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 150.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Offside Limited",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 32.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Prosports S/A",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 515.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Rickman Sports Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 27.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Taveira Sports Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 60.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Vibra Futbol Corp",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 378.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "B&C Consultoria e Assessoria Esportiva Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1232.0
+        },
+        {
+          "nome": "AIS Football Brasil Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 5184.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Talents Sports Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 3929.0,
+          "valor_anterior": 3141.0
+        },
+        {
+          "nome": "Unick Football Cons. Mkt Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 187.0,
+          "valor_anterior": 111.0
+        },
+        {
+          "nome": "Flash Forward Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1096.0,
+          "valor_anterior": 2192.0
+        },
+        {
+          "nome": "Link Assessoria Esportiva e Propaganda Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 3872.0,
+          "valor_anterior": 738.0
+        },
+        {
+          "nome": "Bertolucci Assessoria Propaganda Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 9591.0,
+          "valor_anterior": 5321.0
+        },
+        {
+          "nome": "Ecimer Sports M. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 2412.0,
+          "valor_anterior": 3698.0
+        },
+        {
+          "nome": "Juan Manuel Gonzalez",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 567.0
+        },
+        {
+          "nome": "Elenko Sports Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 81.0,
+          "valor_anterior": 242.0
+        },
+        {
+          "nome": "M23 Inter. Agenciamento Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 30.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Sommar Consultoria e Gestão Esportiva",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 312.0,
+          "valor_anterior": 86.0
+        },
+        {
+          "nome": "R13 Fussball Agenciamento Esp. Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 359.0
+        },
+        {
+          "nome": "CS Sports Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 273.0,
+          "valor_anterior": 524.0
+        },
+        {
+          "nome": "Play The Mindfute Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 424.0,
+          "valor_anterior": 382.0
+        },
+        {
+          "nome": "Roc Nation Sports Brazil Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 196.0,
+          "valor_anterior": 714.0
+        },
+        {
+          "nome": "Stadio Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1192.0,
+          "valor_anterior": 462.0
+        },
+        {
+          "nome": "ADM Esporte Futebol",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 242.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "BAMA Football Group",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1784.0
+        },
+        {
+          "nome": "FGF Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 8.0
+        },
+        {
+          "nome": "KAH Esportes Entretenimento",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 2.0,
+          "valor_anterior": 26.0
+        },
+        {
+          "nome": "Seven Dreams Soccer",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1553.0,
+          "valor_anterior": 1741.0
+        },
+        {
+          "nome": "Gestifute Internacional",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 4439.0,
+          "valor_anterior": 5017.0
+        },
+        {
+          "nome": "Maximiniano Martinez Nino",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1034.0,
+          "valor_anterior": 1210.0
+        },
+        {
+          "nome": "Luis Augusto Carvalho Consultoria",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 1455.0,
+          "valor_anterior": 1455.0
+        },
+        {
+          "nome": "Jose Alberto Chamorro Parralles",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 2939.0,
+          "valor_anterior": 1190.0
+        },
+        {
+          "nome": "Gabriel Marcelo Frederico",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 396.0
+        },
+        {
+          "nome": "FFP Agency Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 1232.0
+        },
+        {
+          "nome": "HSB Internacional Sports",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 134.0,
+          "valor_anterior": 118.0
+        },
+        {
+          "nome": "MB Serviços Digitais",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 28.0
+        },
+        {
+          "nome": "Luis Geraldo Arias",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 921.0,
+          "valor_anterior": 921.0
+        },
+        {
+          "nome": "Baredes Assessoria Esportiva",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 2272.0,
+          "valor_anterior": 3083.0
+        },
+        {
+          "nome": "PLG Group Limited",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 732.0
+        },
+        {
+          "nome": "Cavalcanti Assessoria Esportiva",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 18.0,
+          "valor_anterior": 234.0
+        },
+        {
+          "nome": "Fábio Mello Sports Cons. Gestão Esp. Ltda.",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 902.0,
+          "valor_anterior": 736.0
+        },
+        {
+          "nome": "Datasoccer Sports Marketing Ltda",
+          "categoria": "Empresários (compra de atletas)",
+          "valor": 0.0,
+          "valor_anterior": 88.0
+        },
+        {
+          "nome": "Companhia de Eng. de Tráfego-CET",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 25920.0,
+          "valor_anterior": 25444.0
+        },
+        {
+          "nome": "Agnelo Aparecido de Souza",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 882.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "HOJ Empreend. Esportivos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 119.0,
+          "valor_anterior": 119.0
+        },
+        {
+          "nome": "Daniel Alves da Silva",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 3383.0,
+          "valor_anterior": 6767.0
+        },
+        {
+          "nome": "Dinorah Santa Ana Bastos",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1450.0,
+          "valor_anterior": 2900.0
+        },
+        {
+          "nome": "DC 27 Agênciamento Esportivo",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 1405.0
+        },
+        {
+          "nome": "Richarlyson Barbosa Felisbino",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 2538.0
+        },
+        {
+          "nome": "Federação das Associações de Atletas Prof.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 431.0
+        },
+        {
+          "nome": "Laporta Costa Advogados Associados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 300.0
+        },
+        {
+          "nome": "MAB Intermdiações Participações",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 275.0
+        },
+        {
+          "nome": "Eder Citadin Martins",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 296.0
+        },
+        {
+          "nome": "Miami Gestão Empresarial",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 856.0,
+          "valor_anterior": 2009.0
+        },
+        {
+          "nome": "Adriana Cury Marduy Severini Soc.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 390.0,
+          "valor_anterior": 157.0
+        },
+        {
+          "nome": "Saade Malaquias Advogados Associados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 390.0,
+          "valor_anterior": 157.0
+        },
+        {
+          "nome": "Rogério Ceni",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 300.0
+        },
+        {
+          "nome": "NK Esporte Profissional ME",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 7758.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Ceni Sports Marketing",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 1191.0
+        },
+        {
+          "nome": "Dorival Silvestre Junior",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1430.0,
+          "valor_anterior": 2288.0
+        },
+        {
+          "nome": "DSJ Administradora de Bens",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1852.0,
+          "valor_anterior": 2443.0
+        },
+        {
+          "nome": "M21 Esportes Ltda",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 0.0,
+          "valor_anterior": 1233.0
+        },
+        {
+          "nome": "Eduardo Novaes Soc. Ind.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1170.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Adriana Costa Soc. Ind.",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2260.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "André Cury Marduy",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 5063.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Carvalho,Sica, Miszat,Vidigal",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1990.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Cornacchioni Sociedade de Advogados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2400.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Costa Pereira e Di Pietro",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 8696.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Igor Matheus Liziero Pereira",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 900.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "I Matheus L. Pereira",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 648.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Nogueira Dourado Soc. De Advogados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2815.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "R13 Fussball Agênciamento Ltda",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 205.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "R13 Marketing Esportivo Ltda",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 800.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "RCF Marketing Esportivo Ltda",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 256.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Vero Sports Ltda",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 960.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Ripper Advogados Associados",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2936.0,
+          "valor_anterior": 1953.0
+        },
+        {
+          "nome": "Hernan Jorge Crespo",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 2101.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Guilherme Tavares Martorelli",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 610.0,
+          "valor_anterior": 0.0
+        },
+        {
+          "nome": "Tannuri Ribeiro",
+          "categoria": "Acordos trabalhistas e cíveis",
+          "valor": 1471.0,
+          "valor_anterior": 751.0
+        }
+      ]
     }
   }
 }

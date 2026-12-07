@@ -8,6 +8,7 @@ import sys
 import traceback
 
 import financeiro
+import ipca
 import jogos as mod_jogos
 import transparencia
 from comum import DADOS, agora_iso, gravar_json, gravar_se_mudou, ler_json
@@ -17,6 +18,7 @@ ARQ_FIN = DADOS / "financeiro.json"
 ARQ_JOGOS = DADOS / "jogos.json"
 ARQ_NOVIDADES = DADOS / "novidades.json"
 ARQ_STATUS = DADOS / "status.json"
+ARQ_IPCA = DADOS / "ipca.json"
 MAX_NOVIDADES = 300
 
 mensagens: list[str] = []
@@ -107,7 +109,15 @@ def main() -> int:
         erros["jogos"] = str(e)
         traceback.print_exc()
 
-    # 4) Novidades e status ----------------------------------------------------
+    # 4) IPCA para correção pela inflação (falha aqui não é grave) ----------------
+    try:
+        dados_ipca = ipca.coletar()
+        if gravar_se_mudou(ARQ_IPCA, dados_ipca):
+            log(f"IPCA atualizado até {dados_ipca['referencia']}")
+    except Exception as e:
+        log(f"IPCA: não foi possível atualizar ({e})")
+
+    # 5) Novidades e status ----------------------------------------------------
     if novas:
         novidades = (novas[::-1] + novidades)[:MAX_NOVIDADES]
         gravar_json(ARQ_NOVIDADES, novidades)
