@@ -1,0 +1,1322 @@
+{
+  "unidade": "R$ mil",
+  "indicadores": {
+    "receita_total": "Receita operacional total",
+    "negociacao_atletas": "Venda de atletas",
+    "tv_premiacoes": "Direitos de TV e premiações",
+    "patrocinio": "Publicidade e patrocínio",
+    "socio_torcedor": "Sócio-torcedor",
+    "bilheteria": "Bilheteria",
+    "licenciamento": "Licenciamento da marca",
+    "despesas_financeiras": "Despesas financeiras",
+    "resultado": "Superávit / déficit do exercício",
+    "ativo_total": "Ativo total",
+    "passivo_a_descoberto": "Patrimônio líquido (negativo = passivo a descoberto)",
+    "divida_bancaria": "Dívida bancária (instituições financeiras)",
+    "tributos_parcelados": "Tributos parcelados"
+  },
+  "anos": {
+    "2005": {
+      "valores": {
+        "negociacao_atletas": 26152.0,
+        "tv_premiacoes": 25810.0,
+        "patrocinio": 11106.0,
+        "bilheteria": 13651.0,
+        "licenciamento": 1412.0,
+        "despesas_financeiras": -2534.0,
+        "resultado": 3942.0,
+        "ativo_total": 196802.0,
+        "passivo_a_descoberto": 128075.0
+      },
+      "fontes": {
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "passivo_a_descoberto": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        }
+      }
+    },
+    "2006": {
+      "valores": {
+        "negociacao_atletas": 21789.0,
+        "tv_premiacoes": 27780.0,
+        "patrocinio": 21297.0,
+        "bilheteria": 18536.0,
+        "licenciamento": 3857.0,
+        "despesas_financeiras": -4903.0,
+        "resultado": 2486.0,
+        "ativo_total": 207111.0,
+        "passivo_a_descoberto": 131227.0,
+        "receita_total": 122302.0,
+        "socio_torcedor": 3048.0
+      },
+      "fontes": {
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "passivo_a_descoberto": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2006.pdf",
+          "balanco": 2006
+        },
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        }
+      }
+    },
+    "2007": {
+      "valores": {
+        "receita_total": 176569.0,
+        "negociacao_atletas": 76106.0,
+        "tv_premiacoes": 24855.0,
+        "patrocinio": 19628.0,
+        "socio_torcedor": 3534.0,
+        "bilheteria": 12464.0,
+        "licenciamento": 5174.0,
+        "despesas_financeiras": -5890.0,
+        "resultado": 3848.0,
+        "ativo_total": 370964.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2007.pdf",
+          "balanco": 2007
+        }
+      }
+    },
+    "2008": {
+      "valores": {
+        "receita_total": 157971.0,
+        "negociacao_atletas": 30562.0,
+        "tv_premiacoes": 27320.0,
+        "patrocinio": 18283.0,
+        "socio_torcedor": 3920.0,
+        "bilheteria": 16760.0,
+        "licenciamento": 6001.0,
+        "despesas_financeiras": -7828.0,
+        "resultado": 2244.0,
+        "ativo_total": 373883.0,
+        "divida_bancaria": 45609.0,
+        "tributos_parcelados": 44880.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        }
+      }
+    },
+    "2009": {
+      "valores": {
+        "receita_total": 172884.0,
+        "negociacao_atletas": 14431.0,
+        "tv_premiacoes": 37074.0,
+        "patrocinio": 31344.0,
+        "socio_torcedor": 5314.0,
+        "bilheteria": 21411.0,
+        "licenciamento": 6943.0,
+        "despesas_financeiras": -11596.0,
+        "resultado": 426.0,
+        "ativo_total": 372156.0,
+        "divida_bancaria": 54935.0,
+        "tributos_parcelados": 44941.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2009b.pdf",
+          "balanco": 2009
+        }
+      }
+    },
+    "2010": {
+      "valores": {
+        "receita_total": 194708.0,
+        "negociacao_atletas": 29752.0,
+        "patrocinio": 17884.0,
+        "socio_torcedor": 5299.0,
+        "bilheteria": 22260.0,
+        "licenciamento": 8649.0,
+        "despesas_financeiras": -12792.0,
+        "resultado": 454.0,
+        "ativo_total": 395323.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2010.pdf",
+          "balanco": 2010
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2010.pdf",
+          "balanco": 2010
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        }
+      }
+    },
+    "2011": {
+      "valores": {
+        "negociacao_atletas": 24970.0,
+        "patrocinio": 30602.0,
+        "socio_torcedor": 3267.0,
+        "bilheteria": 18172.0,
+        "licenciamento": 10845.0,
+        "despesas_financeiras": -18157.0,
+        "resultado": 220.0,
+        "ativo_total": 489296.0,
+        "tv_premiacoes": 67134.0
+      },
+      "fontes": {
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2011b.pdf",
+          "balanco": 2011
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2012.pdf",
+          "balanco": 2012
+        }
+      }
+    },
+    "2012": {
+      "valores": {
+        "negociacao_atletas": 46293.0,
+        "tv_premiacoes": 112393.0,
+        "patrocinio": 11131.0,
+        "socio_torcedor": 3675.0,
+        "bilheteria": 25361.0,
+        "licenciamento": 12796.0,
+        "despesas_financeiras": -23973.0,
+        "resultado": 826.0,
+        "ativo_total": 564694.0,
+        "receita_total": 282893.0
+      },
+      "fontes": {
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2012.pdf",
+          "balanco": 2012
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2012.pdf",
+          "balanco": 2012
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2012.pdf",
+          "balanco": 2012
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2012.pdf",
+          "balanco": 2012
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2012.pdf",
+          "balanco": 2012
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2012.pdf",
+          "balanco": 2012
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2012.pdf",
+          "balanco": 2012
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2012.pdf",
+          "balanco": 2012
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2012.pdf",
+          "balanco": 2012
+        },
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf",
+          "balanco": 2013
+        }
+      }
+    },
+    "2013": {
+      "valores": {
+        "receita_total": 362832.0,
+        "negociacao_atletas": 147952.0,
+        "tv_premiacoes": 72285.0,
+        "patrocinio": 33013.0,
+        "socio_torcedor": 7107.0,
+        "bilheteria": 25418.0,
+        "licenciamento": 15501.0,
+        "despesas_financeiras": -18191.0,
+        "resultado": 23524.0,
+        "ativo_total": 560496.0,
+        "divida_bancaria": 92831.0,
+        "tributos_parcelados": 58211.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf",
+          "balanco": 2013
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf",
+          "balanco": 2013
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf",
+          "balanco": 2013
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf",
+          "balanco": 2013
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf",
+          "balanco": 2013
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf",
+          "balanco": 2013
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf",
+          "balanco": 2013
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf",
+          "balanco": 2013
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf",
+          "balanco": 2013
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2013.pdf",
+          "balanco": 2013
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        }
+      }
+    },
+    "2014": {
+      "valores": {
+        "receita_total": 253381.0,
+        "negociacao_atletas": 40941.0,
+        "patrocinio": 22548.0,
+        "socio_torcedor": 7431.0,
+        "bilheteria": 20749.0,
+        "licenciamento": 16892.0,
+        "despesas_financeiras": -36206.0,
+        "resultado": -100126.0,
+        "ativo_total": 555825.0,
+        "divida_bancaria": 150444.0,
+        "tributos_parcelados": 57653.0,
+        "tv_premiacoes": 77900.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2014.pdf",
+          "balanco": 2014
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf",
+          "balanco": 2015
+        }
+      }
+    },
+    "2015": {
+      "valores": {
+        "receita_total": 330885.0,
+        "negociacao_atletas": 108836.0,
+        "tv_premiacoes": 84135.0,
+        "patrocinio": 19901.0,
+        "socio_torcedor": 11683.0,
+        "bilheteria": 29486.0,
+        "licenciamento": 16727.0,
+        "despesas_financeiras": -48234.0,
+        "resultado": -72515.0,
+        "ativo_total": 1047094.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf",
+          "balanco": 2015
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf",
+          "balanco": 2015
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf",
+          "balanco": 2015
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf",
+          "balanco": 2015
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf",
+          "balanco": 2015
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf",
+          "balanco": 2015
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf",
+          "balanco": 2015
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf",
+          "balanco": 2015
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf",
+          "balanco": 2015
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2015.pdf",
+          "balanco": 2015
+        }
+      }
+    },
+    "2016": {
+      "valores": {
+        "receita_total": 393373.0,
+        "negociacao_atletas": 111165.0,
+        "tv_premiacoes": 128032.0,
+        "patrocinio": 35297.0,
+        "socio_torcedor": 13671.0,
+        "bilheteria": 32962.0,
+        "licenciamento": 13664.0,
+        "despesas_financeiras": -39366.0,
+        "resultado": 822.0,
+        "ativo_total": 1056340.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2016.pdf",
+          "balanco": 2016
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2016.pdf",
+          "balanco": 2016
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2016.pdf",
+          "balanco": 2016
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2016.pdf",
+          "balanco": 2016
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2016.pdf",
+          "balanco": 2016
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2016.pdf",
+          "balanco": 2016
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2016.pdf",
+          "balanco": 2016
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2016.pdf",
+          "balanco": 2016
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2016.pdf",
+          "balanco": 2016
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2016.pdf",
+          "balanco": 2016
+        }
+      }
+    },
+    "2017": {
+      "valores": {
+        "receita_total": 468131.0,
+        "negociacao_atletas": 188664.0,
+        "tv_premiacoes": 125282.0,
+        "patrocinio": 56629.0,
+        "socio_torcedor": 10718.0,
+        "bilheteria": 26961.0,
+        "licenciamento": 12628.0,
+        "resultado": 15115.0,
+        "ativo_total": 1029541.0,
+        "despesas_financeiras": -23529.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2017.pdf",
+          "balanco": 2017
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2017.pdf",
+          "balanco": 2017
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2017.pdf",
+          "balanco": 2017
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2017.pdf",
+          "balanco": 2017
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2017.pdf",
+          "balanco": 2017
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2017.pdf",
+          "balanco": 2017
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2017.pdf",
+          "balanco": 2017
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2017.pdf",
+          "balanco": 2017
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2017.pdf",
+          "balanco": 2017
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf",
+          "balanco": 2018
+        }
+      }
+    },
+    "2018": {
+      "valores": {
+        "receita_total": 410087.0,
+        "negociacao_atletas": 154779.0,
+        "tv_premiacoes": 135097.0,
+        "patrocinio": 23269.0,
+        "socio_torcedor": 8610.0,
+        "bilheteria": 30778.0,
+        "licenciamento": 9483.0,
+        "despesas_financeiras": -16921.0,
+        "resultado": 7243.0,
+        "ativo_total": 915487.0,
+        "divida_bancaria": 82567.0,
+        "tributos_parcelados": 71470.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf",
+          "balanco": 2018
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf",
+          "balanco": 2018
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf",
+          "balanco": 2018
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf",
+          "balanco": 2018
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf",
+          "balanco": 2018
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf",
+          "balanco": 2018
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf",
+          "balanco": 2018
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf",
+          "balanco": 2018
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf",
+          "balanco": 2018
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/balanco2018a.pdf",
+          "balanco": 2018
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        }
+      }
+    },
+    "2019": {
+      "valores": {
+        "receita_total": 398017.0,
+        "negociacao_atletas": 104880.0,
+        "tv_premiacoes": 110418.0,
+        "patrocinio": 21275.0,
+        "socio_torcedor": 9505.0,
+        "bilheteria": 38833.0,
+        "licenciamento": 12939.0,
+        "despesas_financeiras": -38421.0,
+        "resultado": -156149.0,
+        "ativo_total": 926958.0,
+        "divida_bancaria": 158548.0,
+        "tributos_parcelados": 63671.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstracoes-financeiras2019-2018.pdf",
+          "balanco": 2019
+        }
+      }
+    },
+    "2020": {
+      "valores": {
+        "receita_total": 358485.0,
+        "negociacao_atletas": 151316.0,
+        "tv_premiacoes": 126521.0,
+        "patrocinio": 16176.0,
+        "socio_torcedor": 7203.0,
+        "bilheteria": 6538.0,
+        "licenciamento": 13978.0,
+        "despesas_financeiras": -95561.0,
+        "resultado": -129605.0,
+        "ativo_total": 779157.0,
+        "divida_bancaria": 153694.0,
+        "tributos_parcelados": 58592.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2022/09/demonstrativo-financeiro-e-relatorio-auditores.pdf",
+          "balanco": 2020
+        }
+      }
+    },
+    "2021": {
+      "valores": {
+        "receita_total": 465327.0,
+        "negociacao_atletas": 121138.0,
+        "tv_premiacoes": 194814.0,
+        "patrocinio": 33060.0,
+        "socio_torcedor": 9517.0,
+        "bilheteria": 8460.0,
+        "licenciamento": 15984.0,
+        "despesas_financeiras": -60000.0,
+        "resultado": -106470.0,
+        "ativo_total": 949647.0,
+        "divida_bancaria": 188967.0,
+        "tributos_parcelados": 142738.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco2021.pdf",
+          "balanco": 2021
+        }
+      }
+    },
+    "2022": {
+      "valores": {
+        "receita_total": 650841.0,
+        "negociacao_atletas": 228694.0,
+        "tv_premiacoes": 176006.0,
+        "patrocinio": 54143.0,
+        "socio_torcedor": 18095.0,
+        "bilheteria": 64402.0,
+        "licenciamento": 16110.0,
+        "despesas_financeiras": -61585.0,
+        "resultado": 37493.0,
+        "ativo_total": 882560.0,
+        "divida_bancaria": 204537.0,
+        "tributos_parcelados": 180698.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco-2022_demonstracoes-financeiras-e-relatorio-dos-auditores.pdf",
+          "balanco": 2022
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco-2022_demonstracoes-financeiras-e-relatorio-dos-auditores.pdf",
+          "balanco": 2022
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco-2022_demonstracoes-financeiras-e-relatorio-dos-auditores.pdf",
+          "balanco": 2022
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco-2022_demonstracoes-financeiras-e-relatorio-dos-auditores.pdf",
+          "balanco": 2022
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco-2022_demonstracoes-financeiras-e-relatorio-dos-auditores.pdf",
+          "balanco": 2022
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco-2022_demonstracoes-financeiras-e-relatorio-dos-auditores.pdf",
+          "balanco": 2022
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco-2022_demonstracoes-financeiras-e-relatorio-dos-auditores.pdf",
+          "balanco": 2022
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco-2022_demonstracoes-financeiras-e-relatorio-dos-auditores.pdf",
+          "balanco": 2022
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco-2022_demonstracoes-financeiras-e-relatorio-dos-auditores.pdf",
+          "balanco": 2022
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2024/02/balanco-2022_demonstracoes-financeiras-e-relatorio-dos-auditores.pdf",
+          "balanco": 2022
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        }
+      }
+    },
+    "2023": {
+      "valores": {
+        "receita_total": 668963.0,
+        "negociacao_atletas": 120724.0,
+        "tv_premiacoes": 259441.0,
+        "patrocinio": 46089.0,
+        "socio_torcedor": 20523.0,
+        "bilheteria": 110230.0,
+        "licenciamento": 18519.0,
+        "despesas_financeiras": -89404.0,
+        "resultado": -62258.0,
+        "ativo_total": 1009099.0,
+        "divida_bancaria": 217528.0,
+        "tributos_parcelados": 186472.0,
+        "passivo_a_descoberto": -297026.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2024/04/balanco-financeiro-2023.pdf",
+          "balanco": 2023
+        },
+        "passivo_a_descoberto": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        }
+      }
+    },
+    "2024": {
+      "valores": {
+        "receita_total": 722072.0,
+        "negociacao_atletas": 93370.0,
+        "tv_premiacoes": 239421.0,
+        "patrocinio": 72269.0,
+        "socio_torcedor": 51652.0,
+        "bilheteria": 96098.0,
+        "licenciamento": 26823.0,
+        "despesas_financeiras": -96671.0,
+        "ativo_total": 1279503.0,
+        "passivo_a_descoberto": -595787.0,
+        "divida_bancaria": 259260.0,
+        "tributos_parcelados": 249798.0,
+        "resultado": -287640.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "passivo_a_descoberto": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2025/04/444-2025-7-spfc-df-31-12-2024-rai-ne-quadros-249-798-67-clicksign_completo_assinado.pdf",
+          "balanco": 2024
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        }
+      }
+    },
+    "2025": {
+      "valores": {
+        "receita_total": 1073921.0,
+        "negociacao_atletas": 283756.0,
+        "tv_premiacoes": 245095.0,
+        "patrocinio": 121386.0,
+        "socio_torcedor": 56243.0,
+        "bilheteria": 64176.0,
+        "licenciamento": 32743.0,
+        "despesas_financeiras": -116041.0,
+        "resultado": 56981.0,
+        "ativo_total": 1918519.0,
+        "passivo_a_descoberto": -536217.0,
+        "divida_bancaria": 277671.0,
+        "tributos_parcelados": 222863.0
+      },
+      "fontes": {
+        "receita_total": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "negociacao_atletas": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "tv_premiacoes": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "patrocinio": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "socio_torcedor": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "bilheteria": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "licenciamento": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "despesas_financeiras": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "resultado": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "ativo_total": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "passivo_a_descoberto": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "divida_bancaria": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        },
+        "tributos_parcelados": {
+          "url": "https://cdn.saopaulofc.net/2026/04/30-04-2026_sao-paulo-futebol-clube_publicado.pdf",
+          "balanco": 2025
+        }
+      }
+    }
+  },
+  "atualizado_em": "2026-12-07T17:51:25+00:00"
+}

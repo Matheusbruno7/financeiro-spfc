@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Financeiro SPFC — balanços, jogos e documentos</title>
+  <meta name="description" content="Painel atualizado automaticamente com os balanços, documentos de transparência e jogos do São Paulo FC.">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="faixa" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="topo-conteudo">
+      <div>
+        <h1>Financeiro SPFC</h1>
+        <p class="sub">Balanços, documentos de transparência e jogos do São Paulo FC — coletados por um robô.</p>
+      </div>
+      <p class="atualizacao" id="atualizacao">Carregando…</p>
+    </div>
+    <nav class="abas" aria-label="Seções">
+      <a href="#financas">Finanças</a>
+      <a href="#jogos">Jogos</a>
+      <a href="#novidades">Novidades</a>
+      <a href="#documentos">Documentos</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- FINANÇAS -->
+    <section id="financas">
+      <h2>Finanças</h2>
+      <p class="nota">Valores extraídos automaticamente dos balanços publicados pelo clube, em R$ milhões.
+        Cada número tem link para o PDF de origem na tabela abaixo. Leitura automática pode falhar em PDFs antigos — confira na fonte antes de citar.</p>
+      <div class="cards" id="cards-fin"></div>
+
+      <div class="grade-2">
+        <figure class="grafico">
+          <figcaption>Receita operacional total <span>R$ mi por ano</span></figcaption>
+          <div id="g-receita" class="area-grafico"></div>
+        </figure>
+        <figure class="grafico">
+          <figcaption>Superávit / déficit do exercício <span>R$ mi por ano</span></figcaption>
+          <div id="g-resultado" class="area-grafico"></div>
+          <p class="legenda"><i class="chave pos"></i>Superávit <i class="chave neg"></i>Déficit</p>
+        </figure>
+      </div>
+
+      <figure class="grafico">
+        <figcaption>De onde veio a receita <span id="mix-ano"></span></figcaption>
+        <div id="g-mix" class="area-grafico"></div>
+      </figure>
+
+      <details class="tabela-wrap" open>
+        <summary>Tabela completa por ano</summary>
+        <div class="rolagem"><table id="t-fin"></table></div>
+      </details>
+    </section>
+
+    <!-- JOGOS -->
+    <section id="jogos">
+      <h2>Jogos e resultados</h2>
+      <div class="filtros">
+        <label>Temporada <select id="f-temporada"></select></label>
+        <label>Competição <select id="f-competicao"></select></label>
+      </div>
+      <div class="cards" id="cards-jogos"></div>
+      <div class="grade-2">
+        <div>
+          <h3>Próximos jogos</h3>
+          <ul class="lista-jogos" id="proximos"></ul>
+        </div>
+        <div>
+          <h3>Últimos resultados</h3>
+          <ul class="lista-jogos" id="ultimos"></ul>
+        </div>
+      </div>
+      <details class="tabela-wrap">
+        <summary>Todos os jogos da seleção</summary>
+        <div class="rolagem"><table id="t-jogos"></table></div>
+      </details>
+    </section>
+
+    <!-- NOVIDADES -->
+    <section id="novidades">
+      <h2>Novidades encontradas pelo robô</h2>
+      <ul class="feed" id="feed"></ul>
+    </section>
+
+    <!-- DOCUMENTOS -->
+    <section id="documentos">
+      <h2>Documentos da Transparência</h2>
+      <div class="filtros">
+        <label class="busca">Buscar <input id="f-busca" type="search" placeholder="balanço, orçamento, parecer…"></label>
+        <label>Seção <select id="f-secao"></select></label>
+        <label class="check"><input id="f-fin" type="checkbox" checked> Só financeiros</label>
+      </div>
+      <p class="nota" id="docs-contagem"></p>
+      <div class="rolagem"><table id="t-docs"></table></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fontes: <a href="https://www.saopaulofc.net/institucional/transparencia/">Transparência SPFC</a> (documentos e balanços) ·
+      ESPN (jogos). Projeto independente, sem vínculo com o São Paulo FC.</p>
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
