@@ -212,3 +212,213 @@ td.pos { color: var(--vitoria); }
 @media (max-width: 700px) { .controles-topo { align-items: flex-start; } }
 
 @media (max-height: 820px), (max-width: 700px) { .topo { position: static; } section { scroll-margin-top: 10px; } }
+
+/* ---- v4: correções de layout no celular ---- */
+.bloco { min-width: 0; }
+.jogo { grid-template-columns: 34px minmax(0, 1fr) auto; }
+.jogo > div:not(.placar) { min-width: 0; overflow-wrap: anywhere; }
+.jogo .placar { white-space: nowrap; }
+@media (max-width: 700px) {
+  main, .topo-conteudo, .aviso-fonte > div, footer { padding-left: 14px; padding-right: 14px; }
+  h1 { font-size: 22px; }
+  .grade-2, .blocos, .metodo { grid-template-columns: minmax(0, 1fr); }
+  .cards, .placar { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .card .valor, .placar .card .valor { font-size: 22px; }
+  .filtros select, .filtros input[type=search] { min-width: 0; width: 100%; }
+  .filtros label { flex: 1 1 100%; }
+  .grafico { padding: 12px 12px 8px; }
+}
+
+/* =====================================================================
+   v5 — identidade tricolor do São Paulo FC (vermelho, branco, preto)
+   Camada de design por cima das versões anteriores.
+   ===================================================================== */
+:root {
+  --spfc-vermelho: #d7141a;
+  --spfc-vermelho-escuro: #a80f14;
+  --spfc-preto: #0d0d0d;
+  --fundo: #f3f3f1;
+  --superficie: #ffffff;
+  --superficie-2: #fafafa;
+  --borda: #e6e6e2;
+  --texto: #141414;
+  --texto-2: #62625e;
+  --grade: #eeeeea;
+  --pos: #15803d;          /* superávit */
+  --neg: #d7141a;          /* déficit */
+  --serie: #141414;        /* série principal: preto */
+  --vitoria: #15803d;
+  --derrota: #d7141a;
+  --empate: #8a8a86;
+  --s1: #141414; --s2: #d7141a; --s3: #9a9a95;
+  --banda: rgba(20,20,20,.10);
+  --raio: 16px;
+  --sombra: 0 1px 2px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.05);
+  --sombra-alta: 0 10px 30px rgba(0,0,0,.12);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #0b0b0b;
+    --superficie: #151515;
+    --superficie-2: #1b1b1b;
+    --borda: #2a2a2a;
+    --texto: #f2f2f2;
+    --texto-2: #a6a6a1;
+    --grade: #242424;
+    --pos: #3ddc84;
+    --neg: #ff4d52;
+    --serie: #f2f2f2;
+    --vitoria: #3ddc84;
+    --derrota: #ff4d52;
+    --empate: #9c9c98;
+    --s1: #f2f2f2; --s2: #ff4d52; --s3: #7a7a76;
+    --banda: rgba(242,242,242,.10);
+    --sombra: 0 1px 2px rgba(0,0,0,.4);
+    --sombra-alta: 0 10px 30px rgba(0,0,0,.5);
+    color-scheme: dark;
+  }
+}
+
+body {
+  font: 15px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: -0.005em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---- cabeçalho: preto com faixa tricolor ---- */
+.topo { background: var(--spfc-preto); color: #fff; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+.faixa { height: 5px; }
+.faixa span:nth-child(1) { background: var(--spfc-vermelho); }
+.faixa span:nth-child(2) { background: #fff; }
+.faixa span:nth-child(3) { background: #000; box-shadow: inset 0 -1px 0 rgba(255,255,255,.08); }
+.topo-conteudo { padding-top: 22px; padding-bottom: 10px; }
+h1 { display: flex; align-items: center; gap: 12px; font-size: 28px; font-weight: 750; letter-spacing: -0.03em; }
+.marca { display: inline-flex; width: 30px; height: 30px; border-radius: 50%; overflow: hidden; flex: none;
+  box-shadow: 0 0 0 2px rgba(255,255,255,.9); }
+.marca i { flex: 1; }
+.marca i:nth-child(1) { background: var(--spfc-vermelho); }
+.marca i:nth-child(2) { background: #fff; }
+.marca i:nth-child(3) { background: #000; }
+.sub { color: #d4d4d0; font-size: 15px; max-width: 70ch; }
+.atualizacao { color: #bdbdb8; font-size: 12.5px; display: inline-flex; align-items: center; gap: 6px; }
+.atualizacao::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 0 3px rgba(61,220,132,.2); }
+.seg { border: 1px solid #3a3a3a; background: #1a1a1a; padding: 3px; }
+.seg button { border-radius: 999px; font-weight: 550; padding: 6px 14px; color: #cfcfcb; }
+.seg button[aria-pressed="true"] { background: #fff; color: #111; }
+.abas { gap: 2px; padding-bottom: 2px; scrollbar-width: none; }
+.abas::-webkit-scrollbar { display: none; }
+.abas a { font-size: 14px; font-weight: 550; color: #cfcfcb; padding: 10px 12px 11px; border-radius: 10px 10px 0 0; border-bottom: 3px solid transparent; }
+.abas a:hover, .abas a:focus-visible { color: #fff; background: rgba(255,255,255,.06); border-bottom-color: var(--spfc-vermelho); }
+
+.aviso-fonte { background: var(--superficie); border-bottom: 1px solid var(--borda); }
+.aviso-fonte > div { font-size: 13px; line-height: 1.55; }
+
+/* ---- títulos de seção ---- */
+main { padding-top: 6px; }
+section { padding-top: 40px; }
+section + section { margin-top: 0; }
+h2 { font-size: 26px; font-weight: 750; letter-spacing: -0.025em; border: 0; padding-left: 0; margin: 0 0 8px;
+  display: flex; align-items: center; gap: 12px; }
+h2::before { content: ""; width: 6px; height: 28px; border-radius: 3px; flex: none;
+  background: linear-gradient(var(--spfc-vermelho) 0 50%, #111 50% 100%); }
+h3 { font-size: 17px; font-weight: 700; letter-spacing: -0.015em; }
+.explica { font-size: 15.5px; color: var(--texto); max-width: 78ch; }
+.nota { font-size: 13.5px; color: var(--texto-2); }
+
+/* ---- cartões e gráficos ---- */
+.card, .grafico, .bloco, .tabela-wrap, .metodo article, .glossario div, .feed li, .jogo {
+  border-radius: var(--raio); box-shadow: var(--sombra);
+}
+.grafico, .bloco, .tabela-wrap { border-color: var(--borda); }
+.grafico { padding: 18px 20px 14px; }
+.grafico figcaption { font-size: 16px; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 4px; }
+.grafico figcaption span, .unid { font-size: 13px; font-weight: 450; }
+.card { padding: 18px 20px; border-color: var(--borda); }
+.card .rotulo { font-size: 13px; font-weight: 550; text-transform: none; color: var(--texto-2); }
+.card .valor { font-size: 28px; font-weight: 750; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.placar { gap: 14px; }
+.placar .card { position: relative; overflow: hidden; }
+.placar .card::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: #141414; }
+.placar .card.destaque.azul::before { background: var(--pos); }
+.placar .card.destaque.vermelho::before { background: var(--neg); }
+.placar .card.destaque { border-width: 1px; }
+.placar .card.destaque.azul, .placar .card.destaque.vermelho { border-color: var(--borda); }
+.selo-status.azul { color: var(--pos); }
+.selo-status.vermelho { color: var(--neg); }
+.barra-dupla .r { background: var(--pos); }
+.barra-dupla .d { background: var(--neg); }
+.area-grafico text { font-size: 11.5px; }
+.legenda { font-size: 12.5px; }
+.chave { border-radius: 4px; }
+.termo { text-decoration-color: var(--texto-2); }
+
+/* ---- filtros e controles ---- */
+select, input[type=search] {
+  border-radius: 10px; border-color: var(--borda); background: var(--superficie);
+  padding: 9px 12px; font-size: 14px; box-shadow: var(--sombra);
+  transition: border-color .15s, box-shadow .15s;
+}
+select:focus, input[type=search]:focus { outline: none; border-color: var(--spfc-vermelho); box-shadow: 0 0 0 3px rgba(215,20,26,.18); }
+.filtros label { font-size: 12.5px; font-weight: 550; }
+.chips button { border-radius: 999px; font-weight: 550; font-size: 13px; padding: 6px 14px; border-color: var(--borda); }
+.chips button[aria-pressed="true"] { background: var(--spfc-vermelho); border-color: var(--spfc-vermelho); color: #fff; }
+@media (prefers-color-scheme: dark) { .chips button[aria-pressed="true"] { background: var(--spfc-vermelho); color: #fff; } }
+
+/* ---- tabelas ---- */
+table { font-size: 13.5px; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--texto-2); background: var(--superficie); padding: 10px 12px; }
+td { padding: 9px 12px; }
+tbody tr:hover td { background: var(--superficie-2); }
+td a { color: var(--spfc-vermelho); font-weight: 600; text-decoration: none; border-bottom: 1px dotted currentColor; }
+td a:hover { border-bottom-style: solid; }
+#t-docs, .tab-despesas { border: 0; }
+.tabela-wrap { padding: 12px 18px; }
+.tabela-wrap summary { font-size: 15px; font-weight: 650; letter-spacing: -0.01em; }
+.tabela-wrap[open] summary { margin-bottom: 6px; }
+
+/* ---- tabela de despesas linha a linha ---- */
+.grafico-largo { grid-column: 1 / -1; }
+.tab-despesas td.num { font-variant-numeric: tabular-nums; }
+.tab-despesas tr.sub td:first-child { padding-left: 34px; color: var(--texto-2); }
+.tab-despesas tr.sub td { font-size: 13px; }
+.tab-despesas tr.total td { font-weight: 750; border-top: 2px solid var(--texto); background: var(--superficie-2); }
+.tab-despesas tr.calc-linha td { font-style: italic; color: var(--texto-2); }
+.tab-despesas td.fonte { text-align: left; }
+.tab-despesas td.calc { color: var(--texto-2); font-style: italic; }
+.tab-despesas span.calc { color: var(--texto-2); font-style: italic; font-size: 12.5px; }
+.tab-despesas tfoot td { border-top: 2px solid var(--borda); font-weight: 600; }
+.sobe { color: var(--neg); font-weight: 600; }
+.desce { color: var(--pos); font-weight: 600; }
+#t-despesas-hist th.num, #t-despesas-hist td.num { min-width: 64px; }
+#t-despesas th:first-child, #t-despesas-hist th:first-child, #t-despesas-hist td:first-child { position: static; }
+
+/* ---- blocos de dívida, metodologia, glossário ---- */
+.bloco { padding: 20px 22px; }
+.bloco h3 { font-size: 18px; }
+.bloco .grande { font-size: 32px; font-weight: 750; letter-spacing: -0.035em; }
+.metodo article { padding: 16px 18px; }
+.glossario div { padding: 14px 16px; }
+.glossario dt { font-size: 15px; }
+
+/* ---- jogos e documentos ---- */
+.jogo { padding: 12px 14px; border-color: var(--borda); }
+.jogo .placar { font-size: 19px; font-weight: 750; }
+.selo { border-radius: 8px; }
+.feed li { border-color: var(--borda); }
+.feed .tag { border-radius: 999px; background: var(--superficie-2); }
+
+footer { border-top: 1px solid var(--borda); color: var(--texto-2); }
+footer a { color: var(--texto); }
+
+/* ---- celular ---- */
+@media (max-width: 700px) {
+  h2 { font-size: 22px; }
+  section { padding-top: 30px; }
+  .grafico { padding: 14px 14px 10px; }
+  .card .valor, .placar .card .valor { font-size: 24px; }
+  .abas a { font-size: 13.5px; padding: 9px 10px 10px; }
+  .tab-despesas tr.sub td:first-child { padding-left: 22px; }
+}
+.aviso-dado { background: #fff7e6; border: 1px solid #f5d28a; color: #6b4a00; border-radius: 10px; padding: 10px 14px; font-size: 13.5px; }
+@media (prefers-color-scheme: dark) { .aviso-dado { background: #2a2110; border-color: #5a4418; color: #f0d59a; } }

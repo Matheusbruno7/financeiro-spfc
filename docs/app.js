@@ -350,8 +350,8 @@
         const a = "20" + (b.vencimento.match(/(\d{2,4})$/)?.[1] || "").slice(-2);
         porAno[a] = (porAno[a] || 0) + (b.total || 0) * fs;
       });
-      tabelaBancos = `<h4>Com quais bancos</h4><table><tbody>${Object.entries(porBanco).sort((a, b) => b[1] - a[1]).map(([n, v]) => `<tr><td>${esc(n)}</td><td class="num">${fmtMi(v)}</td></tr>`).join("")}</tbody></table>
-        <h4>Quando vence (ano do último vencimento de cada contrato)</h4><table><tbody>${Object.entries(porAno).sort().map(([a, v]) => `<tr><td>${a}</td><td class="num">${fmtMi(v)}</td></tr>`).join("")}</tbody></table>
+      tabelaBancos = `<h4>Com quais bancos</h4><div class="rolagem"><table><tbody>${Object.entries(porBanco).sort((a, b) => b[1] - a[1]).map(([n, v]) => `<tr><td>${esc(n)}</td><td class="num">${fmtMi(v)}</td></tr>`).join("")}</tbody></table></div>
+        <h4>Quando vence (ano do último vencimento de cada contrato)</h4><div class="rolagem"><table><tbody>${Object.entries(porAno).sort().map(([a, v]) => `<tr><td>${a}</td><td class="num">${fmtMi(v)}</td></tr>`).join("")}</tbody></table></div>
         <p class="nota">Fonte: nota “Instituições financeiras” do balanço ${nb.ano} — ${linkPdf(nb.fonte)}.</p>`;
     }
     $("#b-bancaria").innerHTML = `<h3>Dívida bancária e financeira</h3>
@@ -378,7 +378,7 @@
         <span>Acordos já fechados, a pagar</span><span>${fmtMi(acordos)}</span>
         <span>Em disputa — ${termo("perda_possivel", "perda possível")} (fora do balanço)</span><span>${np && np.ano === aD ? fmtMi(np.dado.total * fs) : "—"}</span>
       </div>
-      ${Object.keys(nat).length && np.ano === aD ? `<h4>Perda possível por natureza</h4><table><tbody>${Object.entries(nat).map(([k, v]) => `<tr><td>${NOMES[k] || k}</td><td class="num">${fmtMi(v.valor * fs)}</td></tr>`).join("")}</tbody></table>
+      ${Object.keys(nat).length && np.ano === aD ? `<h4>Perda possível por natureza</h4><div class="rolagem"><table><tbody>${Object.entries(nat).map(([k, v]) => `<tr><td>${NOMES[k] || k}</td><td class="num">${fmtMi(v.valor * fs)}</td></tr>`).join("")}</tbody></table></div>
         ${nat.solidaria ? `<p class="nota">O maior valor é a ação que tenta cobrar dos 19 clubes fundadores as dívidas do extinto Clube dos Treze; se o clube perder, o valor seria rateado entre eles.</p>` : ""}` : ""}
       <p class="nota">Os nomes dos acordos (ex-jogadores, treinadores, escritórios) estão no ranking de credores, em “Para onde vai o dinheiro”. ${np ? `Fonte: nota de contingências — ${linkPdf(np.fonte)}.` : ""}</p>`;
 
@@ -505,6 +505,101 @@
         <span>Adiantamentos de contratos (TV, patrocínio, camarotes) · ${aA ?? ""}</span><span>${fmtMi(val(aA, "adiantamento_contratos"))}</span>
       </div>
       <p class="nota">Quanto maiores as receitas futuras já adiantadas, menos dinheiro novo entra nos próximos anos — é receita “gasta antes”.</p>`;
+    renderDetalheDespesas(ano);
+    renderHistoricoDespesas();
+  }
+
+  /* ---------- 3b. despesas linha a linha, com fonte ---------- */
+  const SUB_FUTEBOL = [
+    ["fut_pessoal", "Salários"], ["fut_imagem", "Direito de imagem"], ["fut_encargos", "Encargos trabalhistas"],
+    ["fut_beneficios", "Benefícios"], ["fut_premios", "Prêmios"], ["fut_amortizacao", "Amortização de contratos de atletas"],
+    ["fut_intermediacoes", "Comissões de intermediação (empresários)"], ["fut_jogos", "Despesas com jogos"],
+  ];
+  const LINHAS_DESP = [
+    { rotulo: "Futebol profissional e de base", k: "desp_futebol", filhos: SUB_FUTEBOL },
+    { rotulo: "Clube social e esportes amadores", k: "desp_social" },
+    { rotulo: "Estádio (MorumBIS)", k: "desp_estadio" },
+    { rotulo: "Administração", k: "desp_admin" },
+    { rotulo: "Despesas financeiras (juros, encargos, deságios)", k: "despesas_financeiras" },
+  ];
+  const despesa = (ano, k) => { const v = val(ano, k); return v == null ? undefined : Math.abs(v); };
+  const urlDe = (ano, k) => FIN.anos[ano]?.fontes?.[k]?.url || fonte(ano, "despesas_totais");
+  const balancoDe = (ano, k) => FIN.anos[ano]?.fontes?.[k]?.balanco || ano;
+
+  /* Devolve as linhas do ano (valores positivos, em R$ mil corrigidos se for o caso), ou null se o balanço não detalha. */
+  function linhasDespesa(ano) {
+    const tot = despesa(ano, "despesas_totais");
+    if (tot == null || despesa(ano, "desp_futebol") == null) return null;
+    const out = [];
+    let somaTopo = 0;
+    for (const L of LINHAS_DESP) {
+      const v = despesa(ano, L.k) ?? 0;
+      somaTopo += v;
+      out.push({ rotulo: L.rotulo, v, k: L.k, nivel: 0, url: urlDe(ano, L.k) });
+      if (L.filhos) {
+        let somaF = 0;
+        for (const [k, nome] of L.filhos) {
+          const fv = despesa(ano, k);
+          if (fv == null) continue;
+          somaF += fv;
+          out.push({ rotulo: nome, v: fv, k, nivel: 1, url: urlDe(ano, k) });
+        }
+        out.push({ rotulo: "Não detalhado no balanço (custos do futebol)", v: v - somaF, nivel: 1, calc: true });
+      }
+    }
+    out.push({ rotulo: "Diferença de conciliação (total − linhas acima)", v: tot - somaTopo, nivel: 0, calc: true });
+    out.push({ rotulo: "Total de despesas", v: tot, k: "despesas_totais", nivel: 0, total: true, url: urlDe(ano, "despesas_totais") });
+    return out;
+  }
+  const anosDespesa = () => anosFin().filter((a) => despesa(a, "desp_futebol") != null);
+  const fonteCelula = (l) => (l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">PDF</a>` : `<span class="calc">calculado</span>`);
+
+  function renderDetalheDespesas(ano) {
+    const alvo = $("#t-despesas");
+    const a = despesa(ano, "desp_futebol") != null ? ano : ultimoCom("desp_futebol", ano);
+    if (!a) { $("#det-ano").textContent = ""; alvo.innerHTML = `<tbody><tr><td class="vazio">Este ano não tem detalhamento linha a linha nos balanços.</td></tr></tbody>`; return; }
+    const linhas = linhasDespesa(a);
+    const antes = linhasDespesa(a - 1);
+    const antMapa = Object.fromEntries((antes || []).map((l) => [l.rotulo, l.v]));
+    const tot = despesa(a, "despesas_totais");
+    const receita = val(a, "receita_total");
+    $("#det-ano").textContent = `${a} · ${unidade()}`;
+    const linhasHtml = linhas.map((l) => {
+      const ant = antMapa[l.rotulo];
+      const varPct = ant && !l.calc ? ((l.v - ant) / ant) * 100 : null;
+      const cls = [l.nivel ? "sub" : "", l.total ? "total" : "", l.calc ? "calc-linha" : ""].join(" ").trim();
+      return `<tr class="${cls}"><td>${esc(l.rotulo)}</td>
+        <td class="num">${nf1.format(mi(l.v))}</td>
+        <td class="num">${pct((l.v / tot) * 100)}</td>
+        <td class="num">${receita ? pct((l.v / receita) * 100) : "—"}</td>
+        <td class="num">${ant != null ? nf1.format(mi(ant)) : "—"}</td>
+        <td class="num ${varPct == null ? "" : varPct > 0 ? "sobe" : "desce"}">${varPct == null ? "—" : (varPct > 0 ? "+" : "") + pct(varPct)}</td>
+        <td class="fonte">${fonteCelula(l)}</td></tr>`;
+    }).join("");
+    alvo.innerHTML = `<thead><tr><th>Linha de despesa</th><th class="num">R$ mi</th><th class="num">% do total</th><th class="num">% da receita</th><th class="num">${a - 1} (R$ mi)</th><th class="num">Variação</th><th>Origem</th></tr></thead><tbody>${linhasHtml}</tbody>`;
+  }
+
+  function renderHistoricoDespesas() {
+    const alvo = $("#t-despesas-hist");
+    const anos = anosDespesa();
+    if (!anos.length) { alvo.innerHTML = ""; return; }
+    const mapas = Object.fromEntries(anos.map((a) => [a, linhasDespesa(a)]));
+    const rotulos = mapas[anos[anos.length - 1]];
+    const corpo = rotulos.map((ref) => {
+      const cels = anos.map((a) => {
+        const l = mapas[a].find((x) => x.rotulo === ref.rotulo);
+        if (!l) return `<td class="num">—</td>`;
+        const txt = nf1.format(mi(l.v));
+        return l.url
+          ? `<td class="num"><a href="${esc(l.url)}" target="_blank" rel="noopener" title="Balanço de ${balancoDe(a, l.k)} — abrir PDF">${txt}</a></td>`
+          : `<td class="num calc" title="Calculado a partir das linhas acima">${txt}</td>`;
+      }).join("");
+      const cls = [ref.nivel ? "sub" : "", ref.total ? "total" : "", ref.calc ? "calc-linha" : ""].join(" ").trim();
+      return `<tr class="${cls}"><td>${esc(ref.rotulo)}</td>${cels}</tr>`;
+    }).join("");
+    alvo.innerHTML = `<thead><tr><th>Linha (R$ mi${MODO === "ipca" && IPCA ? `, ${esc(IPCA.referencia)}` : ", nominal"})</th>${anos.map((a) => `<th class="num">${a}</th>`).join("")}</tr></thead>
+      <tbody>${corpo}</tbody>
+      <tfoot><tr><td>Balanço de origem</td>${anos.map((a) => `<td class="num">${linkPdf(urlDe(a, "despesas_totais"), "abrir")}</td>`).join("")}</tr></tfoot>`;
   }
 
   function renderCredores(ano) {
