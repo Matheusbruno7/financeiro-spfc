@@ -422,3 +422,123 @@ footer a { color: var(--texto); }
 }
 .aviso-dado { background: #fff7e6; border: 1px solid #f5d28a; color: #6b4a00; border-radius: 10px; padding: 10px 14px; font-size: 13.5px; }
 @media (prefers-color-scheme: dark) { .aviso-dado { background: #2a2110; border-color: #5a4418; color: #f0d59a; } }
+
+/* =====================================================================
+   v6 — estilo "app escuro" (referência: originkit.dev) com cores do SPFC
+   Tema escuro fixo (não depende do sistema).
+   ===================================================================== */
+:root {
+  color-scheme: dark;
+  --fundo: #0b0b0c;
+  --superficie: #131315;
+  --superficie-2: #1a1a1d;
+  --borda: rgba(255,255,255,.08);
+  --borda-forte: rgba(255,255,255,.16);
+  --texto: #f5f5f4;
+  --texto-2: #9b9ba0;
+  --grade: rgba(255,255,255,.06);
+  --pos: #3ddc84;
+  --neg: #ff5257;
+  --serie: #f5f5f4;
+  --vitoria: #3ddc84;
+  --derrota: #ff5257;
+  --empate: #9b9ba0;
+  --s1: #f5f5f4; --s2: #ff5257; --s3: #6b6b70;
+  --banda: rgba(245,245,244,.10);
+  --raio: 20px;
+  --sombra: 0 0 0 1px rgba(255,255,255,.02), 0 8px 30px rgba(0,0,0,.35);
+  --sombra-alta: 0 20px 60px rgba(0,0,0,.6);
+  --vermelho-brilho: rgba(215,20,26,.35);
+}
+
+
+body {
+  background: var(--fundo);
+  background-image: radial-gradient(900px 420px at 85% -10%, var(--vermelho-brilho), transparent 70%);
+  background-repeat: no-repeat;
+  font-feature-settings: "cv11", "ss01";
+}
+
+/* cabeçalho: vidro escuro, pílulas */
+.topo { background: rgba(11,11,12,.72); backdrop-filter: saturate(160%) blur(16px); -webkit-backdrop-filter: saturate(160%) blur(16px);
+  color: var(--texto); box-shadow: none; border-bottom: 1px solid var(--borda); }
+.faixa { height: 3px; }
+.topo-conteudo { padding-top: 26px; }
+h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.035em; }
+.sub { color: var(--texto-2); font-size: 15px; }
+.atualizacao { color: var(--texto-2); }
+.seg { background: var(--superficie); border: 1px solid var(--borda); }
+.seg button { color: var(--texto-2); }
+.seg button[aria-pressed="true"] { background: var(--texto); color: var(--fundo); }
+.abas { gap: 4px; padding-top: 4px; }
+.abas a { color: var(--texto-2); font-size: 13.5px; font-weight: 500; border-radius: 999px; padding: 7px 13px; border-bottom: 0; margin-bottom: 10px; }
+.abas a:hover, .abas a:focus-visible { color: var(--texto); background: var(--superficie-2); border-bottom-color: transparent; }
+
+.aviso-fonte { background: transparent; border-bottom: 1px solid var(--borda); color: var(--texto-2); }
+
+/* seções: numeração discreta, título grande */
+main { padding-top: 0; }
+section { padding-top: 56px; }
+section > h2 { counter-increment: sec; }
+h2 { font-size: 30px; font-weight: 700; letter-spacing: -0.035em; display: block; margin: 0 0 10px; }
+h2::before { content: none; }
+main { counter-reset: sec; }
+section > h2::before { content: counter(sec, decimal-leading-zero); display: inline-block; font-size: 12px; font-weight: 600;
+  letter-spacing: .08em; color: var(--spfc-vermelho); background: rgba(215,20,26,.12); border-radius: 999px;
+  padding: 3px 9px; margin-right: 12px; vertical-align: middle; position: relative; top: -3px; }
+h3 { font-size: 16px; font-weight: 650; }
+.explica { color: var(--texto-2); font-size: 15.5px; max-width: 72ch; }
+.explica b, .explica strong { color: var(--texto); }
+.nota { color: var(--texto-2); }
+
+/* cartões e gráficos: bordas finas, sombra mínima */
+.grafico, .bloco, .tabela-wrap, .card, .metodo article, .glossario div, .feed li, .jogo, select, input[type=search] {
+  background: var(--superficie); border: 1px solid var(--borda); box-shadow: var(--sombra);
+}
+.grafico { border-radius: var(--raio); padding: 20px 22px 16px; transition: border-color .2s, transform .2s; }
+.grafico:hover { border-color: var(--borda-forte); }
+.grafico figcaption { font-size: 15px; font-weight: 600; }
+.card { border-radius: 16px; }
+.card .rotulo { color: var(--texto-2); font-weight: 500; }
+.card .valor { font-size: 30px; font-weight: 700; letter-spacing: -0.035em; }
+.placar .card::before { width: 3px; border-radius: 3px; }
+.placar .card.destaque { box-shadow: 0 0 0 1px rgba(215,20,26,.25), var(--sombra); }
+.placar .card.destaque.azul { border-color: rgba(61,220,132,.35); box-shadow: 0 0 0 1px rgba(61,220,132,.15), var(--sombra); }
+.placar .card.destaque.vermelho { border-color: rgba(255,82,87,.35); }
+.placar .card::before { background: var(--texto); }
+
+select, input[type=search] { border-radius: 999px; padding: 8px 14px; font-size: 13.5px; }
+.filtros label { color: var(--texto-2); }
+.chips button { background: var(--superficie); border: 1px solid var(--borda); color: var(--texto-2); }
+.chips button[aria-pressed="true"] { background: var(--texto); color: var(--fundo); border-color: var(--texto); }
+
+/* tabelas escuras, linhas finas */
+th { background: transparent; color: var(--texto-2); font-size: 11.5px; }
+td, th { border-bottom: 1px solid var(--borda); }
+.tab-despesas tr.total td { background: var(--superficie-2); border-top: 1px solid var(--borda-forte); }
+.tab-despesas tr.sub td:first-child { color: var(--texto-2); }
+td a { color: #ff7a7e; }
+
+tbody tr:hover td { background: rgba(255,255,255,.025); }
+
+.tabela-wrap { border-radius: var(--raio); }
+.bloco { border-radius: var(--raio); padding: 22px 24px; }
+.bloco .grande { color: var(--texto); }
+.metodo article, .glossario div { border-radius: 16px; }
+.jogo, .feed li { border-radius: 16px; }
+.jogo .placar { font-size: 20px; }
+.selo.V { background: #3ddc84; color: #0b0b0c; }
+.selo.E { background: #6b6b70; }
+.selo.D { background: #ff5257; }
+
+footer { border-top: 1px solid var(--borda); color: var(--texto-2); }
+footer a { color: var(--texto); }
+.aviso-dado { background: rgba(245,190,70,.08); border-color: rgba(245,190,70,.3); color: #f5d28a; }
+
+
+@media (max-width: 700px) {
+  h1 { font-size: 24px; }
+  h2 { font-size: 24px; }
+  section { padding-top: 40px; }
+}
+section > h2::before { color: #ff5257; background: rgba(215,20,26,.22); }
