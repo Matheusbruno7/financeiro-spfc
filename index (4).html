@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Financeiro SPFC — balanços, dívidas e receitas do São Paulo FC</title>
+  <meta name="description" content="Painel atualizado automaticamente com os balanços, dívidas, receitas, projeções, documentos de transparência e jogos do São Paulo FC.">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="faixa" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="topo-conteudo">
+      <div>
+        <h1>Financeiro SPFC</h1>
+        <p class="sub">O clube está fechando no azul ou no vermelho? Os números dos balanços oficiais, explicados em português simples.</p>
+      </div>
+      <div class="controles-topo">
+        <div class="seg" role="group" aria-label="Correção pela inflação">
+          <button type="button" id="b-nominal" aria-pressed="true">Valores nominais</button>
+          <button type="button" id="b-ipca" aria-pressed="false">Corrigidos pelo IPCA</button>
+        </div>
+        <div class="controles-linha">
+          <label class="periodo">Período dos gráficos <select id="f-periodo">
+            <option value="5">Últimos 5 anos</option><option value="10">Últimos 10 anos</option><option value="15">Últimos 15 anos</option><option value="99">Desde 2005</option>
+          </select></label>
+          <button type="button" class="b-tour" id="b-tour">Como usar</button>
+        </div>
+        <p class="atualizacao" id="atualizacao">Carregando…</p>
+      </div>
+    </div>
+    <nav class="abas" aria-label="Seções">
+      <a href="#visao">Visão geral</a>
+      <a href="#dividas">Dívidas</a>
+      <a href="#projecao">Projeção</a>
+      <a href="#gastos">Para onde vai</a>
+      <a href="#receitas">De onde vem</a>
+      <a href="#comparador">Comparar anos</a>
+      <a href="#jogos">Jogos</a>
+      <a href="#documentos">Documentos</a>
+      <a href="#faltando">O que falta</a>
+      <a href="#metodologia">Metodologia</a>
+    </nav>
+  </header>
+
+  <div class="aviso-fonte" id="aviso-fonte" role="note"></div>
+
+  <main>
+    <!-- 1. VISÃO GERAL -->
+    <section id="visao">
+      <h2>Visão geral</h2>
+      <p class="explica">Esta primeira parte responde à pergunta principal: <b>o clube gastou mais ou menos do que arrecadou?</b>
+        Escolha o ano do balanço; todas as seções abaixo acompanham a escolha. Use o botão no topo para ver os valores
+        <span class="termo" data-termo="ipca">corrigidos pela inflação</span>, o que permite comparar anos diferentes de forma justa.</p>
+      <div class="filtros"><label>Ano do balanço <select id="f-ano"></select></label></div>
+      <div class="agora" id="agora" aria-live="off"></div>
+      <div class="placar" id="placar"></div>
+      <p class="explica" id="visao-resumo"></p>
+
+      <div class="grade-2">
+        <figure class="grafico">
+          <figcaption>Evolução da dívida <span class="unid" id="u-divida"></span></figcaption>
+          <div id="g-divida" class="area-grafico"></div>
+          <p class="legenda" id="leg-divida"></p>
+          <p class="nota">A <span class="termo" data-termo="divida_bruta">dívida bruta</span> e a <span class="termo" data-termo="divida_liquida">líquida</span>
+            só aparecem a partir de 2019, quando os balanços passaram a detalhar todas as parcelas (clubes, empresários e acordos).
+            A dívida bancária tem histórico mais longo.</p>
+        </figure>
+        <figure class="grafico">
+          <figcaption>Custo do futebol ÷ receita total <span class="unid">% por ano</span></figcaption>
+          <div id="g-custo-fut" class="area-grafico"></div>
+          <p class="nota">Quanto de tudo que o clube arrecada é consumido pelo departamento de futebol (profissional e base, incluindo CT e Cotia).
+            Acima de 100% significa que o futebol sozinho gastou mais do que o clube inteiro arrecadou.</p>
+        </figure>
+      </div>
+
+      <div class="grade-2">
+        <figure class="grafico">
+          <figcaption>Superávit / déficit do exercício <span class="unid" id="u-resultado"></span></figcaption>
+          <div id="g-resultado" class="area-grafico"></div>
+          <p class="legenda"><i class="chave pos"></i>Superávit (no azul) <i class="chave neg"></i>Déficit (no vermelho)</p>
+        </figure>
+        <figure class="grafico">
+          <figcaption>Receita operacional total <span class="unid" id="u-receita"></span></figcaption>
+          <div id="g-receita" class="area-grafico"></div>
+          <p class="nota">Compare com o botão do IPCA ligado: parte do crescimento é só inflação.</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. DÍVIDAS -->
+    <section id="dividas">
+      <h2>Raio-X das dívidas</h2>
+      <p class="explica">O endividamento do clube tem naturezas muito diferentes: dívida com banco custa juros altos e vence logo;
+        imposto parcelado é longo e barato; processo na justiça pode nem virar dívida. Por isso separamos em blocos.</p>
+      <p class="explica" id="dividas-intro"></p>
+      <div class="chips abas-internas" id="abas-dividas" role="group" aria-label="Detalhes da dívida">
+        <button type="button" data-aba="resumo" aria-pressed="true">Resumo</button>
+        <button type="button" data-aba="evolucao" aria-pressed="false">Evolução e ano a ano</button>
+        <button type="button" data-aba="juros" aria-pressed="false">Juros</button>
+        <button type="button" data-aba="vencimentos" aria-pressed="false">Vencimentos e bancos</button>
+        <button type="button" data-aba="dava" aria-pressed="false">O que dava pra fazer?</button>
+      </div>
+
+      <div data-painel="evolucao" hidden>
+        <div class="cards cards-6" id="evo-cards"></div>
+        <div class="grade-2">
+          <figure class="grafico">
+            <figcaption><span class="termo" data-termo="divida_receita">Dívida ÷ receita</span> <span class="unid" id="u-evo"></span></figcaption>
+            <div id="g-div-receita" class="area-grafico"></div>
+            <p class="nota">Para um clube, é o equivalente da “dívida em % do PIB” de um país: mostra se a dívida cresce mais ou menos que a capacidade de pagar.</p>
+          </figure>
+          <figure class="grafico">
+            <figcaption>Quanto a dívida bruta mudou em cada ano <span class="unid" id="u-evo-var"></span></figcaption>
+            <div id="g-div-variacao" class="area-grafico"></div>
+            <p class="legenda"><i class="chave neg"></i>Aumentou <i class="chave pos"></i>Diminuiu</p>
+          </figure>
+        </div>
+        <article class="bloco bloco-largo" id="evo-porque"></article>
+        <figure class="grafico">
+          <figcaption>Ano a ano — todos os indicadores <span class="unid" id="u-anoano"></span></figcaption>
+          <div class="filtros"><button type="button" class="b-acao" id="b-csv-anoano">⬇ Baixar planilha (CSV)</button></div>
+          <div class="rolagem"><table id="t-anoano" class="tabela-densa"></table></div>
+          <p class="nota">Dívida e caixa: posição em 31/12. Receitas, despesas, juros e folha: soma do ano. “—” = o balanço daquele ano não traz o dado com o mesmo nome (veja “O que falta”).</p>
+        </figure>
+      </div>
+
+      <div data-painel="juros" hidden>
+        <div class="cards cards-4" id="juros-cards"></div>
+        <div class="grade-2">
+          <figure class="grafico">
+            <figcaption>Juros e encargos financeiros, por ano <span class="unid" id="u-juros"></span></figcaption>
+            <div id="g-juros-ano" class="area-grafico"></div>
+          </figure>
+          <figure class="grafico">
+            <figcaption>Juros ÷ receita <span class="unid">% da receita do ano</span></figcaption>
+            <div id="g-juros-receita" class="area-grafico"></div>
+          </figure>
+        </div>
+        <figure class="grafico">
+          <figcaption>Quanto o clube paga × juros de mercado × inflação <span class="unid">% ao ano</span></figcaption>
+          <div id="g-taxas" class="area-grafico"></div>
+          <p class="legenda" id="leg-taxas"></p>
+        </figure>
+        <article class="bloco bloco-largo" id="juros-como-ler"></article>
+      </div>
+
+      <div data-painel="vencimentos" hidden>
+        <div class="cards cards-6" id="venc-cards"></div>
+        <div class="grade-2">
+          <figure class="grafico">
+            <figcaption>Quanto vence em cada ano <span class="unid" id="venc-ano"></span></figcaption>
+            <div id="g-venc-ano" class="area-grafico"></div>
+            <p class="nota">Estimativa a partir dos contratos — veja a explicação abaixo da tabela.</p>
+          </figure>
+          <figure class="grafico">
+            <figcaption>Com quais bancos</figcaption>
+            <div id="g-venc-bancos" class="area-grafico"></div>
+          </figure>
+        </div>
+        <figure class="grafico">
+          <figcaption>Contrato a contrato <span class="unid">clique no título da coluna para ordenar</span></figcaption>
+          <div class="rolagem"><table id="t-contratos" class="tabela-densa"></table></div>
+          <p class="nota" id="venc-nota"></p>
+        </figure>
+      </div>
+
+      <div data-painel="dava" hidden><div id="dava"></div></div>
+
+      <div data-painel="resumo">
+      <figure class="grafico">
+        <figcaption>Do que é feita a <span class="termo" data-termo="divida_bruta">dívida bruta</span> <span class="unid" id="comp-ano"></span></figcaption>
+        <div id="g-composicao" class="area-grafico"></div>
+      </figure>
+
+      <div class="blocos">
+        <article class="bloco" id="b-bancaria"></article>
+        <article class="bloco" id="b-judicial"></article>
+        <article class="bloco" id="b-fiscal"></article>
+        <article class="bloco" id="b-futebol-pagar"></article>
+        <article class="bloco bloco-largo" id="b-fidc"></article>
+      </div>
+      </div>
+    </section>
+
+    <!-- PROJEÇÃO -->
+    <section id="projecao">
+      <h2>Projeção da dívida</h2>
+      <p class="explica">Para onde a dívida vai se a tendência dos últimos anos continuar? Ajustamos uma
+        <span class="termo" data-termo="regressao">regressão</span> aos valores históricos e estendemos a linha para os próximos anos,
+        com uma faixa de incerteza. <b>Isto é uma extrapolação estatística, não uma previsão do clube</b>: venda de atletas,
+        renegociações, o FIDC ou uma mudança de gestão podem mudar a trajetória.</p>
+      <div class="filtros">
+        <label>Dívida <select id="f-proj-serie">
+          <option value="divida_bruta">Dívida bruta</option>
+          <option value="divida_liquida">Dívida líquida</option>
+          <option value="divida_bancaria">Dívida bancária</option>
+          <option value="tributos_parcelados">Tributos parcelados</option>
+        </select></label>
+        <label>Modelo <select id="f-proj-modelo">
+          <option value="linear">Linear (cresce R$ fixos por ano)</option>
+          <option value="exp">Exponencial (cresce % fixo por ano)</option>
+        </select></label>
+        <label>Anos usados <select id="f-proj-janela">
+          <option value="99">Todos os disponíveis</option>
+          <option value="5">Últimos 5</option>
+          <option value="8">Últimos 8</option>
+        </select></label>
+        <label>Horizonte <select id="f-proj-h"><option>3</option><option selected>5</option><option>8</option></select></label>
+      </div>
+      <div class="cards cards-6" id="proj-params"></div>
+      <figure class="grafico">
+        <figcaption id="proj-titulo">Projeção</figcaption>
+        <div id="g-projecao" class="area-grafico"></div>
+        <p class="legenda"><i class="chave" style="background:var(--s1)"></i>Histórico <i class="chave linha-tracejada"></i>Projeção <i class="chave faixa-ic"></i>Faixa de 95% de confiança</p>
+      </figure>
+      <div class="grade-2">
+        <div class="bloco" id="proj-resumo"></div>
+        <div class="bloco"><h3>Valores projetados</h3><div class="rolagem"><table id="t-proj"></table></div></div>
+      </div>
+    </section>
+
+    <!-- 3. PARA ONDE VAI -->
+    <section id="gastos">
+      <h2>Para onde vai o dinheiro</h2>
+      <p class="explica">Um alinhamento de expectativa: os balanços públicos dos clubes <b>não listam nota fiscal por nota fiscal</b> nem fornecedores
+        comuns (limpeza, logística, segurança). O que dá para mostrar são os grandes centros de custo da
+        <span class="termo" data-termo="dre">DRE</span> e os credores citados nominalmente nas notas explicativas.</p>
+      <div class="grade-2">
+        <figure class="grafico">
+          <figcaption>Folha do futebol <span class="unid" id="folha-ano"></span></figcaption>
+          <div id="g-folha" class="area-grafico"></div>
+          <p class="nota" id="folha-nota"></p>
+        </figure>
+        <figure class="grafico">
+          <figcaption>Manutenção e operação <span class="unid" id="op-ano"></span></figcaption>
+          <div id="g-operacao" class="area-grafico"></div>
+          <p class="nota">CT da Barra Funda e CFA de Cotia não são separados no balanço: estão dentro de “Futebol profissional e de base”.
+            O Clube Social inclui os esportes amadores; o estádio inclui manutenção, limpeza, segurança e energia do MorumBIS.</p>
+        </figure>
+      </div>
+
+      <figure class="grafico">
+        <figcaption>Principais credores nomeados no balanço <span class="unid" id="cred-ano"></span></figcaption>
+        <p class="nota">Quem o clube devia no fim do ano, segundo as notas de <span class="termo" data-termo="federativos">direitos federativos</span> (clubes),
+          <span class="termo" data-termo="intermediacao">intermediações</span> (empresários e agentes) e acordos trabalhistas e cíveis (ex-jogadores, treinadores, escritórios).
+          Bancos estão no bloco de dívida bancária. Linhas agrupadas pelo próprio clube (“Outras entidades”, “Diversos”) ficam de fora.</p>
+        <div class="filtros">
+          <label>Tipo <select id="f-cred-cat"></select></label>
+          <label class="busca">Buscar credor <input id="f-cred-busca" type="search" placeholder="clube, empresário, escritório…"></label>
+          <label>Mostrar <select id="f-cred-n"><option>10</option><option selected>15</option><option>30</option><option value="999">todos</option></select></label>
+        </div>
+        <div id="g-credores" class="area-grafico"></div>
+        <p class="nota" id="cred-total"></p>
+        <details class="tabela-wrap" open>
+          <summary>Tabela de credores — ordenável; toque numa linha para ver o histórico do credor</summary>
+          <div class="filtros"><button type="button" class="b-acao" id="b-csv-credores">⬇ Baixar planilha (CSV)</button></div>
+          <div class="rolagem"><table id="t-credores" class="tabela-densa"></table></div>
+        </details>
+      </figure>
+
+      <article class="bloco bloco-largo" id="b-antecipacao"></article>
+    </section>
+
+    <!-- 4. DE ONDE VEM -->
+    <section id="receitas">
+      <h2>De onde vem o dinheiro</h2>
+      <p class="explica">Para entender se o clube depende de vender jovens da base para pagar as contas do dia a dia.
+        Receitas recorrentes (TV, sócio, patrocínio) se repetem todo ano; a venda de atletas oscila muito e não é garantida.</p>
+      <div class="cards" id="cards-receita"></div>
+      <p class="explica" id="receita-resumo"></p>
+      <figure class="grafico">
+        <figcaption>Receita por fonte <span class="unid" id="u-fontes"></span></figcaption>
+        <div class="multiplos" id="g-fontes"></div>
+      </figure>
+      <figure class="grafico">
+        <figcaption>Composição da receita <span class="unid" id="mix-ano"></span></figcaption>
+        <div id="g-mix" class="area-grafico"></div>
+      </figure>
+    </section>
+
+    <!-- 5. COMPARADOR -->
+    <section id="comparador">
+      <h2>Comparar dois anos</h2>
+      <p class="explica">Escolha dois anos (por exemplo, uma gestão contra outra) para ver lado a lado o que subiu e o que caiu.
+        Verde = melhorou para o clube; vermelho = piorou. Com o IPCA ligado, a comparação desconta a inflação do período.</p>
+      <div class="filtros">
+        <label>Ano A <select id="f-comp-a"></select></label>
+        <label>Ano B <select id="f-comp-b"></select></label>
+      </div>
+      <div class="rolagem"><table id="t-comp"></table></div>
+      <details class="tabela-wrap">
+        <summary>Tabela completa por ano (todos os indicadores, com link para o PDF de origem)</summary>
+        <div class="rolagem"><table id="t-fin"></table></div>
+      </details>
+    </section>
+
+    <!-- JOGOS -->
+    <section id="jogos">
+      <h2>Jogos e resultados</h2>
+      <div class="filtros">
+        <label>Temporada <select id="f-temporada"></select></label>
+        <label>Competição <select id="f-competicao"></select></label>
+      </div>
+      <div class="cards" id="cards-jogos"></div>
+      <div class="grade-2">
+        <div><h3>Próximos jogos</h3><ul class="lista-jogos" id="proximos"></ul></div>
+        <div><h3>Últimos resultados</h3><ul class="lista-jogos" id="ultimos"></ul></div>
+      </div>
+      <details class="tabela-wrap">
+        <summary>Todos os jogos da seleção</summary>
+        <div class="rolagem"><table id="t-jogos"></table></div>
+      </details>
+    </section>
+
+    <!-- DOCUMENTOS + NOVIDADES -->
+    <section id="documentos">
+      <h2>Biblioteca de documentos originais</h2>
+      <p class="explica">Download direto dos PDFs oficiais publicados pelo clube — para jornalistas, conselheiros e torcedores conferirem qualquer número deste site.</p>
+      <div class="chips" id="chips-docs" role="group" aria-label="Tipo de documento"></div>
+      <div class="filtros">
+        <label class="busca">Buscar <input id="f-busca" type="search" placeholder="balanço 2025, orçamento, parecer…"></label>
+      </div>
+      <p class="nota" id="docs-contagem"></p>
+      <div class="rolagem"><table id="t-docs"></table></div>
+
+      <h3>Novidades encontradas pelo robô</h3>
+      <ul class="feed" id="feed"></ul>
+    </section>
+
+    <section id="faltando">
+      <h2>O que ainda falta neste site — e por quê</h2>
+      <p class="explica">Transparência sobre a transparência: tudo o que gostaríamos de mostrar mas que <b>não está nos documentos públicos do clube</b>
+        ou que <b>o robô ainda não consegue ler</b> com segurança. A lista é atualizada automaticamente quando um dado passa a existir.</p>
+      <div class="metodo" id="lista-faltando"></div>
+    </section>
+
+    <section id="metodologia">
+      <h2>Metodologia — como cada número é calculado</h2>
+      <div class="metodo" id="metodo"></div>
+      <h2 id="glossario">Tradutor de balanço</h2>
+      <p class="nota">Passe o mouse (ou toque) nos termos sublinhados ao longo da página. Todos estão aqui também.</p>
+      <dl class="glossario" id="lista-glossario"></dl>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fontes: <a href="https://www.saopaulofc.net/institucional/transparencia/">Portal da Transparência do SPFC</a> (demonstrações financeiras auditadas, notas explicativas, report do FIDC) ·
+      IPCA/IBGE, CDI e Selic via Banco Central · ESPN (jogos). Valores lidos automaticamente dos PDFs — confira na fonte antes de citar. Projeto independente, sem vínculo com o São Paulo FC.</p>
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

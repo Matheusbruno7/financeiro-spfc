@@ -1,0 +1,22 @@
+{
+  "aviso": "Conteúdo resumido manualmente a partir do report gerencial oficial do FIDC (set/2025) e das notas do balanço 2025. O robô avisa em Novidades quando o clube publicar um novo documento do FIDC.",
+  "fontes": [
+    {"titulo": "Report gerencial FIDC SPFC — setembro de 2025", "url": "https://cdn.saopaulofc.net/2025/09/report-fidc-spfc-vf-1.pdf"},
+    {"titulo": "Demonstrações financeiras 2025 — nota 1 (contexto operacional)", "url": "https://cdn.saopaulofc.net/2026/04/420-2026-7-spfc-df-31-12-2025-rai-pdf-ass-1-1_completo.pdf"}
+  ],
+  "o_que_e": "Fundo de Investimento em Direitos Creditórios criado em outubro de 2024 pelas gestoras OutField Ventures e Galapagos Capital, administrado pela Vórtx. O fundo compra recebíveis do clube (contratos e mensalidades do clube social) e adianta o dinheiro; investidores do mercado recebem de volta conforme esses recebíveis são pagos.",
+  "numeros": [
+    {"rotulo": "Patrimônio total do fundo", "valor": "R$ 400 mi", "detalhe": "dividido entre cota sênior (investidores) e cota subordinada (o próprio SPFC)"},
+    {"rotulo": "Cota sênior captada", "valor": "R$ 240 mi", "detalhe": "custo de CDI + 5% ao ano, abaixo do custo médio histórico do clube"},
+    {"rotulo": "Já entregue ao caixa do clube", "valor": "R$ 135 mi", "detalhe": "entre nov/2024 e set/2025; outros R$ 105 mi captados aguardam novos recebíveis"},
+    {"rotulo": "Devolvido aos investidores", "valor": "≈ R$ 39 mi", "detalhe": "amortizações até set/2025"},
+    {"rotulo": "Cota subordinada do SPFC", "valor": "40%", "detalhe": "o clube é o único cotista subordinado: absorve primeiro eventuais perdas"}
+  ],
+  "regras": [
+    {"titulo": "Limite de despesas com o futebol", "texto": "Teto de despesas máximas com a operação de futebol. Foi o ponto de maior dificuldade: nos primeiros trimestres de 2025 o clube ficou cerca de R$ 78 mi acima do limite, por gastos do futebol profissional acima do orçado."},
+    {"titulo": "Superávit em todos os exercícios", "texto": "O clube precisa fechar cada ano no azul. No 1º e 2º trimestres de 2025 os resultados foram negativos (−R$ 23,1 mi e −R$ 10,5 mi); o ano de 2025 terminou com superávit de R$ 57 mi."},
+    {"titulo": "Novas dívidas limitadas", "texto": "O clube não pode contrair mais de R$ 10 mi em novas dívidas no mesmo trimestre sem aprovação prévia do Comitê de Crédito do fundo. Exemplo: empréstimo de R$ 50,6 mi no Daycoval (CDI + 6,74% a.a.) no 1º semestre de 2025, aprovado antes (waiver), sem quebra de covenant."}
+  ],
+  "descumprimento": "O report informa o desenquadramento no limite de despesas do futebol e que o clube respondeu cortando contratações, enxugando o elenco e aumentando a venda de atletas (R$ 107,2 mi no 1º semestre de 2025, 2,4× o orçado). As penalidades formais por descumprimento estão no regulamento do fundo, que não está publicado na página de Transparência — por isso não as descrevemos aqui.",
+  "contabil": "No balanço de 2025 o clube passou a não consolidar o FIDC (não tem controle sobre ele) e registra apenas suas cotas pelo valor justo. O custo dessa estrutura aparece na DRE como “Resultado líquido em cotas de fundos”."
+}
