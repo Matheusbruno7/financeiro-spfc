@@ -1,6 +1,6 @@
 {
   "fonte": "https://www.saopaulofc.net/institucional/transparencia/",
-  "atualizado_em": "2026-12-11T05:57:01+00:00",
+  "atualizado_em": "2026-12-11T23:40:50+00:00",
   "documentos": [
     {
       "url": "https://cdn.saopaulofc.net/2026/01/nota-casares.pdf",
@@ -511,6 +511,16 @@
       "enviado_em": "2024-07",
       "financeiro": false,
       "primeiro_visto": "2026-12-07T17:47:45+00:00"
+    },
+    {
+      "url": "https://cdn.saopaulofc.net/2026/12/ato-administrativo-no-27-26-comissao-de-transicao.pdf",
+      "secao": "Atos administrativos",
+      "titulo": "Ato Administrativo nº 27/2026 de 11 de dezembro de 2026",
+      "rotulo": "",
+      "ano_referencia": 2026,
+      "enviado_em": "2026-12",
+      "financeiro": false,
+      "primeiro_visto": "2026-12-11T23:40:50+00:00"
     },
     {
       "url": "https://cdn.saopaulofc.net/2026/10/ato-administrativo-no-25-1-26-comissao-eleitoral-completa.pdf",
@@ -1441,6 +1451,26 @@
       "enviado_em": "2022-09",
       "financeiro": false,
       "primeiro_visto": "2026-12-07T17:47:45+00:00"
+    },
+    {
+      "url": "https://cdn.saopaulofc.net/2026/12/ato-administrativo-17-2026-comissao-de-etica.pdf",
+      "secao": "Editais e Comunicados",
+      "titulo": "NOTÍCIA",
+      "rotulo": "",
+      "ano_referencia": null,
+      "enviado_em": "2026-12",
+      "financeiro": false,
+      "primeiro_visto": "2026-12-11T23:40:50+00:00"
+    },
+    {
+      "url": "https://cdn.saopaulofc.net/2026/12/ato-administrativo-16-2026-comissao-legislativa.pdf",
+      "secao": "Editais e Comunicados",
+      "titulo": "NOTÍCIA",
+      "rotulo": "",
+      "ano_referencia": null,
+      "enviado_em": "2026-12",
+      "financeiro": false,
+      "primeiro_visto": "2026-12-11T23:40:50+00:00"
     },
     {
       "url": "https://cdn.saopaulofc.net/2026/12/edital_r_ordinaria_16-12-2026-previsao-orcamentaria.pdf",
