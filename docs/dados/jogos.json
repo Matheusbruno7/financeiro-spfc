@@ -1,6 +1,6 @@
 {
   "fonte": "ESPN (site.api.espn.com)",
-  "atualizado_em": "2026-12-07T17:47:45+00:00",
+  "atualizado_em": "2026-12-15T12:04:32+00:00",
   "jogos": [
     {
       "id": "657476",
@@ -3724,7 +3724,7 @@
       "gols_adversario": null,
       "status": "agendado",
       "resultado": null,
-      "estadio": null
+      "estadio": "Estádio Cícero Pompeu de Toledo"
     },
     {
       "id": "401936611",
