@@ -1,6 +1,6 @@
 {
   "fonte": "https://www.saopaulofc.net/institucional/transparencia/",
-  "atualizado_em": "2026-12-19T05:23:38+00:00",
+  "atualizado_em": "2026-12-29T23:44:56+00:00",
   "documentos": [
     {
       "url": "https://cdn.saopaulofc.net/2026/01/nota-casares.pdf",
@@ -1461,6 +1461,16 @@
       "enviado_em": "2026-12",
       "financeiro": false,
       "primeiro_visto": "2026-12-19T05:23:38+00:00"
+    },
+    {
+      "url": "https://cdn.saopaulofc.net/2026/12/apuracao_eleicao_28-12-2026.pdf",
+      "secao": "Editais e Comunicados",
+      "titulo": "APURAÇÃO",
+      "rotulo": "",
+      "ano_referencia": null,
+      "enviado_em": "2026-12",
+      "financeiro": false,
+      "primeiro_visto": "2026-12-29T23:44:56+00:00"
     },
     {
       "url": "https://cdn.saopaulofc.net/2026/12/ato-administrativo-17-2026-comissao-de-etica.pdf",
